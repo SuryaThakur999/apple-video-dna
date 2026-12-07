@@ -17,11 +17,23 @@
   <img src="https://img.shields.io/badge/no%20API%20keys-%E2%9C%93-5b5bd6?style=flat" alt="No API keys">
 </p>
 
-<p align="center"><sub><a href="#quick-start">Quick start</a> · <a href="#how-it-works">How it works</a> · <a href="#the-12-film-types">12 film types</a> · <a href="#what-it-does-and-does-not-do">Limits</a> · <a href="#whats-in-the-repo">Files</a> · <a href="#license">License</a></sub></p>
+<p align="center"><sub><a href="#quick-start">Quick start</a> · <a href="#examples">Examples</a> · <a href="#how-it-works">How it works</a> · <a href="#the-12-film-types">12 film types</a> · <a href="#what-it-does-and-does-not-do">Limits</a> · <a href="#whats-in-the-repo">Files</a> · <a href="#license">License</a></sub></p>
 
 Give your coding agent a product and one line about it. It builds a 15 second launch film that follows the shot grammar of one of 12 studied Apple films: cut rhythm, type hierarchy, entrance timing, UI handling, end card. The words, product and assets are yours.
 
 The hero above is a real output of this workflow for an invented product. The footage is generated placeholder gradients.
+
+## Examples
+
+These are the author's Yoki films, included to show the target style. They are not outputs of this skill's render engine. The Kiln hero above remains the engine-output demo. Select a preview to open the supplied MP4.
+
+| First film to latest | Blue gradient typography | Bold color typography |
+| --- | --- | --- |
+| [![Yoki: first film to latest](assets/yoki-first-film-to-latest.gif)](examples/yoki-films/yoki-first-film-to-latest.mp4) | [![Yoki: blue gradient typography](assets/yoki-blue-gradient-typography.gif)](examples/yoki-films/yoki-blue-gradient-typography.mp4) | [![Yoki: bold color typography](assets/yoki-bold-color-typography.gif)](examples/yoki-films/yoki-bold-color-typography.mp4) |
+
+The first film-to-latest comparison is 10 seconds (480 by 592, H.264/AAC); the blue-gradient typography film is 14 seconds (720 by 896, H.264/AAC); the bold-color typography film is about 16 seconds (720 by 896, H.264/AAC). The GIFs are reduced preview versions; the MP4s are preserved unchanged.
+
+---
 
 ## Quick start
 
