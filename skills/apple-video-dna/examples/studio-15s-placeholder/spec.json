@@ -1,0 +1,192 @@
+{
+ "_label": "WORKED EXAMPLE, PLACEHOLDER ONLY. Follows the Film 7 (Mac Studio) '15s small box, giant claims' structure from Template 7 of the Apple Video DNA study. Product 'Kiln' is invented. Footage is generated gradients, not camera work. Numbers are placeholders, not claims.",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": [
+  24000,
+  1001
+ ],
+ "crf": 18,
+ "seed": 7,
+ "theme": {
+  "fg": "#f5f5f7",
+  "grain": 0.012
+ },
+ "audio": {
+  "root_hz": 98,
+  "pad_gain": 0.1,
+  "tick_gain": 0.35,
+  "peak": 0.5
+ },
+ "scenes": [
+  {
+   "type": "footage",
+   "dur_f": 31,
+   "bg": {
+    "gradient": {
+     "colors": [
+      "#050507",
+      "#2b2f3a",
+      "#8a93a6"
+     ],
+     "angle": 25,
+     "blob": {
+      "x": 0.62,
+      "y": 0.45,
+      "r": 0.18,
+      "k": 0.7,
+      "color": "#dfe6f5"
+     }
+    }
+   },
+   "push": [
+    1.0,
+    1.12
+   ],
+   "fade_in_f": 6
+  },
+  {
+   "type": "word",
+   "dur_f": 13,
+   "text": "One",
+   "size": 260,
+   "enter_f": 5,
+   "rise": 0.03
+  },
+  {
+   "type": "word",
+   "dur_f": 13,
+   "text": "small",
+   "size": 260,
+   "enter_f": 5,
+   "rise": 0.03
+  },
+  {
+   "type": "word",
+   "dur_f": 13,
+   "text": "box.",
+   "size": 260,
+   "enter_f": 5,
+   "rise": 0.03
+  },
+  {
+   "type": "word",
+   "dur_f": 13,
+   "text": "Giant",
+   "size": 260,
+   "enter_f": 5,
+   "rise": 0.03
+  },
+  {
+   "type": "word",
+   "dur_f": 13,
+   "text": "claims.",
+   "size": 260,
+   "enter_f": 5,
+   "rise": 0.03
+  },
+  {
+   "type": "ui",
+   "dur_f": 40,
+   "code": [
+    "render --scene intro",
+    "load assets ... ok",
+    "build timeline ...",
+    "export 1080p"
+   ],
+   "cps": 1.1,
+   "accent": "#64d2ff"
+  },
+  {
+   "type": "ui",
+   "dur_f": 40,
+   "code": [
+    "graph.add(Input)",
+    "graph.add(Filter)",
+    "graph.link(0, 1)",
+    "graph.run()"
+   ],
+   "cps": 1.2,
+   "accent": "#ffd60a",
+   "progress": true
+  },
+  {
+   "type": "ui",
+   "dur_f": 40,
+   "code": [
+    "timeline.seek(0)",
+    "timeline.play()",
+    "frames: 360"
+   ],
+   "cps": 1.0,
+   "accent": "#30d158",
+   "progress": true,
+   "big": 238,
+   "small": 44,
+   "row_h": 0.37,
+   "y": 0.27
+  },
+  {
+   "type": "stack",
+   "dur_f": 42,
+   "y": 0.3,
+   "rows": [
+    {
+     "big": "2x",
+     "small": "placeholder speed claim"
+    },
+    {
+     "big": "48",
+     "small": "placeholder count"
+    }
+   ],
+   "stagger_f": 8
+  },
+  {
+   "type": "footage",
+   "dur_f": 36,
+   "bg": {
+    "gradient": {
+     "colors": [
+      "#0a0a0c",
+      "#3a3f4d",
+      "#c7cddb"
+     ],
+     "angle": 60,
+     "blob": {
+      "x": 0.5,
+      "y": 0.4,
+      "r": 0.12,
+      "k": 0.45,
+      "color": "#ffffff"
+     }
+    }
+   },
+   "push": [
+    1.04,
+    1.0
+   ],
+   "flash_f": 5,
+   "overlays": [
+    {
+     "text": "Kiln",
+     "size": 150,
+     "weight": "bold",
+     "y": 0.72,
+     "in_f": 6,
+     "enter_f": 14,
+     "track": -4
+    }
+   ]
+  },
+  {
+   "type": "endcard",
+   "dur_f": 66,
+   "logo": "Kiln",
+   "legal": "Placeholder example. Product, claims and footage are invented for the workflow demo",
+   "size": 90
+  }
+ ]
+}

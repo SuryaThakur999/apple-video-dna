@@ -1,0 +1,24 @@
+# Glossary (terms as the study uses them)
+
+- **Hard cut:** an instant change of shot at a frame boundary.
+- **Continuous boundary:** a shot change inside one flowing camera or morph move, not an editorial cut.
+- **Match cut:** a cut that keeps an object or position the same across the boundary (Mac mini f857, logo position).
+- **Morph:** an in-shot interpolation between matched states, often over 10 to 20 frames.
+- **Content bridge:** a screen's content matched before and after a cut (check at 960x540, about 20 px).
+- **Black beat:** one black frame as its own shot (18 Pro f3697). A different thing from a fade.
+- **Flash insert:** a one-frame shot inserted inside another shot (Mac Studio f79).
+- **Punch reframe:** an instant scale change across exactly one frame at a cut.
+- **Blur-masked swap:** content changes inside one heavy motion-blur frame.
+- **Discrete swap:** content changes on a held static frame.
+- **Pair metric:** mean absolute difference between consecutive frames at 480p. A cut below the threshold is called sub-threshold.
+- **SSIM delta:** a second frame-difference metric.
+- **Onset:** a 10 ms RMS rise in the audio. Proximity to a cut is timestamp proximity only.
+- **Half-open partition:** shot [start,end) so frames are not double counted.
+- **VARIANT:** the file is the official product-film variant of the YouTube target.
+- **CAT-A, CAT-B, CAT-C:** product launch, UI demo, narrative live action (study p132).
+- **Deterministic shot:** type, UI, match cuts, content bridges, end cards. Can be rendered exactly.
+- **Probabilistic shot:** held morph chains, live action, CGI worlds. A generator may not produce them.
+- **Substituted:** a probabilistic shot replaced by something simpler and labeled as such.
+- **Air (ambiguity guard):** the 30p study uses "Air" for iPhone Air (30000/1001 fps, zero-based labels). MacBook Air is 24000/1001 fps, also zero-based labels. This repo always writes the full name.
+- **NOT_RECORDED:** the architect's tag for what the study marks UNKNOWN. STAND-IN is only for substitutes the build generates, never for a study fact.
+- **One-based or zero-based label:** whether the first frame is numbered 1 or 0. time = (n - base) / rate.

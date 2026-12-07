@@ -1,0 +1,1390 @@
+{
+ "film": "iPhone Duo",
+ "folder": "12-iphone-duo",
+ "timebase_fps": "30000/1001",
+ "note": "Mechanically parsed from the study chronological shot table. Strings and clauses are the study's words. Tags are the study's, unchanged; null means the row has no tag. Colour is words only, no hex. NOT_RECORDED where the study says UNKNOWN. Frame bases: see style/reconciliation.md row 7.",
+ "chapter_strings": [
+  "native",
+  "continuous",
+  "now-playing pill f2098-2104",
+  "Wed 1",
+  "Threads",
+  "ear",
+  "SIRI",
+  "SLO-MO",
+  "9:41 lock f11-105",
+  "9:41",
+  "Wed Apr 1",
+  "rear-cam vlog mode f4570+",
+  "Juale Chavez",
+  "FAM",
+  "We still hanging out later?",
+  "Adam sent you a message mentioning the artist \"ear\".",
+  "San Francisco 54° Partly Cloudy",
+  "Channel St San Francisco, CA",
+  "A20 PRO",
+  "45 HITS",
+  "2651 PTS",
+  "BLASTING",
+  "Duo Preview is turned on.",
+  "Dad",
+  "slide to answer",
+  "Connecting...",
+  "Flip",
+  "Duo FaceTime - Use outer display for a group c[all]",
+  "Live Captions",
+  "Live Translation BETA",
+  "Screen Sharing",
+  "SharePlay",
+  "DISC BRAKE STUDY v03",
+  "IND_419_Tread-Spoke-Study",
+  "IND419",
+  "Alex Chapman",
+  "IND_Project_Final_v3.usdz",
+  "3D Asset - 4.6 MB",
+  "Weightlifting Biome...",
+  "Part: 02 Hip Hinge",
+  "Hinges/Tinge/Hinged",
+  "WED 1",
+  "6:30 AM",
+  "Abbey Hendrix",
+  "iPhone Duo",
+  "This is an iPhone.",
+  "iPhone Duo.",
+  "Duo FaceTime",
+  "Duo Preview",
+  "passed",
+  "ASSEMBLY",
+  "Juale Chavez / FAM / We still hanging out later?",
+  "9:4x",
+  "Wed Apr",
+  "1x",
+  "Visit Us"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "frame_start": 1,
+   "frame_end_exclusive": 106,
+   "dur_f": 105,
+   "dur_s": 3.504,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "white void"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "cover lock screen w/ dune wallpaper held, slow drift, minor angle shifts"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "white void; hand w/ closed iPhone Duo enters film_start f11-12; cover lock screen w/ dune wallpaper held, slow drift, minor angle shifts",
+   "source_page": 104
+  },
+  {
+   "id": "S2",
+   "frame_start": 106,
+   "frame_end_exclusive": 322,
+   "dur_f": 216,
+   "dur_s": 7.207,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (in-shot unlock ~f106-108 (wallpaper zoom, home icons build))",
+   "effect_clauses": [
+    "home screen browsing: thumb scrolls app pages f193-240, returns to page 1"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "home screen browsing: thumb scrolls app pages f193-240, returns to page 1; two-hand grip f293+",
+   "source_page": 104
+  },
+  {
+   "id": "S3",
+   "frame_start": 322,
+   "frame_end_exclusive": 437,
+   "dur_f": 115,
+   "dur_s": 3.837,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "red Music widget, Weather, list panels"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (KEY TRANSFORM: physical unfold f322-336 (rotate f322-324, opens book-like f325-330, fully unfolded f331+))",
+   "effect_clauses": [
+    "device unfolds to wide tablet w/ expanded layout",
+    "two-hand hold, widgets settle"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "device unfolds to wide tablet w/ expanded layout (red Music widget, Weather, list panels); two-hand hold, widgets settle",
+   "source_page": 104
+  },
+  {
+   "id": "S4",
+   "frame_start": 437,
+   "frame_end_exclusive": 625,
+   "dur_f": 188,
+   "dur_s": 6.273,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "swipe to red-jacket 438) photo f529-552",
+    "swipe to woman-vs-red-wall photo f578-582"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Library grid scroll",
+    "swipe to red-jacket 438) photo f529-552",
+    "swipe to woman-vs-red-wall photo f578-582"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "Library grid scroll; golden-field portrait opens continuous (Photos app opens f437- fullscreen f474-480; swipe to red-jacket 438) photo f529-552; swipe to woman-vs-red-wall photo f578-582",
+   "source_page": 104
+  },
+  {
+   "id": "S5",
+   "frame_start": 625,
+   "frame_end_exclusive": 694,
+   "dur_f": 69,
+   "dur_s": 2.302,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (pinch-out to home f637- 642 (blur close anim))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "home screen; app/article opens f694-696",
+   "source_page": 104
+  },
+  {
+   "id": "S6",
+   "frame_start": 694,
+   "frame_end_exclusive": 841,
+   "dur_f": 147,
+   "dur_s": 4.905,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Visit Us"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "headline"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "slow scrolls"
+   ],
+   "hierarchy_clauses": [
+    "article reading: headline, food photography"
+   ],
+   "study_wording": "article reading: headline, food photography (toast/eggs), interior/retail imagery, 'Visit Us' panel; slow scrolls",
+   "source_page": 104
+  },
+  {
+   "id": "S7",
+   "frame_start": 841,
+   "frame_end_exclusive": 931,
+   "dur_f": 90,
+   "dur_s": 3.003,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "left",
+    "right"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (window shrinks to floating card f841-846; drag left f853+; card docks right, SPLIT VIEW builds f877- 888)",
+   "effect_clauses": [
+    "multitasking: article window -> floating card -> docked right pane, blurred home icons fade in left"
+   ],
+   "hierarchy_clauses": [
+    "multitasking: article window -> floating card -> docked right pane, blurred home icons fade in left"
+   ],
+   "study_wording": "multitasking: article window -> floating card -> docked right pane, blurred home icons fade in left",
+   "source_page": 104
+  },
+  {
+   "id": "S8",
+   "frame_start": 931,
+   "frame_end_exclusive": 1105,
+   "dur_f": 174,
+   "dur_s": 5.806,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "bottom",
+    "left",
+    "right"
+   ],
+   "color_clauses": [
+    "grid streets, pin, map pan f967+, blue route draws f1015+) + article right"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (Maps opens left pane f931-936)",
+   "effect_clauses": [
+    "grid streets, pin, map pan f967+, blue route draws f1015+) + article right",
+    "bottom dock bar"
+   ],
+   "hierarchy_clauses": [
+    "split view: Maps left",
+    "grid streets, pin, map pan f967+, blue route draws f1015+) + article right",
+    "bottom dock bar"
+   ],
+   "study_wording": "split view: Maps left (grid streets, pin, map pan f967+, blue route draws f1015+) + article right; bottom dock bar",
+   "source_page": 104
+  },
+  {
+   "id": "S9",
+   "frame_start": 1105,
+   "frame_end_exclusive": 1213,
+   "dur_f": 108,
+   "dur_s": 3.604,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (panes swap sides in-shot f1105-1116 (article left, Maps right))",
+   "effect_clauses": [
+    "two-hand gestures/pinch f1153-1176",
+    "panes shrink to cards f1213-1218 revealing home"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "two-hand gestures/pinch f1153-1176; panes shrink to cards f1213-1218 revealing home",
+   "source_page": 104
+  },
+  {
+   "id": "S10",
+   "frame_start": 1213,
+   "frame_end_exclusive": 1272,
+   "dur_f": 59,
+   "dur_s": 1.969,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "left",
+    "right"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "unfolded landscape home",
+    "finger scrolls f1255-1271"
+   ],
+   "hierarchy_clauses": [
+    "widgets left, icon grid right"
+   ],
+   "study_wording": "unfolded landscape home (widgets left, icon grid right); finger scrolls f1255-1271; video app opens f1272",
+   "source_page": 104
+  },
+  {
+   "id": "S11",
+   "frame_start": 1272,
+   "frame_end_exclusive": 1319,
+   "dur_f": 47,
+   "dur_s": 1.568,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "teal underwater key art, play button"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "streaming detail page (teal underwater key art, play button)",
+   "source_page": 104
+  },
+  {
+   "id": "S12",
+   "frame_start": 1319,
+   "frame_end_exclusive": 1471,
+   "dur_f": 152,
+   "dur_s": 5.072,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "full-width landscape playback: underwater scene, teal club scene, faces, dance floor, man closeup blue/red light"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (playback starts f1319- 1320)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "full-width landscape playback: underwater scene, teal club scene, faces, dance floor, man closeup blue/red light; pause overlay early",
+   "source_page": 105
+  },
+  {
+   "id": "S13",
+   "frame_start": 1471,
+   "frame_end_exclusive": 1561,
+   "dur_f": 90,
+   "dur_s": 3.003,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (notification pill overlays top-left f1471-1476; device rotates to portrait, video follows f1489-1500)",
+   "effect_clauses": [
+    "finger swipe up f1556+"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "playback continues portrait; finger swipe up f1556+",
+   "source_page": 105
+  },
+  {
+   "id": "S14",
+   "frame_start": 1561,
+   "frame_end_exclusive": 1632,
+   "dur_f": 71,
+   "dur_s": 2.369,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (Messages slides in left split f1561-1572 -> full thread; video PiP top-right f1597+; drag PiP f1615- 1620)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "Messages group thread w/ video PiP (paused underwater scene)",
+   "source_page": 105
+  },
+  {
+   "id": "S15",
+   "frame_start": 1632,
+   "frame_end_exclusive": 1735,
+   "dur_f": 103,
+   "dur_s": 3.437,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "bottom",
+    "top"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "video re-expands to top scene playback continues split over Messages f1620-1633"
+   ],
+   "hierarchy_clauses": [
+    "stable top-video/bottom-Messages split",
+    "video re-expands to top scene playback continues split over Messages f1620-1633"
+   ],
+   "study_wording": "stable top-video/bottom-Messages split; club- continuous (video re-expands to top scene playback continues split over Messages f1620-1633)",
+   "source_page": 105
+  },
+  {
+   "id": "S16",
+   "frame_start": 1735,
+   "frame_end_exclusive": 1933,
+   "dur_f": 198,
+   "dur_s": 6.607,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1734->f1735: first hard cut, playback split -> home-screen close- up (sheet-observed))",
+   "effect_clauses": [
+    "static hold",
+    "camera zooms in f1929- 1932"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "home-screen close-up: weather widget 50F, app grid; static hold; camera zooms in f1929- 1932",
+   "source_page": 105
+  },
+  {
+   "id": "S17",
+   "frame_start": 1933,
+   "frame_end_exclusive": 2049,
+   "dur_f": 116,
+   "dur_s": 3.871,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (AI notification-summary overlay slides down f1933-1944)",
+   "effect_clauses": [
+    "summary overlay holds over home screen"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "summary overlay holds over home screen",
+   "source_page": 105
+  },
+  {
+   "id": "S18",
+   "frame_start": 2049,
+   "frame_end_exclusive": 2098,
+   "dur_f": 49,
+   "dur_s": 1.635,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (overlay dismisses up f2049-2052; camera zooms out f2080- 2082)",
+   "effect_clauses": [
+    "home screen revealed, wider hand-held view"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "home screen revealed, wider hand-held view",
+   "source_page": 105
+  },
+  {
+   "id": "S19",
+   "frame_start": 2098,
+   "frame_end_exclusive": 2161,
+   "dur_f": 63,
+   "dur_s": 2.102,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (now-playing pill expands at top f2098-2104 (sheet scale), collapses f2158-2160)",
+   "effect_clauses": [
+    "pill holds over home screen"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "pill holds over home screen",
+   "source_page": 105
+  },
+  {
+   "id": "S20",
+   "frame_start": 2161,
+   "frame_end_exclusive": 2275,
+   "dur_f": 114,
+   "dur_s": 3.804,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "plain home screen hold"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "plain home screen hold; second hand enters f2241+, two-hand grip",
+   "source_page": 105
+  },
+  {
+   "id": "S21",
+   "frame_start": 2275,
+   "frame_end_exclusive": 2311,
+   "dur_f": 36,
+   "dur_s": 1.201,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (device unfolds + rotates to landscape home f2275-2293)",
+   "effect_clauses": [
+    "unfold to landscape home w/ widgets"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "unfold to landscape home w/ widgets",
+   "source_page": 105
+  },
+  {
+   "id": "S22",
+   "frame_start": 2311,
+   "frame_end_exclusive": 2359,
+   "dur_f": 48,
+   "dur_s": 1.602,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (notification list slides in left f2311-2316; finger taps f2326+)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "landscape home w/ notification list",
+   "source_page": 105
+  },
+  {
+   "id": "S23",
+   "frame_start": 2359,
+   "frame_end_exclusive": 2497,
+   "dur_f": 138,
+   "dur_s": 4.605,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "USB-C"
+   ],
+   "type_words": [
+    "thin"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (camera tilts to edge-on profile f2359+; hand releases, device floats f2407+)",
+   "effect_clauses": [
+    "edge-on thin profile float",
+    "rotates showing USB-C port + speaker holes f2433+"
+   ],
+   "hierarchy_clauses": [
+    "edge-on thin profile float"
+   ],
+   "study_wording": "edge-on thin profile float; rotates showing USB-C port + speaker holes f2433+; slow rise",
+   "source_page": 105
+  },
+  {
+   "id": "S24",
+   "frame_start": 2497,
+   "frame_end_exclusive": 2568,
+   "dur_f": 71,
+   "dur_s": 2.369,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (display-stack VFX begins f2497+: translucent display-layer ghost panels stack above device; rush/zoom into layers f2542-2544)",
+   "effect_clauses": [
+    "layered ghost stack builds"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "layered ghost stack builds",
+   "source_page": 105
+  },
+  {
+   "id": "S25",
+   "frame_start": 2568,
+   "frame_end_exclusive": 2642,
+   "dur_f": 74,
+   "dur_s": 2.469,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "abstract translucent layered glass sheets fill frame, slow drift"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "abstract translucent layered glass sheets fill frame, slow drift",
+   "source_page": 105
+  },
+  {
+   "id": "S26",
+   "frame_start": 2642,
+   "frame_end_exclusive": 2757,
+   "dur_f": 115,
+   "dur_s": 3.837,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2641->f2642: abstract layers -> edge-on device w/ hovering layer stack (sheet-observed))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "device + hovering layer stack slowly condenses/descends, merging into single panel f2719+",
+   "source_page": 105
+  },
+  {
+   "id": "S27",
+   "frame_start": 2757,
+   "frame_end_exclusive": 3054,
+   "dur_f": 297,
+   "dur_s": 9.91,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2756->f2757: zigzag array of many folding devices, hinges visible (sheet-observed))",
+   "effect_clauses": [
+    "zigzag foldable array",
+    "screen content fades in f2785+",
+    "long slow push-in across panels w/ lock screens and hinge x-ray internals"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "zigzag foldable array; screen content fades in f2785+; long slow push-in across panels w/ lock screens and hinge x-ray internals",
+   "source_page": 105
+  },
+  {
+   "id": "S28",
+   "frame_start": 3054,
+   "frame_end_exclusive": 3110,
+   "dur_f": 56,
+   "dur_s": 1.869,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3053->f3054: two panels leaning tent/book-like edge-on (sheet- observed))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "tent/book panels slowly open flat, hinge detail",
+   "source_page": 105
+  },
+  {
+   "id": "S29",
+   "frame_start": 3110,
+   "frame_end_exclusive": 3191,
+   "dur_f": 81,
+   "dur_s": 2.703,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3109->f3110: chevron top- down view of open foldable (sheet- observed))",
+   "effect_clauses": [
+    "screen dims, x-ray internals fade in f3125+",
+    "chevron x-ray array holds"
+   ],
+   "hierarchy_clauses": [
+    "chevron top-down"
+   ],
+   "study_wording": "chevron top-down; screen dims, x-ray internals fade in f3125+; chevron x-ray array holds",
+   "source_page": 105
+  },
+  {
+   "id": "S30",
+   "frame_start": 3191,
+   "frame_end_exclusive": 3335,
+   "dur_f": 144,
+   "dur_s": 4.805,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3190->f3191: interior close- up x-ray, battery+speaker grill, 9:41 glass reflection top-left (sheet- observed))",
+   "effect_clauses": [
+    "interior close-up holds",
+    "chip fades in f3219+"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "interior close-up holds; chip fades in f3219+; chip prominent",
+   "source_page": 105
+  },
+  {
+   "id": "S31",
+   "frame_start": 3335,
+   "frame_end_exclusive": 3459,
+   "dur_f": 124,
+   "dur_s": 4.137,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "ends ~f3447, hands rotate device to white back w/ dual-camera plateau f3450+"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3334->f3335: two hands hold device landscape, vivid game on white bg (sheet-observed))",
+   "effect_clauses": [
+    "ends ~f3447, hands rotate device to white back w/ dual-camera plateau f3450+"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "landscape gameplay: colorful stylized fighter action; ends ~f3447, hands rotate device to white back w/ dual-camera plateau f3450+",
+   "source_page": 105
+  },
+  {
+   "id": "S32",
+   "frame_start": 3459,
+   "frame_end_exclusive": 3740,
+   "dur_f": 281,
+   "dur_s": 9.376,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "left",
+    "right"
+   ],
+   "color_clauses": [
+    "woman yellow",
+    "finger taps shutter f3705-3712, screen flashes dark f3713-3716"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3458->f3459: outdoor brick path + greenery, dark device back (sheet-observed))",
+   "effect_clauses": [
+    "outdoor rear-cam selfie: device unfolds f3517+, half-open left=back w/ cameras right=Camera UI selfie preview",
+    "finger taps shutter f3705-3712, screen flashes dark f3713-3716"
+   ],
+   "hierarchy_clauses": [
+    "outdoor rear-cam selfie: device unfolds f3517+, half-open left=back w/ cameras right=Camera UI selfie preview"
+   ],
+   "study_wording": "outdoor rear-cam selfie: device unfolds f3517+, half-open left=back w/ cameras right=Camera UI selfie preview (woman yellow); bg pans to trees/sky; finger taps shutter f3705-3712, screen flashes dark f3713-3716 (capture)",
+   "source_page": 106
+  },
+  {
+   "id": "S33",
+   "frame_start": 3740,
+   "frame_end_exclusive": 3804,
+   "dur_f": 64,
+   "dur_s": 2.135,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "woman yellow, pool floats above) drifts Ken-Burns-style on black",
+    "dark flash f3777 then photo returns"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3739->f3740 (after f3738 black frame): captured portrait photo on black (sheet-observed))",
+   "effect_clauses": [
+    "woman yellow, pool floats above) drifts Ken-Burns-style on black",
+    "dark flash f3777 then photo returns"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "captured selfie portrait (woman yellow, pool floats above) drifts Ken-Burns-style on black; dark flash f3777 then photo returns",
+   "source_page": 106
+  },
+  {
+   "id": "S34",
+   "frame_start": 3804,
+   "frame_end_exclusive": 3876,
+   "dur_f": 72,
+   "dur_s": 2.402,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3803->f3804: man by mountain bike holds folded device, stump foreground, VERTICAL-orient footage (sheet-observed))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "device lowers toward stump",
+   "source_page": 106
+  },
+  {
+   "id": "S35",
+   "frame_start": 3876,
+   "frame_end_exclusive": 4004,
+   "dur_f": 128,
+   "dur_s": 4.271,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3875->f3876: device in tent mode on outdoor log/table, cyclists preview, finger taps (sheet-observed))",
+   "effect_clauses": [
+    "pose holds"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "tent-mode as tripod: Camera UI preview of cyclist group; group arranges/crouches into frame behind device; pose holds",
+   "source_page": 106
+  },
+  {
+   "id": "S36",
+   "frame_start": 4004,
+   "frame_end_exclusive": 4102,
+   "dur_f": 98,
+   "dur_s": 3.27,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (screen dims + content rotates f4004-4008 (capture/transition); device unfolds to dual-screen: captured photo left + live preview right; left dims off f4045+, relights w/ photo f4087+)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "dual-panel capture review",
+   "source_page": 106
+  },
+  {
+   "id": "S37",
+   "frame_start": 4102,
+   "frame_end_exclusive": 4134,
+   "dur_f": 32,
+   "dur_s": 1.068,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "FLASH"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f4101->f4102: close-up device back, camera plateau + screen sliver w/ group photo (sheet- observed))",
+   "effect_clauses": [
+    "FLASH fires f4109-4111"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "back close-up; FLASH fires f4109-4111 (bright blink; pair 2.85 - sub-threshold viewed event, documented)",
+   "source_page": 106
+  },
+  {
+   "id": "S38",
+   "frame_start": 4134,
+   "frame_end_exclusive": 4246,
+   "dur_f": 112,
+   "dur_s": 3.737,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f4133->f4134: group photo (bikes) on left half vs black right (sheet-observed))",
+   "effect_clauses": [
+    "blink-fade slideshow: group-bikes still",
+    "slow drift"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "blink-fade slideshow: group-bikes still; second still (group kneeling) f4169+; third still (man carrying bike overhead) f4201+; slow drift",
+   "source_page": 106
+  },
+  {
+   "id": "S39",
+   "frame_start": 4246,
+   "frame_end_exclusive": 4296,
+   "dur_f": 50,
+   "dur_s": 1.668,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f4245->f4246: hands hold unfolded device landscape, FaceTime incoming call (sheet-observed))",
+   "effect_clauses": [
+    "slow camera pull-back reveals lounge"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "FaceTime Video incoming call; slow camera pull-back reveals lounge",
+   "source_page": 106
+  },
+  {
+   "id": "S40",
+   "frame_start": 4296,
+   "frame_end_exclusive": 4435,
+   "dur_f": 139,
+   "dur_s": 4.638,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "GROUP"
+   ],
+   "type_words": [
+    "bottom",
+    "left",
+    "right"
+   ],
+   "color_clauses": [
+    "camera pull-back/orbit over lounge w/ white curtains"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (FaceTime control column appears right edge f4296; second participant panel slides in f4319+ (group call))",
+   "effect_clauses": [
+    "camera pull-back/orbit over lounge w/ white curtains"
+   ],
+   "hierarchy_clauses": [
+    "GROUP FaceTime: woman left + two men right",
+    "self-view thumbnail bottom- left"
+   ],
+   "study_wording": "GROUP FaceTime: woman left + two men right; camera pull-back/orbit over lounge w/ white curtains; self-view thumbnail bottom- left",
+   "source_page": 106
+  },
+  {
+   "id": "S41",
+   "frame_start": 4435,
+   "frame_end_exclusive": 4460,
+   "dur_f": 25,
+   "dur_s": 0.834,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (finger taps f4434+, FaceTime effects/menu panel opens f4435+; scrolls list f4441-4452, dismisses f4453)",
+   "effect_clauses": [
+    "effects menu open/scroll/dismiss"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "effects menu open/scroll/dismiss",
+   "source_page": 106
+  },
+  {
+   "id": "S42",
+   "frame_start": 4460,
+   "frame_end_exclusive": 4570,
+   "dur_f": 110,
+   "dur_s": 3.67,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "camera orbits to oblique side angle"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "camera orbits to oblique side angle; call visible at angle (viewing-angle showcase); window glare f4471+; device tilts",
+   "source_page": 106
+  },
+  {
+   "id": "S43",
+   "frame_start": 4570,
+   "frame_end_exclusive": 4707,
+   "dur_f": 137,
+   "dur_s": 4.571,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "left",
+    "logo",
+    "top"
+   ],
+   "color_clauses": [
+    "green camera indicator"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f4569->f4570: woman holds device BACK-to-camera (sheet- observed))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "Duo FaceTime outer-display posture: rear dual-camera plateau + Apple logo facing out, live group call on cover display",
+    "two participants + self-PiP top-left"
+   ],
+   "study_wording": "Duo FaceTime outer-display posture: rear dual-camera plateau + Apple logo facing out, live group call on cover display (two participants + self-PiP top-left); woman smiles at screen; green camera indicator",
+   "source_page": 106
+  },
+  {
+   "id": "S44",
+   "frame_start": 4707,
+   "frame_end_exclusive": 4797,
+   "dur_f": 90,
+   "dur_s": 3.003,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "left",
+    "right"
+   ],
+   "color_clauses": [
+    "white void",
+    "dual-panel: left page blurred Messages list w/ red avatars, right page dark h document"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f4706->f4707: WHITE VOID, ands unfold closed device, screen lights mid-unfold (sheet-observed))",
+   "effect_clauses": [
+    "dual-panel: left page blurred Messages list w/ red avatars, right page dark h document",
+    "finger scrolls left-page list f4759+"
+   ],
+   "hierarchy_clauses": [
+    "dual-panel: left page blurred Messages list w/ red avatars, right page dark h document",
+    "finger scrolls left-page list f4759+"
+   ],
+   "study_wording": "white void; dual-panel: left page blurred Messages list w/ red avatars, right page dark h document; finger scrolls left-page list f4759+",
+   "source_page": 106
+  },
+  {
+   "id": "S45",
+   "frame_start": 4797,
+   "frame_end_exclusive": 4849,
+   "dur_f": 52,
+   "dur_s": 1.735,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (SPLIT-VIEW RESIZE: divider dragged right f4797+, article page expands f4813+, list collapses to thin strip f4843+)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "resize gesture",
+   "source_page": 106
+  },
+  {
+   "id": "S46",
+   "frame_start": 4849,
+   "frame_end_exclusive": 4916,
+   "dur_f": 67,
+   "dur_s": 2.236,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "fullscreen dark doc w/ brake photo + spec column"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (article now fullscreen f4849+)",
+   "effect_clauses": [
+    "finger scrolls, lifts f4885+, re-grip"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "fullscreen dark doc w/ brake photo + spec column; finger scrolls, lifts f4885+, re-grip",
+   "source_page": 106
+  },
+  {
+   "id": "S47",
+   "frame_start": 4916,
+   "frame_end_exclusive": 5006,
+   "dur_f": 90,
+   "dur_s": 3.003,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (SWAP f4916: device PORTRAIT, fitness notes page w/ purple panel + bottom keyboard (in- hot orientation/content swap); eyboard dismisses f4923+)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "portrait notes page w/ inline video window; hands withdraw f4981+ s k",
+   "source_page": 106
+  },
+  {
+   "id": "S48",
+   "frame_start": 5006,
+   "frame_end_exclusive": 5066,
+   "dur_f": 60,
+   "dur_s": 2.002,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "left",
+    "right"
+   ],
+   "color_clauses": [
+    "half-fold dual-panel: left panel dark w/ calendar+photo widgets, right panel portrait photo"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (SWAP f5006: hand holds device HALF-FOLDED, dual-panel photo view (in-shot swap))",
+   "effect_clauses": [
+    "half-fold dual-panel: left panel dark w/ calendar+photo widgets, right panel portrait photo"
+   ],
+   "hierarchy_clauses": [
+    "half-fold dual-panel: left panel dark w/ calendar+photo widgets, right panel portrait photo"
+   ],
+   "study_wording": "half-fold dual-panel: left panel dark w/ calendar+photo widgets, right panel portrait photo; tent posture",
+   "source_page": 107
+  },
+  {
+   "id": "S49",
+   "frame_start": 5066,
+   "frame_end_exclusive": 5144,
+   "dur_f": 78,
+   "dur_s": 2.603,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "DIM",
+    "RED"
+   ],
+   "type_words": [
+    "dim"
+   ],
+   "color_clauses": [
+    "room lights DIM to black f5092+",
+    "RED night-mode clock on black f5105+"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f5065->f5066: device in STAND/tent mode landscape, yellow analog clock face (sheet-observed))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "room lights DIM to black f5092+"
+   ],
+   "study_wording": "stand-mode clock; room lights DIM to black f5092+; face dims f5102+; RED night-mode clock on black f5105+",
+   "source_page": 107
+  },
+  {
+   "id": "S50",
+   "frame_start": 5144,
+   "frame_end_exclusive": 5194,
+   "dur_f": 50,
+   "dur_s": 1.668,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (lights RISE f5144+; yellow clock bright f5147+; hand enters f5166+, grabs f5173+)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "stand clock restore, grab/lift",
+   "source_page": 107
+  },
+  {
+   "id": "S51",
+   "frame_start": 5194,
+   "frame_end_exclusive": 5233,
+   "dur_f": 39,
+   "dur_s": 1.301,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (hands fold from stand, UNFOLD to full landscape f5194+)",
+   "effect_clauses": [
+    "rotate begins f5227+"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "landscape lock screen over dune wallpaper; rotate begins f5227+",
+   "source_page": 107
+  },
+  {
+   "id": "S52",
+   "frame_start": 5233,
+   "frame_end_exclusive": 5279,
+   "dur_f": 46,
+   "dur_s": 1.535,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (FOLD closed f5233-5244; cover screen lock f5245+)",
+   "effect_clauses": [
+    "cover-screen lock holds"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "cover-screen lock holds",
+   "source_page": 107
+  },
+  {
+   "id": "S53",
+   "frame_start": 5279,
+   "frame_end_exclusive": 5321,
+   "dur_f": 42,
+   "dur_s": 1.401,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (SWAP f5278-5279: incoming-call contact poster (dissolve; pair 6.18 - sub-threshold viewed event, documented))",
+   "effect_clauses": [
+    "incoming-call screen holds"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "incoming-call screen holds; tilt f5319+",
+   "source_page": 107
+  },
+  {
+   "id": "S54",
+   "frame_start": 5321,
+   "frame_end_exclusive": 5383,
+   "dur_f": 62,
+   "dur_s": 2.069,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "legal",
+    "title"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (END CARD wipes in f5321+: 'iPhone Duo' wordmark; legal fine print f5323+)",
+   "effect_clauses": [
+    "title card + legal hold"
+   ],
+   "hierarchy_clauses": [
+    "title card + legal hold"
+   ],
+   "study_wording": "title card + legal hold",
+   "source_page": 107
+  },
+  {
+   "id": "S55",
+   "frame_start": 5383,
+   "frame_end_exclusive": 5443,
+   "dur_f": 60,
+   "dur_s": 2.002,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "legal",
+    "logo"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f5382->f5383: Apple logo card + legal (sheet-observed; pair 2.16 - metric-missed cut, near- identical white cards))",
+   "effect_clauses": [
+    "holds to END f5442"
+   ],
+   "hierarchy_clauses": [
+    "Apple logo card + same legal fine print"
+   ],
+   "study_wording": "Apple logo card + same legal fine print; holds to END f5442",
+   "source_page": 107
+  }
+ ]
+}

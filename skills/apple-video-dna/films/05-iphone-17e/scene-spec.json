@@ -1,0 +1,60 @@
+{
+  "timebase": "24000/1001",
+  "duration_s": 15,
+  "design": "card montage at ~0.6s median shot",
+  "scenes": [
+    {
+      "id": "volley",
+      "span_s": [
+        0,
+        1.8
+      ],
+      "type": "word cards",
+      "card_s": 0.6
+    },
+    {
+      "id": "montage_A",
+      "span_s": [
+        1.8,
+        6.3
+      ],
+      "type": "fast montage",
+      "shot_s": 0.9
+    },
+    {
+      "id": "black_beat",
+      "span_s": [
+        6.3,
+        6.342
+      ],
+      "type": "one-frame black, hard resume = cut"
+    },
+    {
+      "id": "montage_B",
+      "span_s": [
+        6.342,
+        10.842
+      ],
+      "shot_s": 0.9
+    },
+    {
+      "id": "restate",
+      "span_s": [
+        10.842,
+        12.842
+      ],
+      "type": "word cards"
+    },
+    {
+      "id": "endcard",
+      "span_s": [
+        12.842,
+        15
+      ]
+    }
+  ],
+  "audio_lock": "~2/3 of cuts within 100ms of onsets (source 56/83)",
+  "color": {
+    "hue_cycling": false
+  }
+}

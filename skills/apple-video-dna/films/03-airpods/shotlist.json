@@ -1,0 +1,192 @@
+{
+ "film": "AirPods",
+ "template_sum_s": 15.0,
+ "timebase_fps": "30/1",
+ "template_15s": {
+  "source": "Template 3 part B",
+  "note": "Rows with ranges (for example 2-6 0.55s ea) are expanded to one row per shot; the sum is template_sum_s. Original template timings from the study; the study gives no per-row provenance tag, so tag is null. Timing for the build comes from here.",
+  "rows": [
+   {
+    "id": "T1",
+    "dur_text": "1.5s",
+    "dur_s": 1.5,
+    "dur_f": null,
+    "each": false,
+    "text": "extreme macro object surface detail slow slide object none",
+    "tag": null,
+    "source_page": 137
+   },
+   {
+    "id": "T2",
+    "dur_text": "2.5s",
+    "dur_s": 2.5,
+    "dur_f": null,
+    "each": false,
+    "text": "medium in-ear/context vignette static person none",
+    "tag": null,
+    "source_page": 137
+   },
+   {
+    "id": "T3",
+    "dur_text": "3.0s",
+    "dur_s": 3.0,
+    "dur_f": null,
+    "each": false,
+    "text": "type scene word A fades, gradient word B builds typographic type on black build over ~3s",
+    "tag": null,
+    "source_page": 137
+   },
+   {
+    "id": "T4",
+    "dur_text": "2.5s",
+    "dur_s": 2.5,
+    "dur_f": null,
+    "each": false,
+    "text": "macro component detail (mesh/sensor) push-in object none",
+    "tag": null,
+    "source_page": 137
+   },
+   {
+    "id": "T5",
+    "dur_text": "2.0s",
+    "dur_s": 2.0,
+    "dur_f": null,
+    "each": false,
+    "text": "close case ritual (open, lift, seat) hands object, hands none",
+    "tag": null,
+    "source_page": 137
+   },
+   {
+    "id": "T6",
+    "dur_text": "1.5s",
+    "dur_s": 1.5,
+    "dur_f": null,
+    "each": false,
+    "text": "hero pair floating, near-white field slow rotate objects none",
+    "tag": null,
+    "source_page": 137
+   },
+   {
+    "id": "T7",
+    "dur_text": "2.0s",
+    "dur_s": 2.0,
+    "dur_f": null,
+    "each": false,
+    "text": "static wordmark + legal none type on near-white none",
+    "tag": null,
+    "source_page": 137
+   }
+  ]
+ },
+ "measured_shots": {
+  "source": "chapter chronological shot table",
+  "note": "Real durations of the source film shots in frames; tag is the study row tag (null if none).",
+  "rows": [
+   {
+    "id": "S1",
+    "dur_f": 74,
+    "dur_s": 2.467,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S2",
+    "dur_f": 127,
+    "dur_s": 4.233,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S3",
+    "dur_f": 146,
+    "dur_s": 4.867,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S4",
+    "dur_f": 84,
+    "dur_s": 2.8,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S5",
+    "dur_f": 30,
+    "dur_s": 1.0,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S6",
+    "dur_f": 71,
+    "dur_s": 2.367,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S7",
+    "dur_f": 37,
+    "dur_s": 1.233,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S8",
+    "dur_f": 102,
+    "dur_s": 3.4,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S9",
+    "dur_f": 36,
+    "dur_s": 1.2,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S10",
+    "dur_f": 138,
+    "dur_s": 4.6,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S11",
+    "dur_f": 115,
+    "dur_s": 3.833,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S12",
+    "dur_f": 71,
+    "dur_s": 2.367,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S13",
+    "dur_f": 46,
+    "dur_s": 1.533,
+    "tag": "OBSERVED",
+    "source_page": 21
+   },
+   {
+    "id": "S14",
+    "dur_f": 62,
+    "dur_s": 2.067,
+    "tag": "OBSERVED",
+    "source_page": 22
+   },
+   {
+    "id": "S15",
+    "dur_f": 147,
+    "dur_s": 4.9,
+    "tag": "OBSERVED",
+    "source_page": 22
+   }
+  ]
+ }
+}

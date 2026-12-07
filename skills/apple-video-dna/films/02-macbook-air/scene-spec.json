@@ -1,0 +1,63 @@
+{
+  "timebase": "24000/1001",
+  "duration_s": 15,
+  "scenes": [
+    {
+      "id": "hook",
+      "span_s": [
+        0,
+        1.5
+      ]
+    },
+    {
+      "id": "handoff_A_in",
+      "span_s": [
+        1.5,
+        4
+      ],
+      "type": "content-bridge",
+      "match_tol_px": 20,
+      "at_res": "960x540"
+    },
+    {
+      "id": "device_hold",
+      "span_s": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "handoff_B_out",
+      "span_s": [
+        6,
+        8.5
+      ],
+      "type": "content-bridge"
+    },
+    {
+      "id": "vignette",
+      "span_s": [
+        8.5,
+        10.5
+      ]
+    },
+    {
+      "id": "hero",
+      "span_s": [
+        10.5,
+        12
+      ]
+    },
+    {
+      "id": "endcard",
+      "span_s": [
+        12,
+        15
+      ]
+    }
+  ],
+  "color": {
+    "grade": "stable per shot, reset at cuts",
+    "hue_cycling": false
+  }
+}

@@ -1,0 +1,587 @@
+finding,film,source_file,source_line,video_type_map
+Rule R-RHY-01,01-mac-mini,skills/apple-video-dna/style/rules.md,49,skills/apple-video-dna/references/routing-table.md
+Rule R-RHY-01,05-iphone-17e,skills/apple-video-dna/style/rules.md,49,skills/apple-video-dna/references/routing-table.md
+Rule R-RHY-01,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,49,skills/apple-video-dna/references/routing-table.md
+Rule R-RHY-01,11-macbook-neo,skills/apple-video-dna/style/rules.md,49,skills/apple-video-dna/references/routing-table.md
+Rule R-RHY-02,01-mac-mini,skills/apple-video-dna/style/rules.md,64,skills/apple-video-dna/references/routing-table.md
+Rule R-RHY-02,10-homeview,skills/apple-video-dna/style/rules.md,64,skills/apple-video-dna/references/routing-table.md
+Rule R-RHY-02,11-macbook-neo,skills/apple-video-dna/style/rules.md,64,skills/apple-video-dna/references/routing-table.md
+Rule R-RHY-02,12-iphone-duo,skills/apple-video-dna/style/rules.md,64,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-01,05-iphone-17e,skills/apple-video-dna/style/rules.md,78,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-01,07-mac-studio,skills/apple-video-dna/style/rules.md,78,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-02,03-airpods,skills/apple-video-dna/style/rules.md,91,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-03,10-homeview,skills/apple-video-dna/style/rules.md,102,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-03,12-iphone-duo,skills/apple-video-dna/style/rules.md,102,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-04,12-iphone-duo,skills/apple-video-dna/style/rules.md,116,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,01-mac-mini,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,02-macbook-air,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,03-airpods,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,04-ipad-air,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,05-iphone-17e,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,06-ipad-mini,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,07-mac-studio,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,09-iphone-air,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,10-homeview,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,11-macbook-neo,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-TYP-05,12-iphone-duo,skills/apple-video-dna/style/rules.md,130,skills/apple-video-dna/references/routing-table.md
+Rule R-UI-01,02-macbook-air,skills/apple-video-dna/style/rules.md,141,skills/apple-video-dna/references/routing-table.md
+Rule R-UI-01,12-iphone-duo,skills/apple-video-dna/style/rules.md,141,skills/apple-video-dna/references/routing-table.md
+Rule R-UI-02,03-airpods,skills/apple-video-dna/style/rules.md,154,skills/apple-video-dna/references/routing-table.md
+Rule R-UI-02,07-mac-studio,skills/apple-video-dna/style/rules.md,154,skills/apple-video-dna/references/routing-table.md
+Rule R-UI-02,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,154,skills/apple-video-dna/references/routing-table.md
+Rule R-UI-03,12-iphone-duo,skills/apple-video-dna/style/rules.md,167,skills/apple-video-dna/references/routing-table.md
+Rule R-UI-04,02-macbook-air,skills/apple-video-dna/style/rules.md,180,skills/apple-video-dna/references/routing-table.md
+Rule R-UI-04,04-ipad-air,skills/apple-video-dna/style/rules.md,180,skills/apple-video-dna/references/routing-table.md
+Rule R-UI-05,02-macbook-air,skills/apple-video-dna/style/rules.md,192,skills/apple-video-dna/references/routing-table.md
+Rule R-UI-05,10-homeview,skills/apple-video-dna/style/rules.md,192,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-01,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,204,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-01,11-macbook-neo,skills/apple-video-dna/style/rules.md,204,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-02,11-macbook-neo,skills/apple-video-dna/style/rules.md,219,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-03,01-mac-mini,skills/apple-video-dna/style/rules.md,231,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-03,04-ipad-air,skills/apple-video-dna/style/rules.md,231,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-03,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,231,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-04,01-mac-mini,skills/apple-video-dna/style/rules.md,242,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-04,06-ipad-mini,skills/apple-video-dna/style/rules.md,242,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-04,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,242,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-05,04-ipad-air,skills/apple-video-dna/style/rules.md,256,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-06,05-iphone-17e,skills/apple-video-dna/style/rules.md,272,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-06,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,272,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-06,12-iphone-duo,skills/apple-video-dna/style/rules.md,272,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-07,07-mac-studio,skills/apple-video-dna/style/rules.md,290,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-07,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,290,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-07,12-iphone-duo,skills/apple-video-dna/style/rules.md,290,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-08,09-iphone-air,skills/apple-video-dna/style/rules.md,303,skills/apple-video-dna/references/routing-table.md
+Rule R-TR-09,12-iphone-duo,skills/apple-video-dna/style/rules.md,315,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-01,03-airpods,skills/apple-video-dna/style/rules.md,328,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-01,07-mac-studio,skills/apple-video-dna/style/rules.md,328,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-01,11-macbook-neo,skills/apple-video-dna/style/rules.md,328,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-02,11-macbook-neo,skills/apple-video-dna/style/rules.md,341,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,01-mac-mini,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,02-macbook-air,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,03-airpods,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,04-ipad-air,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,05-iphone-17e,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,06-ipad-mini,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,07-mac-studio,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,09-iphone-air,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,10-homeview,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,11-macbook-neo,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-03,12-iphone-duo,skills/apple-video-dna/style/rules.md,357,skills/apple-video-dna/references/routing-table.md
+Rule R-COL-04,12-iphone-duo,skills/apple-video-dna/style/rules.md,368,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,01-mac-mini,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,02-macbook-air,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,03-airpods,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,04-ipad-air,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,05-iphone-17e,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,06-ipad-mini,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,07-mac-studio,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,09-iphone-air,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,10-homeview,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,11-macbook-neo,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-01,12-iphone-duo,skills/apple-video-dna/style/rules.md,381,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-02,05-iphone-17e,skills/apple-video-dna/style/rules.md,392,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-02,07-mac-studio,skills/apple-video-dna/style/rules.md,392,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-02,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,392,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-02,10-homeview,skills/apple-video-dna/style/rules.md,392,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-02,11-macbook-neo,skills/apple-video-dna/style/rules.md,392,skills/apple-video-dna/references/routing-table.md
+Rule R-AUD-02,12-iphone-duo,skills/apple-video-dna/style/rules.md,392,skills/apple-video-dna/references/routing-table.md
+Rule R-END-01,07-mac-studio,skills/apple-video-dna/style/rules.md,405,skills/apple-video-dna/references/routing-table.md
+Rule R-END-01,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,405,skills/apple-video-dna/references/routing-table.md
+Rule R-END-01,12-iphone-duo,skills/apple-video-dna/style/rules.md,405,skills/apple-video-dna/references/routing-table.md
+Rule R-END-02,07-mac-studio,skills/apple-video-dna/style/rules.md,418,skills/apple-video-dna/references/routing-table.md
+Rule R-END-02,12-iphone-duo,skills/apple-video-dna/style/rules.md,418,skills/apple-video-dna/references/routing-table.md
+Rule R-END-03,11-macbook-neo,skills/apple-video-dna/style/rules.md,432,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,01-mac-mini,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,02-macbook-air,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,03-airpods,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,04-ipad-air,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,05-iphone-17e,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,06-ipad-mini,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,07-mac-studio,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,09-iphone-air,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,10-homeview,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,11-macbook-neo,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-SIG-01,12-iphone-duo,skills/apple-video-dna/style/rules.md,442,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,01-mac-mini,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,02-macbook-air,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,03-airpods,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,04-ipad-air,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,05-iphone-17e,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,06-ipad-mini,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,07-mac-studio,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,08-iphone-18-pro,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,09-iphone-air,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,10-homeview,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,11-macbook-neo,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-STR-01,12-iphone-duo,skills/apple-video-dna/style/rules.md,473,skills/apple-video-dna/references/routing-table.md
+Rule R-MET-01,12-iphone-duo,skills/apple-video-dna/style/rules.md,486,skills/apple-video-dna/references/routing-table.md
+Pattern P-01,01-mac-mini,skills/apple-video-dna/style/patterns.md,15,skills/apple-video-dna/references/routing-table.md
+Pattern P-01,05-iphone-17e,skills/apple-video-dna/style/patterns.md,15,skills/apple-video-dna/references/routing-table.md
+Pattern P-01,11-macbook-neo,skills/apple-video-dna/style/patterns.md,15,skills/apple-video-dna/references/routing-table.md
+Pattern P-01,12-iphone-duo,skills/apple-video-dna/style/patterns.md,15,skills/apple-video-dna/references/routing-table.md
+Pattern P-02,03-airpods,skills/apple-video-dna/style/patterns.md,24,skills/apple-video-dna/references/routing-table.md
+Pattern P-02,05-iphone-17e,skills/apple-video-dna/style/patterns.md,24,skills/apple-video-dna/references/routing-table.md
+Pattern P-02,07-mac-studio,skills/apple-video-dna/style/patterns.md,24,skills/apple-video-dna/references/routing-table.md
+Pattern P-02,10-homeview,skills/apple-video-dna/style/patterns.md,24,skills/apple-video-dna/references/routing-table.md
+Pattern P-03,02-macbook-air,skills/apple-video-dna/style/patterns.md,32,skills/apple-video-dna/references/routing-table.md
+Pattern P-03,04-ipad-air,skills/apple-video-dna/style/patterns.md,32,skills/apple-video-dna/references/routing-table.md
+Pattern P-03,12-iphone-duo,skills/apple-video-dna/style/patterns.md,32,skills/apple-video-dna/references/routing-table.md
+Pattern P-04,01-mac-mini,skills/apple-video-dna/style/patterns.md,40,skills/apple-video-dna/references/routing-table.md
+Pattern P-04,04-ipad-air,skills/apple-video-dna/style/patterns.md,40,skills/apple-video-dna/references/routing-table.md
+Pattern P-04,08-iphone-18-pro,skills/apple-video-dna/style/patterns.md,40,skills/apple-video-dna/references/routing-table.md
+Pattern P-05,05-iphone-17e,skills/apple-video-dna/style/patterns.md,52,skills/apple-video-dna/references/routing-table.md
+Pattern P-05,12-iphone-duo,skills/apple-video-dna/style/patterns.md,52,skills/apple-video-dna/references/routing-table.md
+Pattern P-06,07-mac-studio,skills/apple-video-dna/style/patterns.md,61,skills/apple-video-dna/references/routing-table.md
+Pattern P-06,11-macbook-neo,skills/apple-video-dna/style/patterns.md,61,skills/apple-video-dna/references/routing-table.md
+Pattern P-06,12-iphone-duo,skills/apple-video-dna/style/patterns.md,61,skills/apple-video-dna/references/routing-table.md
+Pattern P-07,05-iphone-17e,skills/apple-video-dna/style/patterns.md,70,skills/apple-video-dna/references/routing-table.md
+Pattern P-07,08-iphone-18-pro,skills/apple-video-dna/style/patterns.md,70,skills/apple-video-dna/references/routing-table.md
+Pattern P-07,11-macbook-neo,skills/apple-video-dna/style/patterns.md,70,skills/apple-video-dna/references/routing-table.md
+Pattern P-08,01-mac-mini,skills/apple-video-dna/style/patterns.md,78,skills/apple-video-dna/references/routing-table.md
+Pattern P-08,02-macbook-air,skills/apple-video-dna/style/patterns.md,78,skills/apple-video-dna/references/routing-table.md
+Pattern P-08,03-airpods,skills/apple-video-dna/style/patterns.md,78,skills/apple-video-dna/references/routing-table.md
+Pattern P-08,04-ipad-air,skills/apple-video-dna/style/patterns.md,78,skills/apple-video-dna/references/routing-table.md
+Pattern P-08,05-iphone-17e,skills/apple-video-dna/style/patterns.md,78,skills/apple-video-dna/references/routing-table.md
+Pattern P-08,06-ipad-mini,skills/apple-video-dna/style/patterns.md,78,skills/apple-video-dna/references/routing-table.md
+Pattern P-08,07-mac-studio,skills/apple-video-dna/style/patterns.md,78,skills/apple-video-dna/references/routing-table.md
+Pattern P-08,08-iphone-18-pro,skills/apple-video-dna/style/patterns.md,78,skills/apple-video-dna/references/routing-table.md
+Pattern P-08,10-homeview,skills/apple-video-dna/style/patterns.md,78,skills/apple-video-dna/references/routing-table.md
+Pattern P-08,11-macbook-neo,skills/apple-video-dna/style/patterns.md,78,skills/apple-video-dna/references/routing-table.md
+Pattern P-08,12-iphone-duo,skills/apple-video-dna/style/patterns.md,78,skills/apple-video-dna/references/routing-table.md
+Pattern P-09,05-iphone-17e,skills/apple-video-dna/style/patterns.md,97,skills/apple-video-dna/references/routing-table.md
+Pattern P-09,07-mac-studio,skills/apple-video-dna/style/patterns.md,97,skills/apple-video-dna/references/routing-table.md
+Pattern P-09,08-iphone-18-pro,skills/apple-video-dna/style/patterns.md,97,skills/apple-video-dna/references/routing-table.md
+Pattern P-09,09-iphone-air,skills/apple-video-dna/style/patterns.md,97,skills/apple-video-dna/references/routing-table.md
+Pattern P-09,10-homeview,skills/apple-video-dna/style/patterns.md,97,skills/apple-video-dna/references/routing-table.md
+Pattern P-09,11-macbook-neo,skills/apple-video-dna/style/patterns.md,97,skills/apple-video-dna/references/routing-table.md
+Pattern P-09,12-iphone-duo,skills/apple-video-dna/style/patterns.md,97,skills/apple-video-dna/references/routing-table.md
+Pattern P-10,12-iphone-duo,skills/apple-video-dna/style/patterns.md,119,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-01,01-mac-mini,skills/apple-video-dna/style/counterexamples.md,15,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-01,11-macbook-neo,skills/apple-video-dna/style/counterexamples.md,15,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-02,09-iphone-air,skills/apple-video-dna/style/counterexamples.md,20,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-02,10-homeview,skills/apple-video-dna/style/counterexamples.md,20,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-02,11-macbook-neo,skills/apple-video-dna/style/counterexamples.md,20,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-02,12-iphone-duo,skills/apple-video-dna/style/counterexamples.md,20,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,01-mac-mini,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,02-macbook-air,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,03-airpods,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,04-ipad-air,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,05-iphone-17e,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,06-ipad-mini,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,07-mac-studio,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,08-iphone-18-pro,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,09-iphone-air,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,10-homeview,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,11-macbook-neo,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-03,12-iphone-duo,skills/apple-video-dna/style/counterexamples.md,26,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-04,11-macbook-neo,skills/apple-video-dna/style/counterexamples.md,33,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-05,05-iphone-17e,skills/apple-video-dna/style/counterexamples.md,40,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-06,01-mac-mini,skills/apple-video-dna/style/counterexamples.md,46,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-06,02-macbook-air,skills/apple-video-dna/style/counterexamples.md,46,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-06,03-airpods,skills/apple-video-dna/style/counterexamples.md,46,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-06,04-ipad-air,skills/apple-video-dna/style/counterexamples.md,46,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-06,05-iphone-17e,skills/apple-video-dna/style/counterexamples.md,46,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-06,07-mac-studio,skills/apple-video-dna/style/counterexamples.md,46,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-06,08-iphone-18-pro,skills/apple-video-dna/style/counterexamples.md,46,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-06,09-iphone-air,skills/apple-video-dna/style/counterexamples.md,46,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-06,10-homeview,skills/apple-video-dna/style/counterexamples.md,46,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-06,11-macbook-neo,skills/apple-video-dna/style/counterexamples.md,46,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-06,12-iphone-duo,skills/apple-video-dna/style/counterexamples.md,46,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-07,05-iphone-17e,skills/apple-video-dna/style/counterexamples.md,65,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-07,12-iphone-duo,skills/apple-video-dna/style/counterexamples.md,65,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-08,03-airpods,skills/apple-video-dna/style/counterexamples.md,72,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-08,07-mac-studio,skills/apple-video-dna/style/counterexamples.md,72,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-08,08-iphone-18-pro,skills/apple-video-dna/style/counterexamples.md,72,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-08,11-macbook-neo,skills/apple-video-dna/style/counterexamples.md,72,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-08,12-iphone-duo,skills/apple-video-dna/style/counterexamples.md,72,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-09,02-macbook-air,skills/apple-video-dna/style/counterexamples.md,81,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-09,10-homeview,skills/apple-video-dna/style/counterexamples.md,81,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,01-mac-mini,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,02-macbook-air,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,03-airpods,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,04-ipad-air,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,05-iphone-17e,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,06-ipad-mini,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,07-mac-studio,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,08-iphone-18-pro,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,09-iphone-air,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,10-homeview,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,11-macbook-neo,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Counterexample CE-10,12-iphone-duo,skills/apple-video-dna/style/counterexamples.md,87,skills/apple-video-dna/references/routing-table.md
+Category CAT-A:,01-mac-mini,skills/apple-video-dna/style/category-styles.md,15,skills/apple-video-dna/references/routing-table.md
+Category CAT-A:,06-ipad-mini,skills/apple-video-dna/style/category-styles.md,15,skills/apple-video-dna/references/routing-table.md
+Category CAT-A:,07-mac-studio,skills/apple-video-dna/style/category-styles.md,15,skills/apple-video-dna/references/routing-table.md
+Category CAT-A:,08-iphone-18-pro,skills/apple-video-dna/style/category-styles.md,15,skills/apple-video-dna/references/routing-table.md
+Category CAT-A:,09-iphone-air,skills/apple-video-dna/style/category-styles.md,15,skills/apple-video-dna/references/routing-table.md
+Category CAT-A:,11-macbook-neo,skills/apple-video-dna/style/category-styles.md,15,skills/apple-video-dna/references/routing-table.md
+Category CAT-A:,12-iphone-duo,skills/apple-video-dna/style/category-styles.md,15,skills/apple-video-dna/references/routing-table.md
+Category CAT-B:,02-macbook-air,skills/apple-video-dna/style/category-styles.md,27,skills/apple-video-dna/references/routing-table.md
+Category CAT-B:,04-ipad-air,skills/apple-video-dna/style/category-styles.md,27,skills/apple-video-dna/references/routing-table.md
+Category CAT-B:,10-homeview,skills/apple-video-dna/style/category-styles.md,27,skills/apple-video-dna/references/routing-table.md
+Category CAT-C:,05-iphone-17e,skills/apple-video-dna/style/category-styles.md,37,skills/apple-video-dna/references/routing-table.md
+Category CAT-C:,10-homeview,skills/apple-video-dna/style/category-styles.md,37,skills/apple-video-dna/references/routing-table.md
+Category CAT-C:,11-macbook-neo,skills/apple-video-dna/style/category-styles.md,37,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,01-mac-mini,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,02-macbook-air,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,03-airpods,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,04-ipad-air,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,05-iphone-17e,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,06-ipad-mini,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,07-mac-studio,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,08-iphone-18-pro,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,09-iphone-air,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,10-homeview,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,11-macbook-neo,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+Style bible section 1 Film skeleton,12-iphone-duo,skills/apple-video-dna/style/style-bible.md,16,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",01-mac-mini,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",02-macbook-air,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",03-airpods,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",04-ipad-air,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",05-iphone-17e,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",06-ipad-mini,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",07-mac-studio,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",08-iphone-18-pro,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",09-iphone-air,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",10-homeview,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",11-macbook-neo,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+"Style bible section 2 Cut rhythm is a per-film choice, not a h",12-iphone-duo,skills/apple-video-dna/style/style-bible.md,24,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,01-mac-mini,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,02-macbook-air,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,03-airpods,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,04-ipad-air,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,05-iphone-17e,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,06-ipad-mini,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,07-mac-studio,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,08-iphone-18-pro,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,09-iphone-air,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,10-homeview,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,11-macbook-neo,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 3 Typography,12-iphone-duo,skills/apple-video-dna/style/style-bible.md,33,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,01-mac-mini,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,02-macbook-air,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,03-airpods,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,04-ipad-air,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,05-iphone-17e,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,06-ipad-mini,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,07-mac-studio,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,08-iphone-18-pro,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,09-iphone-air,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,10-homeview,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,11-macbook-neo,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+Style bible section 4 UI presentation,12-iphone-duo,skills/apple-video-dna/style/style-bible.md,48,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",01-mac-mini,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",02-macbook-air,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",03-airpods,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",04-ipad-air,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",05-iphone-17e,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",06-ipad-mini,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",07-mac-studio,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",08-iphone-18-pro,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",09-iphone-air,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",10-homeview,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",11-macbook-neo,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+"Style bible section 5 Motion and transitions (taxonomy, all an",12-iphone-duo,skills/apple-video-dna/style/style-bible.md,65,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,01-mac-mini,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,02-macbook-air,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,03-airpods,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,04-ipad-air,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,05-iphone-17e,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,06-ipad-mini,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,07-mac-studio,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,08-iphone-18-pro,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,09-iphone-air,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,10-homeview,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,11-macbook-neo,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 6 Color and light,12-iphone-duo,skills/apple-video-dna/style/style-bible.md,92,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),01-mac-mini,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),02-macbook-air,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),03-airpods,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),04-ipad-air,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),05-iphone-17e,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),06-ipad-mini,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),07-mac-studio,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),08-iphone-18-pro,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),09-iphone-air,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),10-homeview,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),11-macbook-neo,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 7 Audio-sync limits (standing),12-iphone-duo,skills/apple-video-dna/style/style-bible.md,106,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,01-mac-mini,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,02-macbook-air,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,03-airpods,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,04-ipad-air,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,05-iphone-17e,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,06-ipad-mini,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,07-mac-studio,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,08-iphone-18-pro,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,09-iphone-air,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,10-homeview,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,11-macbook-neo,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 8 End cards and titles,12-iphone-duo,skills/apple-video-dna/style/style-bible.md,123,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,01-mac-mini,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,02-macbook-air,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,03-airpods,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,04-ipad-air,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,05-iphone-17e,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,06-ipad-mini,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,07-mac-studio,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,08-iphone-18-pro,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,09-iphone-air,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,10-homeview,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,11-macbook-neo,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 9 Clock signature,12-iphone-duo,skills/apple-video-dna/style/style-bible.md,134,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,01-mac-mini,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,02-macbook-air,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,03-airpods,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,04-ipad-air,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,05-iphone-17e,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,06-ipad-mini,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,07-mac-studio,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,08-iphone-18-pro,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,09-iphone-air,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,10-homeview,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,11-macbook-neo,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Style bible section 10 Search by desired outcome,12-iphone-duo,skills/apple-video-dna/style/style-bible.md,156,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),09-iphone-air,skills/apple-video-dna/films/09-iphone-air/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/template.md,9,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/template.md,13,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/template.md,36,skills/apple-video-dna/references/routing-table.md
+Feasibility split,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/template.md,40,skills/apple-video-dna/references/routing-table.md
+Template D prompt,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",09-iphone-air,skills/apple-video-dna/films/09-iphone-air/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/GUIDE.md,40,skills/apple-video-dna/references/routing-table.md
+Color ledger,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/GUIDE.md,46,skills/apple-video-dna/references/routing-table.md
+Effects ledger,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/GUIDE.md,70,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/GUIDE.md,116,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,09-iphone-air,skills/apple-video-dna/films/09-iphone-air/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/template.md,9,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/template.md,15,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/template.md,29,skills/apple-video-dna/references/routing-table.md
+Feasibility split,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/template.md,33,skills/apple-video-dna/references/routing-table.md
+Template D prompt,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/GUIDE.md,40,skills/apple-video-dna/references/routing-table.md
+Color ledger,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/GUIDE.md,54,skills/apple-video-dna/references/routing-table.md
+Effects ledger,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/GUIDE.md,77,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/GUIDE.md,104,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,06-ipad-mini,skills/apple-video-dna/films/06-ipad-mini/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),07-mac-studio,skills/apple-video-dna/films/07-mac-studio/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/template.md,9,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/template.md,13,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/template.md,34,skills/apple-video-dna/references/routing-table.md
+Feasibility split,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/template.md,38,skills/apple-video-dna/references/routing-table.md
+Template D prompt,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",07-mac-studio,skills/apple-video-dna/films/07-mac-studio/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/GUIDE.md,42,skills/apple-video-dna/references/routing-table.md
+Color ledger,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/GUIDE.md,86,skills/apple-video-dna/references/routing-table.md
+Effects ledger,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/GUIDE.md,145,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/GUIDE.md,205,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,07-mac-studio,skills/apple-video-dna/films/07-mac-studio/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),02-macbook-air,skills/apple-video-dna/films/02-macbook-air/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/template.md,9,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/template.md,13,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/template.md,34,skills/apple-video-dna/references/routing-table.md
+Feasibility split,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/template.md,38,skills/apple-video-dna/references/routing-table.md
+Template D prompt,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",02-macbook-air,skills/apple-video-dna/films/02-macbook-air/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/GUIDE.md,44,skills/apple-video-dna/references/routing-table.md
+Color ledger,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/GUIDE.md,59,skills/apple-video-dna/references/routing-table.md
+Effects ledger,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/GUIDE.md,80,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/GUIDE.md,102,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,02-macbook-air,skills/apple-video-dna/films/02-macbook-air/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),03-airpods,skills/apple-video-dna/films/03-airpods/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,03-airpods,skills/apple-video-dna/films/03-airpods/template.md,9,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,03-airpods,skills/apple-video-dna/films/03-airpods/template.md,15,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,03-airpods,skills/apple-video-dna/films/03-airpods/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,03-airpods,skills/apple-video-dna/films/03-airpods/template.md,30,skills/apple-video-dna/references/routing-table.md
+Feasibility split,03-airpods,skills/apple-video-dna/films/03-airpods/template.md,34,skills/apple-video-dna/references/routing-table.md
+Template D prompt,03-airpods,skills/apple-video-dna/films/03-airpods/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,03-airpods,skills/apple-video-dna/films/03-airpods/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,03-airpods,skills/apple-video-dna/films/03-airpods/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",03-airpods,skills/apple-video-dna/films/03-airpods/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,03-airpods,skills/apple-video-dna/films/03-airpods/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,03-airpods,skills/apple-video-dna/films/03-airpods/GUIDE.md,43,skills/apple-video-dna/references/routing-table.md
+Color ledger,03-airpods,skills/apple-video-dna/films/03-airpods/GUIDE.md,54,skills/apple-video-dna/references/routing-table.md
+Effects ledger,03-airpods,skills/apple-video-dna/films/03-airpods/GUIDE.md,72,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,03-airpods,skills/apple-video-dna/films/03-airpods/GUIDE.md,92,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,03-airpods,skills/apple-video-dna/films/03-airpods/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,03-airpods,skills/apple-video-dna/films/03-airpods/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/template.md,11,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/template.md,15,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/template.md,35,skills/apple-video-dna/references/routing-table.md
+Feasibility split,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/template.md,39,skills/apple-video-dna/references/routing-table.md
+Template D prompt,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/GUIDE.md,38,skills/apple-video-dna/references/routing-table.md
+Color ledger,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/GUIDE.md,46,skills/apple-video-dna/references/routing-table.md
+Effects ledger,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/GUIDE.md,87,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/GUIDE.md,142,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,11-macbook-neo,skills/apple-video-dna/films/11-macbook-neo/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),01-mac-mini,skills/apple-video-dna/films/01-mac-mini/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/template.md,9,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/template.md,13,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/template.md,24,skills/apple-video-dna/references/routing-table.md
+Feasibility split,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/template.md,28,skills/apple-video-dna/references/routing-table.md
+Template D prompt,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",01-mac-mini,skills/apple-video-dna/films/01-mac-mini/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/GUIDE.md,45,skills/apple-video-dna/references/routing-table.md
+Color ledger,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/GUIDE.md,52,skills/apple-video-dna/references/routing-table.md
+Effects ledger,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/GUIDE.md,60,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/GUIDE.md,67,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,01-mac-mini,skills/apple-video-dna/films/01-mac-mini/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),10-homeview,skills/apple-video-dna/films/10-homeview/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,10-homeview,skills/apple-video-dna/films/10-homeview/template.md,9,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,10-homeview,skills/apple-video-dna/films/10-homeview/template.md,13,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,10-homeview,skills/apple-video-dna/films/10-homeview/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,10-homeview,skills/apple-video-dna/films/10-homeview/template.md,31,skills/apple-video-dna/references/routing-table.md
+Feasibility split,10-homeview,skills/apple-video-dna/films/10-homeview/template.md,37,skills/apple-video-dna/references/routing-table.md
+Template D prompt,10-homeview,skills/apple-video-dna/films/10-homeview/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,10-homeview,skills/apple-video-dna/films/10-homeview/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,10-homeview,skills/apple-video-dna/films/10-homeview/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",10-homeview,skills/apple-video-dna/films/10-homeview/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,10-homeview,skills/apple-video-dna/films/10-homeview/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,10-homeview,skills/apple-video-dna/films/10-homeview/GUIDE.md,39,skills/apple-video-dna/references/routing-table.md
+Color ledger,10-homeview,skills/apple-video-dna/films/10-homeview/GUIDE.md,49,skills/apple-video-dna/references/routing-table.md
+Effects ledger,10-homeview,skills/apple-video-dna/films/10-homeview/GUIDE.md,100,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,10-homeview,skills/apple-video-dna/films/10-homeview/GUIDE.md,211,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,10-homeview,skills/apple-video-dna/films/10-homeview/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,10-homeview,skills/apple-video-dna/films/10-homeview/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/template.md,9,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/template.md,13,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/template.md,32,skills/apple-video-dna/references/routing-table.md
+Feasibility split,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/template.md,36,skills/apple-video-dna/references/routing-table.md
+Template D prompt,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/GUIDE.md,46,skills/apple-video-dna/references/routing-table.md
+Color ledger,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/GUIDE.md,62,skills/apple-video-dna/references/routing-table.md
+Effects ledger,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/GUIDE.md,141,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/GUIDE.md,230,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,05-iphone-17e,skills/apple-video-dna/films/05-iphone-17e/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/template.md,9,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/template.md,13,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/template.md,35,skills/apple-video-dna/references/routing-table.md
+Feasibility split,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/template.md,39,skills/apple-video-dna/references/routing-table.md
+Template D prompt,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/GUIDE.md,40,skills/apple-video-dna/references/routing-table.md
+Color ledger,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/GUIDE.md,46,skills/apple-video-dna/references/routing-table.md
+Effects ledger,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/GUIDE.md,68,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/GUIDE.md,128,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,12-iphone-duo,skills/apple-video-dna/films/12-iphone-duo/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),04-ipad-air,skills/apple-video-dna/films/04-ipad-air/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/template.md,9,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/template.md,13,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/template.md,33,skills/apple-video-dna/references/routing-table.md
+Feasibility split,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/template.md,37,skills/apple-video-dna/references/routing-table.md
+Template D prompt,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",04-ipad-air,skills/apple-video-dna/films/04-ipad-air/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/GUIDE.md,44,skills/apple-video-dna/references/routing-table.md
+Color ledger,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/GUIDE.md,58,skills/apple-video-dna/references/routing-table.md
+Effects ledger,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/GUIDE.md,80,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/GUIDE.md,120,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,04-ipad-air,skills/apple-video-dna/films/04-ipad-air/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Film grammar (GUIDE),08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/GUIDE.md,1,skills/apple-video-dna/references/routing-table.md
+Template A narrative 15s and 30s,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/template.md,9,skills/apple-video-dna/references/routing-table.md
+Template B timed shotlist,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/template.md,13,skills/apple-video-dna/references/routing-table.md
+Template C scene-spec,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/template.md,1,skills/apple-video-dna/references/routing-table.md
+Template F audio brief,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/template.md,37,skills/apple-video-dna/references/routing-table.md
+Feasibility split,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/template.md,41,skills/apple-video-dna/references/routing-table.md
+Template D prompt,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/prompt.txt,1,skills/apple-video-dna/references/routing-table.md
+Template E build recipe,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/recipe.md,1,skills/apple-video-dna/references/routing-table.md
+Section 5 scorecard and open items,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/verify.md,1,skills/apple-video-dna/references/routing-table.md
+"Section 2 chapter (8-point analysis, shot table)",08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/source-extract.md,1,skills/apple-video-dna/references/routing-table.md
+30p frame-grid findings,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/frame-grid.md,1,skills/apple-video-dna/references/routing-table.md
+Text ledger,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/GUIDE.md,44,skills/apple-video-dna/references/routing-table.md
+Color ledger,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/GUIDE.md,56,skills/apple-video-dna/references/routing-table.md
+Effects ledger,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/GUIDE.md,136,skills/apple-video-dna/references/routing-table.md
+Hierarchy ledger,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/GUIDE.md,269,skills/apple-video-dna/references/routing-table.md
+Per-shot elements,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/elements.json,1,skills/apple-video-dna/references/routing-table.md
+Template B shotlist.json,08-iphone-18-pro,skills/apple-video-dna/films/08-iphone-18-pro/shotlist.json,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,01-mac-mini,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,02-macbook-air,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,03-airpods,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,04-ipad-air,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,05-iphone-17e,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,06-ipad-mini,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,07-mac-studio,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,08-iphone-18-pro,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,09-iphone-air,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,10-homeview,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,11-macbook-neo,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Evidence limits,12-iphone-duo,skills/apple-video-dna/references/evidence-limits.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,01-mac-mini,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,02-macbook-air,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,03-airpods,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,04-ipad-air,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,05-iphone-17e,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,06-ipad-mini,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,07-mac-studio,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,08-iphone-18-pro,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,09-iphone-air,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,10-homeview,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,11-macbook-neo,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Frame-label conventions and conflicts,12-iphone-duo,skills/apple-video-dna/style/reconciliation.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),01-mac-mini,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),02-macbook-air,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),03-airpods,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),04-ipad-air,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),05-iphone-17e,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),06-ipad-mini,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),07-mac-studio,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),08-iphone-18-pro,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),09-iphone-air,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),10-homeview,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),11-macbook-neo,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md
+Typography (fonts never named),12-iphone-duo,skills/apple-video-dna/style/typography.md,1,skills/apple-video-dna/references/routing-table.md

@@ -1,0 +1,520 @@
+{
+ "film": "MacBook Air",
+ "folder": "02-macbook-air",
+ "timebase_fps": "24000/1001",
+ "note": "Mechanically parsed from the study chronological shot table. Strings and clauses are the study's words. Tags are the study's, unchanged; null means the row has no tag. Colour is words only, no hex. NOT_RECORDED where the study says UNKNOWN. Frame bases: see style/reconciliation.md row 7.",
+ "chapter_strings": [
+  "UP TO 9X",
+  "Great ideas",
+  "with M5",
+  "THE NEW MACBOOK AIR",
+  "FASTER AI PERFORMANCE",
+  "AI Magnetic Analysis",
+  "UP TO 18 HOURS OF BATTERY LIFE",
+  "Starting at 16GB of unified memory",
+  "AND 512GB OF STORAGE",
+  "Great ideas / start here",
+  "The new MacBook Air",
+  "Let's Start",
+  "M5",
+  "Do more faster with M5",
+  "UP TO 18 HOURS",
+  "16GB unified memory",
+  "512GB OF STORAGE",
+  "Air.key",
+  "Up_to_9x.pxd",
+  "Trailrunner_v07.final",
+  "Great ideas start here",
+  "here",
+  "6:15 p.m.",
+  "Do more faster with"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "frame_start": 1,
+   "frame_end_exclusive": 78,
+   "dur_f": 77,
+   "dur_s": 3.212,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "THOMPSON 7"
+   ],
+   "type_words": [
+    "logo"
+   ],
+   "color_clauses": [
+    "OBSERVED: lived-in bedroom, silver MacBook lid",
+    "warm lamp light"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [
+    "static-to-settle camera"
+   ],
+   "hierarchy_clauses": [
+    "Apple logo) on wooden desk, THOMPSON 7 jersey poster"
+   ],
+   "study_wording": "OBSERVED: lived-in bedroom, silver MacBook lid (Apple logo) on wooden desk, THOMPSON 7 jersey poster; man leans in, hands on deck; warm lamp light; static-to-settle camera",
+   "source_page": 15
+  },
+  {
+   "id": "S2",
+   "frame_start": 78,
+   "frame_end_exclusive": 91,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "right"
+   ],
+   "color_clauses": [
+    "OBSERVED: ECU man's eyes/nose, warm key light frame right, shallow depth"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "OBSERVED: ECU man's eyes/nose, warm key light frame right, shallow depth"
+   ],
+   "study_wording": "OBSERVED: ECU man's eyes/nose, warm key light frame right, shallow depth; subtle eye movement, gaze down",
+   "source_page": 15
+  },
+  {
+   "id": "S3",
+   "frame_start": 91,
+   "frame_end_exclusive": 110,
+   "dur_f": 19,
+   "dur_s": 0.792,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "About",
+    "Shop"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "THRML"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "text doc, 'About', purple panel, THRML 'Shop' $15.00"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: side angle open MacBook on desk; overlapping app windows (text doc, 'About', purple panel, THRML 'Shop' $15.00); hands at trackpad",
+   "source_page": 15
+  },
+  {
+   "id": "S4",
+   "frame_start": 110,
+   "frame_end_exclusive": 251,
+   "dur_f": 141,
+   "dur_s": 5.881,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "THE NEW MACBOOK AIR",
+    "Air.key"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "THRML"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "Keynote build types 'THE NEW MACBOOK AIR' f212-225 on 'Air.key' cyan-cloud slide"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [
+    "Keynote build types 'THE NEW MACBOOK AIR' f212-225 on 'Air.key' cyan-cloud slide"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: full-frame screen: THRML Website Design tool; Mission Control collage (tier list, fonts, clocks/alarms, map, Lightroom, Illustrator poster, Keynote); Keynote build types 'THE NEW MACBOOK AIR' f212-225 on 'Air.key' cyan-cloud slide",
+   "source_page": 15
+  },
+  {
+   "id": "S5",
+   "frame_start": 251,
+   "frame_end_exclusive": 258,
+   "dur_f": 7,
+   "dur_s": 0.292,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: typing close-up on backlit keyboard, natural light"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: typing close-up on backlit keyboard, natural light",
+   "source_page": 15
+  },
+  {
+   "id": "S6",
+   "frame_start": 258,
+   "frame_end_exclusive": 266,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "right"
+   ],
+   "color_clauses": [],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [
+    "taps, scroll gesture"
+   ],
+   "hierarchy_clauses": [
+    "OBSERVED: right hand on trackpad close-up"
+   ],
+   "study_wording": "OBSERVED: right hand on trackpad close-up; taps, scroll gesture",
+   "source_page": 15
+  },
+  {
+   "id": "S7",
+   "frame_start": 266,
+   "frame_end_exclusive": 277,
+   "dur_f": 11,
+   "dur_s": 0.459,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "screen edge shows bright gradient image"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: low side angle from behind keyboard; typing; screen edge shows bright gradient image",
+   "source_page": 15
+  },
+  {
+   "id": "S8",
+   "frame_start": 277,
+   "frame_end_exclusive": 360,
+   "dur_f": 83,
+   "dur_s": 3.462,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Do hard_cut more faster with"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "M5"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "M5chip- PingPong_v06_02) and red creature animation playback"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: rapid push into Mission Control collage: many windows incl 'Do hard_cut more faster with' + M5 chip PingPong animation"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: rapid push into Mission Control collage: many windows incl 'Do hard_cut more faster with' + M5 chip PingPong animation (M5chip- PingPong_v06_02) and red creature animation playback",
+   "source_page": 15
+  },
+  {
+   "id": "S9",
+   "frame_start": 360,
+   "frame_end_exclusive": 398,
+   "dur_f": 38,
+   "dur_s": 1.585,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "UP TO 9X"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [
+    "OBSERVED: pull-back to real-world desk, collage now within screen"
+   ],
+   "hierarchy_clauses": [
+    "giant hand drags windows"
+   ],
+   "study_wording": "OBSERVED: pull-back to real-world desk, collage now within screen; giant hand drags windows (page curl); 'UP TO 9X' window scales toward fullscreen",
+   "source_page": 15
+  },
+  {
+   "id": "S10",
+   "frame_start": 398,
+   "frame_end_exclusive": 639,
+   "dur_f": 241,
+   "dur_s": 10.052,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Up_to_9x.pxd",
+    "UP TO 9X",
+    "FASTER AI PERFORMANCE",
+    "Trailrunner_v07.final",
+    "UP TO 18 HOURS OF BATTERY LIFE"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "FCP",
+    "ZOOM-OUT REVEAL"
+   ],
+   "type_words": [
+    "word"
+   ],
+   "color_clauses": [
+    "overlay -> true color volcano footage"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [
+    "OBSERVED: fullscreen design tool 'Up_to_9x.pxd': 'UP TO 9X' + 'FASTER AI PERFORMANCE' builds f398-441",
+    "ZOOM-OUT REVEAL f510",
+    "'UP TO 18 HOURS OF BATTERY LIFE' word build f514-531",
+    "menu-bar zoom f602"
+   ],
+   "hierarchy_clauses": [
+    "'UP TO 18 HOURS OF BATTERY LIFE' word build f514-531"
+   ],
+   "study_wording": "OBSERVED: fullscreen design tool 'Up_to_9x.pxd': 'UP TO 9X' + 'FASTER AI PERFORMANCE' builds f398-441; FCP editor 'Trailrunner_v07.final' Magnetic Mask AI Magnetic Analysis 0->100% f452-509; ZOOM-OUT REVEAL f510 (overlay -> true color volcano footage); 'UP TO 18 HOURS OF BATTERY LIFE' word build f514-531; glitch; tv.apple.com soccer Safari panel f576+; menu-bar zoom f602; Rob Messages banner f624-637",
+   "source_page": 15
+  },
+  {
+   "id": "S11",
+   "frame_start": 639,
+   "frame_end_exclusive": 652,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: trackpad close-up, fingers tap/drag; photo thumbnail strip on screen edge",
+   "source_page": 15
+  },
+  {
+   "id": "S12",
+   "frame_start": 652,
+   "frame_end_exclusive": 781,
+   "dur_f": 129,
+   "dur_s": 5.38,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "UP TO 18 HOURS OF",
+    "Starting at 16GB of unified memory",
+    "AND 512GB OF STORAGE"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "FCP",
+    "THRML"
+   ],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [
+    "OBSERVED: wide desktop split: FCP 'UP TO 18 HOURS OF' over true-color volcano + Safari tv.apple.com + Rob banner"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [
+    "'Starting at 16GB of unified memory' build f654-683",
+    "GarageBand sticky cascade",
+    "'AND 512GB OF STORAGE' build f723-765",
+    "scrolls off top"
+   ],
+   "hierarchy_clauses": [
+    "scrolls off top"
+   ],
+   "study_wording": "OBSERVED: wide desktop split: FCP 'UP TO 18 HOURS OF' over true-color volcano + Safari tv.apple.com + Rob banner; 'Starting at 16GB of unified memory' build f654-683; GarageBand sticky cascade; THRML Moodboard curl f703-712; 'AND 512GB OF STORAGE' build f723-765 (scrolls off top)",
+   "source_page": 15
+  },
+  {
+   "id": "S13",
+   "frame_start": 781,
+   "frame_end_exclusive": 871,
+   "dur_f": 90,
+   "dur_s": 3.754,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Great ideas / start here"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "white document panel f805",
+    "white wipe f809-812"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [
+    "white wipe f809-812",
+    "typewriter 'Great ideas / start here' f813-853, hold",
+    "zoom-out f870"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: dense desktop collage (Reminders checklist, Numbers $1,552 income, Calendar swoop f785, singer card f793); white document panel f805; white wipe f809-812; typewriter 'Great ideas / start here' f813-853, hold; zoom-out f870",
+   "source_page": 15
+  },
+  {
+   "id": "S14",
+   "frame_start": 871,
+   "frame_end_exclusive": 889,
+   "dur_f": 18,
+   "dur_s": 0.751,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "warm interior"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: ECU man's mouth/chin, short beard; warm interior; subtle lip motion",
+   "source_page": 15
+  },
+  {
+   "id": "S15",
+   "frame_start": 889,
+   "frame_end_exclusive": 902,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Great ideas start here"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [
+    "OBSERVED: top-down sky-blue MacBook Air on desk, hands on keyboard/trackpad"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "OBSERVED: top-down sky-blue MacBook Air on desk, hands on keyboard/trackpad"
+   ],
+   "study_wording": "OBSERVED: top-down sky-blue MacBook Air on desk, hands on keyboard/trackpad; screen shows 'Great ideas start here' doc with calendar strip + image panel",
+   "source_page": 15
+  },
+  {
+   "id": "S16",
+   "frame_start": 902,
+   "frame_end_exclusive": 916,
+   "dur_f": 14,
+   "dur_s": 0.584,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "t ideas / rt here",
+    "here"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: fullscreen cropped document text ('t ideas / rt here'), blue caret",
+    "blue selection covers 'here' f905-915"
+   ],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [
+    "slow drift"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: fullscreen cropped document text ('t ideas / rt here'), blue caret; slow drift; blue selection covers 'here' f905-915",
+   "source_page": 15
+  },
+  {
+   "id": "S17",
+   "frame_start": 916,
+   "frame_end_exclusive": 1081,
+   "dur_f": 165,
+   "dur_s": 6.882,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "6:15 p.m.",
+    "The new MacBook Air",
+    "with M5"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "USB-C"
+   ],
+   "type_words": [
+    "legal",
+    "logo",
+    "title",
+    "top"
+   ],
+   "color_clauses": [
+    "red articulated lamp, pencil cup, books, '6:15 p.m.' poster"
+   ],
+   "boundary_class": "film_end",
+   "boundary_text": "film_end",
+   "effect_clauses": [
+    "MacBook Air photo-grid re-layout f917-928, push-in f929-960",
+    "laptop RISES and floats f961-980, rotates to thinness profile",
+    "static end-card hold to f1080",
+    "no fade-out, no Apple logo card"
+   ],
+   "hierarchy_clauses": [
+    "title 'The new MacBook Air' + legal line f982",
+    "laptop exits top ~f1016",
+    "no fade-out, no Apple logo card"
+   ],
+   "study_wording": "OBSERVED: studio room wide: man walks past desk (red articulated lamp, pencil cup, books, '6:15 p.m.' poster); MacBook Air photo-grid re-layout f917-928, push-in f929-960; laptop RISES and floats f961-980, rotates to thinness profile (two USB-C ports); title 'The new MacBook Air' + legal line f982; laptop exits top ~f1016; 'with M5' added f1037; static end-card hold to f1080 (no fade-out, no Apple logo card)",
+   "source_page": 16
+  }
+ ]
+}

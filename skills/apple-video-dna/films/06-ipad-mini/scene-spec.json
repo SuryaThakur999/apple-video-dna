@@ -1,0 +1,57 @@
+{
+  "timebase": "24000/1001",
+  "duration_s": 15,
+  "design": "slow shots (~3.2s), world-joining morphs instead of cuts",
+  "scenes": [
+    {
+      "id": "world_A",
+      "span_s": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "morph_AB",
+      "span_s": [
+        2,
+        5.2
+      ],
+      "type": "match-morph",
+      "frames": 15
+    },
+    {
+      "id": "dive_in",
+      "span_s": [
+        5.2,
+        8.4
+      ],
+      "type": "push-into-screen content bridge"
+    },
+    {
+      "id": "morph_BC",
+      "span_s": [
+        8.4,
+        11.6
+      ],
+      "type": "match-morph"
+    },
+    {
+      "id": "hero",
+      "span_s": [
+        11.6,
+        13
+      ]
+    },
+    {
+      "id": "endcard",
+      "span_s": [
+        13,
+        15
+      ]
+    }
+  ],
+  "color": {
+    "grade": "soft storybook, stable within shot",
+    "hue_cycling": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "scene-spec (Apple Video DNA template section C, as published)",
+  "description": "Permissive on purpose: the study's section C blocks differ per film (design, cut_style, captions, morphs, and so on). Only the fields every block has are required. This file is a reference copy of section C, never edited by a role.",
+  "type": "object",
+  "required": ["timebase", "duration_s", "scenes"],
+  "properties": {
+    "timebase": { "type": "string", "pattern": "^[0-9]+/[0-9]+$", "description": "Frame rate as a fraction, e.g. 24000/1001, 30000/1001 or 30/1." },
+    "duration_s": { "type": "number", "exclusiveMinimum": 0 },
+    "design": { "type": "string" },
+    "cuts": { "type": "array", "items": { "type": "object", "properties": { "at_s": { "type": "number" }, "type": { "type": "string" }, "anchor": { "type": "string" } } } },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": { "type": "string" },
+          "type": { "type": "string" },
+          "span_s": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }
+        },
+        "additionalProperties": true
+      }
+    },
+    "color": { "type": "object" }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,51 @@
+{
+ "film": "Mac mini",
+ "template_sum_s": 15.0,
+ "timebase_fps": "24000/1001",
+ "template_15s": {
+  "source": "Template 1 part B",
+  "note": "Rows with ranges (for example 2-6 0.55s ea) are expanded to one row per shot; the sum is template_sum_s. Original template timings from the study; the study gives no per-row provenance tag, so tag is null. Timing for the build comes from here.",
+  "rows": [
+   {
+    "id": "T1",
+    "dur_text": "12.9s",
+    "dur_s": 12.9,
+    "dur_f": null,
+    "each": false,
+    "text": "continuous object + morphing slow continuous camera object, CGI in-shot screen builds worlds flow worlds only",
+    "tag": null,
+    "source_page": 134
+   },
+   {
+    "id": "T2",
+    "dur_text": "2.1s",
+    "dur_s": 2.1,
+    "dur_f": null,
+    "each": false,
+    "text": "static logo/lockup + legal none (enter via match cut) type on black none",
+    "tag": null,
+    "source_page": 134
+   }
+  ]
+ },
+ "measured_shots": {
+  "source": "chapter chronological shot table",
+  "note": "Real durations of the source film shots in frames; tag is the study row tag (null if none).",
+  "rows": [
+   {
+    "id": "S1",
+    "dur_f": 856,
+    "dur_s": 35.702,
+    "tag": "OBSERVED",
+    "source_page": 9
+   },
+   {
+    "id": "S2",
+    "dur_f": 53,
+    "dur_s": 2.211,
+    "tag": "OBSERVED",
+    "source_page": 9
+   }
+  ]
+ }
+}

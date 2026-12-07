@@ -1,0 +1,859 @@
+{
+ "film": "iPad Air",
+ "folder": "04-ipad-air",
+ "timebase_fps": "24000/1001",
+ "note": "Mechanically parsed from the study chronological shot table. Strings and clauses are the study's words. Tags are the study's, unchanged; null means the row has no tag. Colour is words only, no hex. NOT_RECORDED where the study says UNKNOWN. Frame bases: see style/reconciliation.md row 7.",
+ "chapter_strings": [
+  "Beth's Farm",
+  "Introducing the new iPad Air",
+  "Boosted by M4",
+  "making-of",
+  "Pencil Pro precision",
+  "Seamless multitasking",
+  "SPRING SEMESTER PROJECT",
+  "Liquid Retina display",
+  "All-day-looong battery",
+  "The new iPad Air",
+  "Just landed",
+  "All- day-looong battery",
+  "Boosted by X"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "frame_start": 1,
+   "frame_end_exclusive": 60,
+   "dur_f": 59,
+   "dur_s": 2.461,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Introducing the new iPad Air"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "title"
+   ],
+   "color_clauses": [
+    "maroon backpack with lavender iPad Air tucked behind it"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "title overlay 'Introducing the new iPad Air'"
+   ],
+   "study_wording": "OBSERVED: sunlit cafe interior, floor-level camera; maroon backpack with lavender iPad Air tucked behind it; title overlay 'Introducing the new iPad Air'",
+   "source_page": 26
+  },
+  {
+   "id": "S2",
+   "frame_start": 60,
+   "frame_end_exclusive": 103,
+   "dur_f": 43,
+   "dur_s": 1.793,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "lavender iPad back seen blurred through liquid"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "lavender iPad back seen blurred through liquid"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: sparkling-water glass macro; lavender iPad back seen blurred through liquid (product rhyme)",
+   "source_page": 26
+  },
+  {
+   "id": "S3",
+   "frame_start": 103,
+   "frame_end_exclusive": 136,
+   "dur_f": 33,
+   "dur_s": 1.376,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "presented 90deg rotated"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: overhead cafe table, iPad Notes app with handwriting; presented 90deg rotated",
+   "source_page": 26
+  },
+  {
+   "id": "S4",
+   "frame_start": 136,
+   "frame_end_exclusive": 199,
+   "dur_f": 63,
+   "dur_s": 2.628,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Boosted by M4"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: CGI x-ray of iPad internals, glowing M4 chip, 'Boosted by M4' text",
+    "push-in"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: CGI x-ray of iPad internals, glowing M4 chip, 'Boosted by M4' text; push-in; 90deg orientation preserved across cut",
+   "source_page": 26
+  },
+  {
+   "id": "S5",
+   "frame_start": 199,
+   "frame_end_exclusive": 245,
+   "dur_f": 46,
+   "dur_s": 1.919,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: espresso machine group head, hand on red lever, steam/frothing"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: espresso machine group head, hand on red lever, steam/frothing",
+   "source_page": 26
+  },
+  {
+   "id": "S6",
+   "frame_start": 245,
+   "frame_end_exclusive": 294,
+   "dur_f": 49,
+   "dur_s": 2.044,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: extreme macro espresso drip",
+   "source_page": 26
+  },
+  {
+   "id": "S7",
+   "frame_start": 294,
+   "frame_end_exclusive": 316,
+   "dur_f": 22,
+   "dur_s": 0.918,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: overhead pour into glass cup",
+   "source_page": 26
+  },
+  {
+   "id": "S8",
+   "frame_start": 316,
+   "frame_end_exclusive": 366,
+   "dur_f": 50,
+   "dur_s": 2.085,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: iPad screen close-up, 3D-modeling app with blue balloon model being manipulated"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: iPad screen close-up, 3D-modeling app with blue balloon model being manipulated",
+   "source_page": 27
+  },
+  {
+   "id": "S9",
+   "frame_start": 366,
+   "frame_end_exclusive": 397,
+   "dur_f": 31,
+   "dur_s": 1.293,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Pencil Pro precision"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: floating Apple Pencil macro over reclining person"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: floating Apple Pencil macro over reclining person; 'Pencil Pro precision' overlay",
+   "source_page": 27
+  },
+  {
+   "id": "S10",
+   "frame_start": 397,
+   "frame_end_exclusive": 451,
+   "dur_f": 54,
+   "dur_s": 2.252,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "OBSERVED: overhead top-down person walking with lilac iPad Air"
+   ],
+   "study_wording": "OBSERVED: overhead top-down person walking with lilac iPad Air; long shadows (skateboarder-shadow beat)",
+   "source_page": 27
+  },
+  {
+   "id": "S11",
+   "frame_start": 451,
+   "frame_end_exclusive": 496,
+   "dur_f": 45,
+   "dur_s": 1.877,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: worm's-eye low-angle jumper silhouetted against sun flare"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: worm's-eye low-angle jumper silhouetted against sun flare",
+   "source_page": 27
+  },
+  {
+   "id": "S12",
+   "frame_start": 496,
+   "frame_end_exclusive": 525,
+   "dur_f": 29,
+   "dur_s": 1.21,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Seamless multitasking"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: hands holding iPad landscape, stacked multitasking windows"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: hands holding iPad landscape, stacked multitasking windows; 'Seamless multitasking' overlay",
+   "source_page": 27
+  },
+  {
+   "id": "S13",
+   "frame_start": 525,
+   "frame_end_exclusive": 555,
+   "dur_f": 30,
+   "dur_s": 1.251,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: close-up finger swiping multitasking UI, frontal overhead view of iPad in two hands, purple wallpaper"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: close-up finger swiping multitasking UI, frontal overhead view of iPad in two hands, purple wallpaper",
+   "source_page": 27
+  },
+  {
+   "id": "S14",
+   "frame_start": 555,
+   "frame_end_exclusive": 573,
+   "dur_f": 18,
+   "dur_s": 0.751,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [
+    "brick wall, window light, sleeve"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: low-angle macro of fingertip on glass through prismatic chromatic flare",
+    "whip- blur span to f572",
+    "next cut lands f573 on blur tail"
+   ],
+   "hierarchy_clauses": [
+    "room background"
+   ],
+   "study_wording": "OBSERVED: low-angle macro of fingertip on glass through prismatic chromatic flare; room background (brick wall, window light, sleeve); whip- blur span to f572; next cut lands f573 on blur tail",
+   "source_page": 27
+  },
+  {
+   "id": "S15",
+   "frame_start": 573,
+   "frame_end_exclusive": 603,
+   "dur_f": 30,
+   "dur_s": 1.251,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: woman reclining on park bench with iPad, presented 90deg rotated",
+    "cut lands on blur tail"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: woman reclining on park bench with iPad, presented 90deg rotated; cut lands on blur tail; eye/head motion f595-596",
+   "source_page": 27
+  },
+  {
+   "id": "S16",
+   "frame_start": 603,
+   "frame_end_exclusive": 634,
+   "dur_f": 31,
+   "dur_s": 1.293,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "SPRING SEMESTER PROJECT"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: iPad screen in dark surroundings, dark-canvas Freeform board 'SPRING SEMESTER PROJECT' with file cards"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: iPad screen in dark surroundings, dark-canvas Freeform board 'SPRING SEMESTER PROJECT' with file cards",
+   "source_page": 27
+  },
+  {
+   "id": "S17",
+   "frame_start": 634,
+   "frame_end_exclusive": 655,
+   "dur_f": 21,
+   "dur_s": 0.876,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: fullscreen macro of finger dragging a file card across the board, green '+' drop target"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: fullscreen macro of finger dragging a file card across the board, green '+' drop target",
+   "source_page": 27
+  },
+  {
+   "id": "S18",
+   "frame_start": 655,
+   "frame_end_exclusive": 705,
+   "dur_f": 50,
+   "dur_s": 2.085,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: backlit person holding pink balloon against buildings/trees"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: backlit person holding pink balloon against buildings/trees"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: backlit person holding pink balloon against buildings/trees; balloon inflating/growing through the shot",
+   "source_page": 27
+  },
+  {
+   "id": "S19",
+   "frame_start": 705,
+   "frame_end_exclusive": 730,
+   "dur_f": 25,
+   "dur_s": 1.043,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "red center, purple/pink/white/blue) filling frame, floating"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "red center, purple/pink/white/blue) filling frame, floating"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: cluster of glossy balloons (red center, purple/pink/white/blue) filling frame, floating",
+   "source_page": 27
+  },
+  {
+   "id": "S20",
+   "frame_start": 730,
+   "frame_end_exclusive": 767,
+   "dur_f": 37,
+   "dur_s": 1.543,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Liquid Retina display"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: match-cut reveal - the balloon scene is video playing on an iPad held in hands"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: match-cut reveal - the balloon scene is video playing on an iPad held in hands; 'Liquid Retina display' overlay",
+   "source_page": 27
+  },
+  {
+   "id": "S21",
+   "frame_start": 767,
+   "frame_end_exclusive": 792,
+   "dur_f": 25,
+   "dur_s": 1.043,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "fast swipe motion blur f772"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: close-up hand swiping iPad outdoors; fast swipe motion blur f772 (no cut)",
+   "source_page": 27
+  },
+  {
+   "id": "S22",
+   "frame_start": 792,
+   "frame_end_exclusive": 822,
+   "dur_f": 30,
+   "dur_s": 1.251,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "OBSERVED: frosted glass with Apple-logo silhouette and hand behind it"
+   ],
+   "study_wording": "OBSERVED: frosted glass with Apple-logo silhouette and hand behind it",
+   "source_page": 27
+  },
+  {
+   "id": "S23",
+   "frame_start": 822,
+   "frame_end_exclusive": 863,
+   "dur_f": 41,
+   "dur_s": 1.71,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: dog jumping for orange frisbee in park, slow motion"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: dog jumping for orange frisbee in park, slow motion",
+   "source_page": 27
+  },
+  {
+   "id": "S24",
+   "frame_start": 863,
+   "frame_end_exclusive": 912,
+   "dur_f": 49,
+   "dur_s": 2.044,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "camera rotated"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: hand writing math equations on chalkboard; camera rotated",
+   "source_page": 27
+  },
+  {
+   "id": "S25",
+   "frame_start": 912,
+   "frame_end_exclusive": 940,
+   "dur_f": 28,
+   "dur_s": 1.168,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: person holding iPad Air outdoors",
+    "presented 180deg rotated"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: person holding iPad Air outdoors; presented 180deg rotated",
+   "source_page": 27
+  },
+  {
+   "id": "S26",
+   "frame_start": 940,
+   "frame_end_exclusive": 970,
+   "dur_f": 30,
+   "dur_s": 1.251,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: overhead food table with drinks",
+   "source_page": 27
+  },
+  {
+   "id": "S27",
+   "frame_start": 970,
+   "frame_end_exclusive": 992,
+   "dur_f": 22,
+   "dur_s": 0.918,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: close-up finger on iPad screen edge",
+   "source_page": 27
+  },
+  {
+   "id": "S28",
+   "frame_start": 992,
+   "frame_end_exclusive": 1027,
+   "dur_f": 35,
+   "dur_s": 1.46,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: iPad playing football video",
+   "source_page": 27
+  },
+  {
+   "id": "S29",
+   "frame_start": 1027,
+   "frame_end_exclusive": 1095,
+   "dur_f": 68,
+   "dur_s": 2.836,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: dark metal tower structure, slow exposure ramp over tens of frames"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: dark metal tower structure, slow exposure ramp over tens of frames"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: dark metal tower structure, slow exposure ramp over tens of frames",
+   "source_page": 27
+  },
+  {
+   "id": "S30",
+   "frame_start": 1095,
+   "frame_end_exclusive": 1147,
+   "dur_f": 52,
+   "dur_s": 2.169,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "All-day-looong battery"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: iPad playing rock-climbing video; animated 'All-day-looong battery' text",
+   "source_page": 27
+  },
+  {
+   "id": "S31",
+   "frame_start": 1147,
+   "frame_end_exclusive": 1171,
+   "dur_f": 24,
+   "dur_s": 1.001,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "corner"
+   ],
+   "color_clauses": [
+    "OBSERVED: dark macro of wooden case slowly opening",
+    "lavender iPad corner revealed inside"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "lavender iPad corner revealed inside"
+   ],
+   "hierarchy_clauses": [
+    "lavender iPad corner revealed inside"
+   ],
+   "study_wording": "OBSERVED: dark macro of wooden case slowly opening; lavender iPad corner revealed inside",
+   "source_page": 27
+  },
+  {
+   "id": "S32",
+   "frame_start": 1171,
+   "frame_end_exclusive": 1195,
+   "dur_f": 24,
+   "dur_s": 1.001,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "slow-motion, not static"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: extreme slow-motion keys with fluffy keychain falling toward outstretched hand; near-frozen frames (slow-motion, not static)",
+   "source_page": 27
+  },
+  {
+   "id": "S33",
+   "frame_start": 1195,
+   "frame_end_exclusive": 1273,
+   "dur_f": 78,
+   "dur_s": 3.253,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: bedroom presented 180deg rotated",
+    "near-static with subtle practical-lamp flicker"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: bedroom presented 180deg rotated; person on bed with iPad; near-static with subtle practical-lamp flicker (observed variation, not a cut)",
+   "source_page": 27
+  },
+  {
+   "id": "S34",
+   "frame_start": 1273,
+   "frame_end_exclusive": 1482,
+   "dur_f": 209,
+   "dur_s": 8.717,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "The new iPad Air",
+    "Just landed"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "bottom",
+    "top"
+   ],
+   "color_clauses": [
+    "OBSERVED: iPad Air floating over flowing purple/lavender silk wallpaper (180deg rotated",
+    "white Magic Keyboard floating at top"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: iPad Air floating over flowing purple/lavender silk wallpaper (180deg rotated",
+    "white Magic Keyboard floating at top",
+    "magazine drifts in ~f1320",
+    "fade-out f1384-1387",
+    "slow continuous zoom-out from ~f1388"
+   ],
+   "hierarchy_clauses": [
+    "hand enters from bottom, exits ~f1295",
+    "white Magic Keyboard floating at top"
+   ],
+   "study_wording": "OBSERVED: iPad Air floating over flowing purple/lavender silk wallpaper (180deg rotated); hand enters from bottom, exits ~f1295; white Magic Keyboard floating at top; books stack; magazine drifts in ~f1320; 'The new iPad Air' overlay ~f1302-1383 (fade-out f1384-1387); slow continuous zoom-out from ~f1388; in-screen 'Just landed' ~f1452-1481",
+   "source_page": 27
+  },
+  {
+   "id": "S35",
+   "frame_start": 1482,
+   "frame_end_exclusive": 1554,
+   "dur_f": 72,
+   "dur_s": 3.003,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Stream Ted Lasso on Apple TV with a subscription. Battery life varies by use and configuration. Apps are available on the App Store. Accessories sold separately."
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "centered",
+    "end card",
+    "legal",
+    "logo"
+   ],
+   "color_clauses": [
+    "OBSERVED: black end card, centered white Apple logo, static to end"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: black end card, centered white Apple logo, static to end",
+    "legal line fades in f1508 ('Stream Ted Lasso on Apple TV with a subscription. Battery life varies by use and configuration. Apps are available on the App Store. Accessories sold separately.'"
+   ],
+   "hierarchy_clauses": [
+    "OBSERVED: black end card, centered white Apple logo, static to end",
+    "legal line fades in f1508 ('Stream Ted Lasso on Apple TV with a subscription. Battery life varies by use and configuration. Apps are available on the App Store. Accessories sold separately.'"
+   ],
+   "study_wording": "OBSERVED: black end card, centered white Apple logo, static to end; legal line fades in f1508 ('Stream Ted Lasso on Apple TV with a subscription. Battery life varies by use and configuration. Apps are available on the App Store. Accessories sold separately.')",
+   "source_page": 28
+  }
+ ]
+}

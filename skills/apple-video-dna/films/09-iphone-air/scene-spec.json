@@ -1,0 +1,55 @@
+{
+  "timebase": "30000/1001",
+  "duration_s": 15,
+  "scenes": [
+    {
+      "id": "hook",
+      "span_s": [
+        0,
+        1.2
+      ],
+      "type": "held-take",
+      "transform": "rotate",
+      "cut_out": "hard"
+    },
+    {
+      "id": "proof",
+      "span_s": [
+        1.2,
+        11.0
+      ],
+      "type": "vignette-montage",
+      "cut_style": "hard, one punch-reframe per vignette",
+      "captions": "in-shot slide+fade, never at boundary"
+    },
+    {
+      "id": "restate",
+      "span_s": [
+        11.0,
+        13.5
+      ],
+      "type": "held-take",
+      "transform": "orbit"
+    },
+    {
+      "id": "endcard",
+      "span_s": [
+        13.5,
+        15.0
+      ],
+      "type": "static-type",
+      "legal": "verbatim, single state",
+      "pulse_pct": 8
+    }
+  ],
+  "color": {
+    "grade": "stable within shot, reset at cuts",
+    "accents": [
+      "pick 2"
+    ],
+    "hue_cycling": false
+  },
+  "signature": {
+    "clock": "only if verified for this piece; otherwise omit"
+  }
+}

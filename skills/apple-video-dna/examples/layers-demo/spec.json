@@ -1,0 +1,13 @@
+{
+ "_label": "ENGINE DEMO, not a film. Shows per-letter colour, keyframes, blur/glow, role hierarchy and the audit. Colours and strings are placeholders; 'assumed' marks anything the study does not give.",
+ "size": [1920,1080], "fps": [24000,1001], "seed": 7, "theme": {"grain": 0},
+ "mode": "demo", "expect": {
+  "strings": ["Layers","per letter, per colour","[placeholder legal line]"],
+  "palette": {"#f5f5f7":"assumed","#ff9f0a":"assumed","#86868b":"assumed","#1c1c1e":"assumed"},
+  "first_frame": {"head": 5}, "hierarchy_min_ratio": 1.25},
+ "scenes": [{"type":"layers","id":"demo","dur_f":72,"bg":{"solid":"#000000"},"elements":[
+  {"id":"head","role":"primary","kind":"text","text":"Layers","weight":"bold","size":240,"track":-5,"color":"#f5f5f7","color_runs":[{"from":0,"to":1,"color":"#ff9f0a"}],"y":0.42,"in_f":4,"enter":{"kind":"letters","f":14,"ease":"out","stagger_f":2,"dist":0.35},"glow":{"r":30,"k":0.35}},
+  {"id":"sub","role":"secondary","kind":"text","text":"per letter, per colour","weight":"reg","size":84,"color":"#86868b","y":0.62,"in_f":24,"enter":{"kind":"blur","f":16,"px":18,"ease":"out"}},
+  {"id":"card","role":null,"kind":"rect","fill":"#1c1c1e","w":0.3,"h":0.05,"radius":20,"y":0.78,"in_f":30,"keys":{"x":[[30,0.4],[60,0.5,"inout"]],"opacity":[[30,0],[44,1,"out"]]}},
+  {"id":"legal","role":"tertiary","kind":"text","text":"[placeholder legal line]","weight":"reg","size":28,"color":"#86868b","y":0.93,"in_f":40,"enter":{"kind":"fade","f":12}}]}]
+}

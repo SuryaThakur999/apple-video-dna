@@ -1,0 +1,2370 @@
+{
+ "film": "iPhone 17e",
+ "folder": "05-iphone-17e",
+ "timebase_fps": "24000/1001",
+ "note": "Mechanically parsed from the study chronological shot table. Strings and clauses are the study's words. Tags are the study's, unchanged; null means the row has no tag. Colour is words only, no hex. NOT_RECORDED where the study says UNKNOWN. Frame bases: see style/reconciliation.md row 7.",
+ "chapter_strings": [
+  "iPhone 17e",
+  "960x540",
+  "Meet iPhone 17e: a whole lot for a lot less",
+  "a whole lot for a lot less",
+  "A WHOLE LOT",
+  "A WHOLE LOT FOR A LOT LESS",
+  "LOT",
+  "LESS",
+  "♪ Bombastic classical music ♪",
+  "a whole lot",
+  "a lot less",
+  "A19",
+  "MPH 130, DRIFT, POS 6",
+  "almighty speed and power",
+  "power,",
+  "Ceramic Shield 2",
+  "BANG",
+  "WHACK",
+  "bang, and whack, and 3x scratch-resisting Ceramic Shield 2",
+  "LONG",
+  "LOOONG",
+  "LV 14/28",
+  "All Out!",
+  "hours of working your mind… body… watching this guy work his mind but not his body",
+  "48MP Fusion Camera",
+  "PAUSE",
+  "STORAGE",
+  "THOUSANDS",
+  "double the starting storage… thousands and thousands.",
+  "Apple Intelligence",
+  "Enchante de vous rencontrer",
+  "75% Charged",
+  "17°",
+  "Help!",
+  "3:28",
+  "7:00",
+  "Alarm",
+  "and… and… and…",
+  "FOR",
+  "FOR A",
+  "FOR A LOT",
+  "All for a lot less.",
+  "Buy",
+  "f/2.2",
+  "A WHOLE LOT…",
+  "48-megapixel",
+  "3x scratch-resisting",
+  "double the starting storage",
+  "2x optical-quality zoom",
+  "a lot",
+  "and… and…",
+  "All for a lot less",
+  "breather",
+  "6:31",
+  "Mar 2-Apr 1, 2026",
+  "Wed Apr 1",
+  "2:57",
+  "Today 2:30 PM",
+  ":25",
+  "05:30",
+  "0:03"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "frame_start": 1,
+   "frame_end_exclusive": 58,
+   "dur_f": 57,
+   "dur_s": 2.377,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [
+    "close-up: a hand slides into the back pocket of khaki trousers",
+    "shallow- focus warm cafe/bar interior background"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "close-up: a hand slides into the back pocket of khaki trousers"
+   ],
+   "hierarchy_clauses": [
+    "shallow- focus warm cafe/bar interior background"
+   ],
+   "study_wording": "close-up: a hand slides into the back pocket of khaki trousers; shallow- focus warm cafe/bar interior background",
+   "source_page": 35
+  },
+  {
+   "id": "S2",
+   "frame_start": 58,
+   "frame_end_exclusive": 62,
+   "dur_f": 4,
+   "dur_s": 0.167,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "A"
+   ],
+   "strings_unquoted_from_word_cue": [
+    "A"
+   ],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "bold",
+    "centered",
+    "huge",
+    "sans",
+    "serif",
+    "word"
+   ],
+   "color_clauses": [
+    "kinetic type card: black background, word A in huge white bold sans-serif"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "kinetic type card: black background, word A in huge white bold sans-serif",
+    "upright) centered"
+   ],
+   "study_wording": "kinetic type card: black background, word A in huge white bold sans-serif (upright) centered",
+   "source_page": 35
+  },
+  {
+   "id": "S3",
+   "frame_start": 62,
+   "frame_end_exclusive": 66,
+   "dur_f": 4,
+   "dur_s": 0.167,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "WHOLE"
+   ],
+   "strings_unquoted_from_word_cue": [
+    "WHOLE"
+   ],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "bold",
+    "centered",
+    "huge",
+    "sans",
+    "serif",
+    "word"
+   ],
+   "color_clauses": [
+    "kinetic type card: black background, word WHOLE in huge white bold sans- serif"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "kinetic type card: black background, word WHOLE in huge white bold sans- serif",
+    "upright) centered"
+   ],
+   "study_wording": "kinetic type card: black background, word WHOLE in huge white bold sans- serif (upright) centered",
+   "source_page": 35
+  },
+  {
+   "id": "S4",
+   "frame_start": 66,
+   "frame_end_exclusive": 73,
+   "dur_f": 7,
+   "dur_s": 0.292,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "LOT"
+   ],
+   "strings_unquoted_from_word_cue": [
+    "LOT"
+   ],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "bold",
+    "centered",
+    "huge",
+    "italic",
+    "sans",
+    "serif",
+    "word"
+   ],
+   "color_clauses": [
+    "kinetic type card: black background, word LOT in huge white bold sans- serif"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "kinetic type card: black background, word LOT in huge white bold sans- serif",
+    "italic) centered"
+   ],
+   "study_wording": "kinetic type card: black background, word LOT in huge white bold sans- serif (italic) centered",
+   "source_page": 35
+  },
+  {
+   "id": "S5",
+   "frame_start": 73,
+   "frame_end_exclusive": 77,
+   "dur_f": 4,
+   "dur_s": 0.167,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "FOR"
+   ],
+   "strings_unquoted_from_word_cue": [
+    "FOR"
+   ],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "bold",
+    "centered",
+    "huge",
+    "sans",
+    "serif",
+    "word"
+   ],
+   "color_clauses": [
+    "kinetic type card: black background, word FOR in huge white bold sans- serif"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "kinetic type card: black background, word FOR in huge white bold sans- serif",
+    "upright) centered"
+   ],
+   "study_wording": "kinetic type card: black background, word FOR in huge white bold sans- serif (upright) centered",
+   "source_page": 35
+  },
+  {
+   "id": "S6",
+   "frame_start": 77,
+   "frame_end_exclusive": 80,
+   "dur_f": 3,
+   "dur_s": 0.125,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "A"
+   ],
+   "strings_unquoted_from_word_cue": [
+    "A"
+   ],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "bold",
+    "centered",
+    "huge",
+    "sans",
+    "serif",
+    "word"
+   ],
+   "color_clauses": [
+    "kinetic type card: black background, word A in huge white bold sans-serif"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "kinetic type card: black background, word A in huge white bold sans-serif",
+    "upright) centered"
+   ],
+   "study_wording": "kinetic type card: black background, word A in huge white bold sans-serif (upright) centered",
+   "source_page": 35
+  },
+  {
+   "id": "S7",
+   "frame_start": 80,
+   "frame_end_exclusive": 84,
+   "dur_f": 4,
+   "dur_s": 0.167,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "LOT"
+   ],
+   "strings_unquoted_from_word_cue": [
+    "LOT"
+   ],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "bold",
+    "centered",
+    "huge",
+    "sans",
+    "serif",
+    "word"
+   ],
+   "color_clauses": [
+    "kinetic type card: black background, word LOT in huge white bold sans- serif"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "kinetic type card: black background, word LOT in huge white bold sans- serif",
+    "upright) centered"
+   ],
+   "study_wording": "kinetic type card: black background, word LOT in huge white bold sans- serif (upright) centered",
+   "source_page": 35
+  },
+  {
+   "id": "S8",
+   "frame_start": 84,
+   "frame_end_exclusive": 98,
+   "dur_f": 14,
+   "dur_s": 0.584,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "LESS"
+   ],
+   "strings_unquoted_from_word_cue": [
+    "LESS"
+   ],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "bold",
+    "centered",
+    "huge",
+    "italic",
+    "sans",
+    "serif",
+    "word"
+   ],
+   "color_clauses": [
+    "kinetic type card: black background, word LESS in huge white bold sans- serif"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "kinetic type card: black background, word LESS in huge white bold sans- serif",
+    "italic) centered"
+   ],
+   "study_wording": "kinetic type card: black background, word LESS in huge white bold sans- serif (italic) centered",
+   "source_page": 35
+  },
+  {
+   "id": "S9",
+   "frame_start": 98,
+   "frame_end_exclusive": 149,
+   "dur_f": 51,
+   "dur_s": 2.127,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "INFERRED CGI"
+   ],
+   "type_words": [
+    "background",
+    "right"
+   ],
+   "color_clauses": [
+    "INFERRED CGI): soft-pink iPhone 17e 3/4 back view on light gray background",
+    "right side shows color picker dots",
+    "pink selected with blue ring + cursor arrow, black, white"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "INFERRED CGI): soft-pink iPhone 17e 3/4 back view on light gray background",
+    "right side shows color picker dots"
+   ],
+   "study_wording": "studio product render (INFERRED CGI): soft-pink iPhone 17e 3/4 back view on light gray background; right side shows color picker dots (pink selected with blue ring + cursor arrow, black, white)",
+   "source_page": 35
+  },
+  {
+   "id": "S10",
+   "frame_start": 149,
+   "frame_end_exclusive": 161,
+   "dur_f": 12,
+   "dur_s": 0.501,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [
+    "hand holding black iPhone 17e showing Memoji pig face animating",
+    "warm beige background",
+    "green camera indicator dot"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "hand holding black iPhone 17e showing Memoji pig face animating"
+   ],
+   "hierarchy_clauses": [
+    "warm beige background"
+   ],
+   "study_wording": "hand holding black iPhone 17e showing Memoji pig face animating; warm beige background; green camera indicator dot",
+   "source_page": 35
+  },
+  {
+   "id": "S11",
+   "frame_start": 161,
+   "frame_end_exclusive": 177,
+   "dur_f": 16,
+   "dur_s": 0.667,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "A19"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [
+    "retro chrome 'A19' logotype, radiating orange/purple lines on black background"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "retro chrome 'A19' logotype, radiating orange/purple lines on black background"
+   ],
+   "study_wording": "retro chrome 'A19' logotype, radiating orange/purple lines on black background",
+   "source_page": 35
+  },
+  {
+   "id": "S12",
+   "frame_start": 177,
+   "frame_end_exclusive": 196,
+   "dur_f": 19,
+   "dur_s": 0.792,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "HUD",
+    "MPH 130",
+    "DRIFT",
+    "POS 6 DIST 44"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "over-shoulder hands holding black iPhone playing racing game",
+    "blue car, HUD: MPH 130, DRIFT, POS 6 DIST 44%"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "over-shoulder hands holding black iPhone playing racing game",
+    "blue car, HUD: MPH 130, DRIFT, POS 6 DIST 44%"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "over-shoulder hands holding black iPhone playing racing game (blue car, HUD: MPH 130, DRIFT, POS 6 DIST 44%)",
+   "source_page": 35
+  },
+  {
+   "id": "S13",
+   "frame_start": 196,
+   "frame_end_exclusive": 204,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "beige sports car drifting at night on wet lot, tire smoke, person in yellow vest"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "beige sports car drifting at night on wet lot, tire smoke, person in yellow vest"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "beige sports car drifting at night on wet lot, tire smoke, person in yellow vest",
+   "source_page": 35
+  },
+  {
+   "id": "S14",
+   "frame_start": 204,
+   "frame_end_exclusive": 212,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "sweating boxer punched in slow motion, sweat spray f207-211"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "sweating boxer punched in slow motion, sweat spray f207-211",
+   "source_page": 35
+  },
+  {
+   "id": "S15",
+   "frame_start": 212,
+   "frame_end_exclusive": 218,
+   "dur_f": 6,
+   "dur_s": 0.25,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "lion roaring, extreme close-up",
+   "source_page": 35
+  },
+  {
+   "id": "S16",
+   "frame_start": 218,
+   "frame_end_exclusive": 231,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "vintage Popeye cartoon flexing arm",
+   "source_page": 35
+  },
+  {
+   "id": "S17",
+   "frame_start": 231,
+   "frame_end_exclusive": 240,
+   "dur_f": 9,
+   "dur_s": 0.375,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "rock climber on blue outdoor wall, low angle"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "rock climber on blue outdoor wall, low angle",
+   "source_page": 35
+  },
+  {
+   "id": "S18",
+   "frame_start": 240,
+   "frame_end_exclusive": 259,
+   "dur_f": 19,
+   "dur_s": 0.792,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "WHITE"
+   ],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [
+    "top-down close-up of climber's waist: WHITE iPhone 17e in blue chalk pouch"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "camera orbits",
+    "phone slides out f253-256 and drops"
+   ],
+   "hierarchy_clauses": [
+    "top-down close-up of climber's waist: WHITE iPhone 17e in blue chalk pouch"
+   ],
+   "study_wording": "top-down close-up of climber's waist: WHITE iPhone 17e in blue chalk pouch; camera orbits; phone slides out f253-256 and drops",
+   "source_page": 35
+  },
+  {
+   "id": "S19",
+   "frame_start": 259,
+   "frame_end_exclusive": 266,
+   "dur_f": 7,
+   "dur_s": 0.292,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "BANG"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "comic-book 'BANG' graphic, black jagged letters on orange, starburst animates f259-265"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "comic-book 'BANG' graphic, black jagged letters on orange, starburst animates f259-265",
+   "source_page": 36
+  },
+  {
+   "id": "S20",
+   "frame_start": 266,
+   "frame_end_exclusive": 275,
+   "dur_f": 9,
+   "dur_s": 0.375,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "close-up climbing wall holds, white iPhone tumbling down past them, slow motion, screen face black"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "close-up climbing wall holds, white iPhone tumbling down past them, slow motion, screen face black"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "close-up climbing wall holds, white iPhone tumbling down past them, slow motion, screen face black",
+   "source_page": 36
+  },
+  {
+   "id": "S21",
+   "frame_start": 275,
+   "frame_end_exclusive": 281,
+   "dur_f": 6,
+   "dur_s": 0.25,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "WHACK"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "comic 'WHACK' graphic, black letters on cyan, starburst animates f275-280"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "comic 'WHACK' graphic, black letters on cyan, starburst animates f275-280",
+   "source_page": 36
+  },
+  {
+   "id": "S22",
+   "frame_start": 281,
+   "frame_end_exclusive": 293,
+   "dur_f": 12,
+   "dur_s": 0.501,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "slow-motion rocks tumbling off rocky cliff face, pale blue sky"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "slow-motion rocks tumbling off rocky cliff face, pale blue sky",
+   "source_page": 36
+  },
+  {
+   "id": "S23",
+   "frame_start": 293,
+   "frame_end_exclusive": 308,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "live-action interior: white iPhone 17e face-up on dark wood table showing pink wallpaper",
+    "pink/blue/yellow blocks) topples in slow motion toward the phone",
+    "one in yellow sweater"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "live-action interior: white iPhone 17e face-up on dark wood table showing pink wallpaper; colorful Jenga-style tower (pink/blue/yellow blocks) topples in slow motion toward the phone; two people at table (one in yellow sweater)",
+   "source_page": 36
+  },
+  {
+   "id": "S24",
+   "frame_start": 308,
+   "frame_end_exclusive": 330,
+   "dur_f": 22,
+   "dur_s": 0.918,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [
+    "dark iPhone 17e lying on wet glossy dark floor",
+    "teal night lighting), light reflections"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "person's legs walk/roller-skate past in background"
+   ],
+   "study_wording": "dark iPhone 17e lying on wet glossy dark floor (teal night lighting), light reflections; person's legs walk/roller-skate past in background",
+   "source_page": 36
+  },
+  {
+   "id": "S25",
+   "frame_start": 330,
+   "frame_end_exclusive": 362,
+   "dur_f": 32,
+   "dur_s": 1.335,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "brown chicken pecking at white iPhone 17e lying face-up on a white table",
+    "screen shows white flower wallpaper"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "brown chicken pecking at white iPhone 17e lying face-up on a white table; screen shows white flower wallpaper",
+   "source_page": 36
+  },
+  {
+   "id": "S26",
+   "frame_start": 362,
+   "frame_end_exclusive": 380,
+   "dur_f": 18,
+   "dur_s": 0.751,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "LONG",
+    "LOONG",
+    "LOOOONG"
+   ],
+   "strings_unquoted_from_word_cue": [
+    "LONG",
+    "LOONG",
+    "LOOOONG"
+   ],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "O'"
+   ],
+   "type_words": [
+    "background",
+    "word"
+   ],
+   "color_clauses": [
+    "bright green full-frame background with white battery icon containing the word LONG"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "bright green full-frame background with white battery icon containing the word LONG"
+   ],
+   "study_wording": "bright green full-frame background with white battery icon containing the word LONG; battery icon and text stretch wider, adding O's (LOONG f364, LOOOONG f366+)",
+   "source_page": 36
+  },
+  {
+   "id": "S27",
+   "frame_start": 380,
+   "frame_end_exclusive": 398,
+   "dur_f": 18,
+   "dur_s": 0.751,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "man with mustache and glasses holding a white iPhone 17e, passengers seated around"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "man with mustache and glasses holding a white iPhone 17e, passengers seated around"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "crowded bus/train interior; man with mustache and glasses holding a white iPhone 17e, passengers seated around",
+   "source_page": 36
+  },
+  {
+   "id": "S28",
+   "frame_start": 398,
+   "frame_end_exclusive": 422,
+   "dur_f": 24,
+   "dur_s": 1.001,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "LV 14/28"
+   ],
+   "type_words": [
+    "word"
+   ],
+   "color_clauses": [
+    "over-shoulder hand holding black iPhone 17e on the bus, playing a crossword-style word game",
+    "purple/orange UI, letters M E T R T I, LV 14/28"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "over-shoulder hand holding black iPhone 17e on the bus, playing a crossword-style word game"
+   ],
+   "hierarchy_clauses": [
+    "over-shoulder hand holding black iPhone 17e on the bus, playing a crossword-style word game"
+   ],
+   "study_wording": "over-shoulder hand holding black iPhone 17e on the bus, playing a crossword-style word game (purple/orange UI, letters M E T R T I, LV 14/28)",
+   "source_page": 36
+  },
+  {
+   "id": "S29",
+   "frame_start": 422,
+   "frame_end_exclusive": 435,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "purple/magenta human brain illustration floating in teal-green sky with clouds"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "purple/magenta human brain illustration floating in teal-green sky with clouds"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "purple/magenta human brain illustration floating in teal-green sky with clouds",
+   "source_page": 36
+  },
+  {
+   "id": "S30",
+   "frame_start": 435,
+   "frame_end_exclusive": 443,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "heavy"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "vintage film-style wall of clocks in a shop, heavy film grain look"
+   ],
+   "study_wording": "vintage film-style wall of clocks in a shop, heavy film grain look",
+   "source_page": 36
+  },
+  {
+   "id": "S31",
+   "frame_start": 443,
+   "frame_end_exclusive": 464,
+   "dur_f": 21,
+   "dur_s": 0.876,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "pink iPhone 17e lying on pink duffel bag on gym floor, playing workout video (3 trainers, jumping jacks"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "pink iPhone 17e lying on pink duffel bag on gym floor, playing workout video (3 trainers, jumping jacks)",
+   "source_page": 36
+  },
+  {
+   "id": "S32",
+   "frame_start": 464,
+   "frame_end_exclusive": 476,
+   "dur_f": 12,
+   "dur_s": 0.501,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [
+    "top-down gymnast on pommel horse on dark blue textured floor"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "top-down gymnast on pommel horse on dark blue textured floor"
+   ],
+   "study_wording": "top-down gymnast on pommel horse on dark blue textured floor",
+   "source_page": 36
+  },
+  {
+   "id": "S33",
+   "frame_start": 476,
+   "frame_end_exclusive": 490,
+   "dur_f": 14,
+   "dur_s": 0.584,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "white wall with round wall clock",
+    "black rim",
+    "time-lapse hands spin rapidly (~12:05 to ~12:40), lighting/shadows shift"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "time-lapse hands spin rapidly (~12:05 to ~12:40), lighting/shadows shift"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "white wall with round wall clock (black rim); time-lapse hands spin rapidly (~12:05 to ~12:40), lighting/shadows shift",
+   "source_page": 36
+  },
+  {
+   "id": "S34",
+   "frame_start": 490,
+   "frame_end_exclusive": 540,
+   "dur_f": 50,
+   "dur_s": 2.085,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "hand holding black iPhone 17e in restaurant/kitchen",
+    "yellow counter, bowls, lime plate), playing a film clip of an older man with glasses eating noodles"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "hand holding black iPhone 17e in restaurant/kitchen"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "hand holding black iPhone 17e in restaurant/kitchen (yellow counter, bowls, lime plate), playing a film clip of an older man with glasses eating noodles",
+   "source_page": 36
+  },
+  {
+   "id": "S35",
+   "frame_start": 540,
+   "frame_end_exclusive": 605,
+   "dur_f": 65,
+   "dur_s": 2.711,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "large"
+   ],
+   "color_clauses": [
+    "extreme macro close-up of pink iPhone 17e camera bump",
+    "large circular lens, pink glass back, True Tone flash"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "large circular lens, pink glass back, True Tone flash"
+   ],
+   "hierarchy_clauses": [
+    "large circular lens, pink glass back, True Tone flash"
+   ],
+   "study_wording": "extreme macro close-up of pink iPhone 17e camera bump (large circular lens, pink glass back, True Tone flash)",
+   "source_page": 36
+  },
+  {
+   "id": "S36",
+   "frame_start": 605,
+   "frame_end_exclusive": 625,
+   "dur_f": 20,
+   "dur_s": 0.834,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [
+    "Hands hold a black iPhone 17e in the Camera app, framing the orange Persian cat sitting on a table"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Hands hold a black iPhone 17e in the Camera app, framing the orange Persian cat sitting on a table",
+    "the screen shows the captured cat photo with zoom glyphs",
+    "subtle handheld drift"
+   ],
+   "hierarchy_clauses": [
+    "room/kitchen background"
+   ],
+   "study_wording": "Hands hold a black iPhone 17e in the Camera app, framing the orange Persian cat sitting on a table (room/kitchen background); finger presses the shutter around f613; the screen shows the captured cat photo with zoom glyphs; subtle handheld drift",
+   "source_page": 36
+  },
+  {
+   "id": "S37",
+   "frame_start": 625,
+   "frame_end_exclusive": 633,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "captured photo full-bleed vertical with pillarbox black sides: orange Persian cat sitting on wooden table, yellow pillow, books"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "captured photo full-bleed vertical with pillarbox black sides: orange Persian cat sitting on wooden table, yellow pillow, books",
+   "source_page": 36
+  },
+  {
+   "id": "S38",
+   "frame_start": 633,
+   "frame_end_exclusive": 634,
+   "dur_f": 1,
+   "dur_s": 0.042,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "Fully black frame",
+    "one-frame black beat between the cat-room photo card and the teal cat closeup card"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "Fully black frame (one-frame black beat between the cat-room photo card and the teal cat closeup card)",
+   "source_page": 36
+  },
+  {
+   "id": "S39",
+   "frame_start": 634,
+   "frame_end_exclusive": 643,
+   "dur_f": 9,
+   "dur_s": 0.375,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "captured photo: same cat on maroon couch against teal wall"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "captured photo: same cat on maroon couch against teal wall",
+   "source_page": 36
+  },
+  {
+   "id": "S40",
+   "frame_start": 643,
+   "frame_end_exclusive": 653,
+   "dur_f": 10,
+   "dur_s": 0.417,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "paparazzi/press-scrum: photographers with flash units, intermittent frame- wide flash flares"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "paparazzi/press-scrum: photographers with flash units, intermittent frame- wide flash flares",
+   "source_page": 36
+  },
+  {
+   "id": "S41",
+   "frame_start": 653,
+   "frame_end_exclusive": 680,
+   "dur_f": 27,
+   "dur_s": 1.126,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "hands holding black iPhone 17e in camera app"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "hands holding black iPhone 17e in camera app",
+    "zoom dial interaction"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "hands holding black iPhone 17e in camera app (same framing family as f614) photographing the cat; zoom dial interaction",
+   "source_page": 36
+  },
+  {
+   "id": "S42",
+   "frame_start": 680,
+   "frame_end_exclusive": 687,
+   "dur_f": 7,
+   "dur_s": 0.292,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "SLR"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "green A index visible"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme close-up of vintage manual-focus SLR lens barrel; fingers turning focus/aperture ring; green A index visible",
+   "source_page": 36
+  },
+  {
+   "id": "S43",
+   "frame_start": 687,
+   "frame_end_exclusive": 694,
+   "dur_f": 7,
+   "dur_s": 0.292,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [
+    "white 2 4 8 15 30",
+    "orange 3 5 15), aperture scale 16 11 8 4 / 4 8 11 16 with DOF ticks, row 1.2 2 2.8 4 5.6 8",
+    "dark background"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "dark background"
+   ],
+   "study_wording": "extreme close-up of lens barrel scales: shutter-speed row (white 2 4 8 15 30; orange 3 5 15), aperture scale 16 11 8 4 / 4 8 11 16 with DOF ticks, row 1.2 2 2.8 4 5.6 8; dark background",
+   "source_page": 36
+  },
+  {
+   "id": "S44",
+   "frame_start": 694,
+   "frame_end_exclusive": 695,
+   "dur_f": 1,
+   "dur_s": 0.042,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "fully black frame"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "fully black frame (single-frame dip between photo inserts)",
+   "source_page": 37
+  },
+  {
+   "id": "S45",
+   "frame_start": 695,
+   "frame_end_exclusive": 704,
+   "dur_f": 9,
+   "dur_s": 0.375,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "captured photo, vertical portrait with pillarbox: same cat in living room, teal wall, yellow lamp and yellow pillow, black leather couch"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "captured photo, vertical portrait with pillarbox: same cat in living room, teal wall, yellow lamp and yellow pillow, black leather couch",
+   "source_page": 37
+  },
+  {
+   "id": "S46",
+   "frame_start": 704,
+   "frame_end_exclusive": 705,
+   "dur_f": 1,
+   "dur_s": 0.042,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "fully black frame"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "fully black frame (single-frame dip between photo inserts)",
+   "source_page": 37
+  },
+  {
+   "id": "S47",
+   "frame_start": 705,
+   "frame_end_exclusive": 714,
+   "dur_f": 9,
+   "dur_s": 0.375,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "captured photo, pillarbox: tighter zoom, cat face filling frame"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "captured photo, pillarbox: tighter zoom, cat face filling frame",
+   "source_page": 37
+  },
+  {
+   "id": "S48",
+   "frame_start": 714,
+   "frame_end_exclusive": 715,
+   "dur_f": 1,
+   "dur_s": 0.042,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "fully black frame"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "fully black frame (single-frame dip between photo inserts)",
+   "source_page": 37
+  },
+  {
+   "id": "S49",
+   "frame_start": 715,
+   "frame_end_exclusive": 723,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "captured photo, pillarbox: extreme close-up of cat eyes/nose/whiskers filling frame",
+   "source_page": 37
+  },
+  {
+   "id": "S50",
+   "frame_start": 723,
+   "frame_end_exclusive": 794,
+   "dur_f": 71,
+   "dur_s": 2.961,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "EDIT",
+    "DEPTH"
+   ],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [
+    "over-shoulder hand holding black iPhone 17e in photo EDIT mode on the couch-cat photo"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "over-shoulder hand holding black iPhone 17e in photo EDIT mode on the couch-cat photo",
+    "thumb drags DEPTH slider, background blur visibly decreases"
+   ],
+   "hierarchy_clauses": [
+    "thumb drags DEPTH slider, background blur visibly decreases"
+   ],
+   "study_wording": "over-shoulder hand holding black iPhone 17e in photo EDIT mode on the couch-cat photo; thumb drags DEPTH slider, background blur visibly decreases",
+   "source_page": 37
+  },
+  {
+   "id": "S51",
+   "frame_start": 794,
+   "frame_end_exclusive": 824,
+   "dur_f": 30,
+   "dur_s": 1.251,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "Close-up of an iPhone screen showing the orange Persian cat photo",
+    "a yellow face-detection bracket frames the cat's face and a finger draws a black doodle mouth on it with the markup pen",
+    "magenta sofa with cushions behind"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "Close-up of an iPhone screen showing the orange Persian cat photo; a yellow face-detection bracket frames the cat's face and a finger draws a black doodle mouth on it with the markup pen; magenta sofa with cushions behind",
+   "source_page": 37
+  },
+  {
+   "id": "S52",
+   "frame_start": 824,
+   "frame_end_exclusive": 825,
+   "dur_f": 1,
+   "dur_s": 0.042,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "bottom"
+   ],
+   "color_clauses": [
+    "Slide-up reveal transition into a vintage educational-film clip (4:3-ish, scanlines, film grain): balding man in light-blue shirt with red bandana before a chalkboard carrying a lens ray diagram"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Slide-up reveal transition into a vintage educational-film clip (4:3-ish, scanlines, film grain): balding man in light-blue shirt with red bandana before a chalkboard carrying a lens ray diagram"
+   ],
+   "hierarchy_clauses": [
+    "clip grows upward from bottom of frame"
+   ],
+   "study_wording": "Slide-up reveal transition into a vintage educational-film clip (4:3-ish, scanlines, film grain): balding man in light-blue shirt with red bandana before a chalkboard carrying a lens ray diagram; clip grows upward from bottom of frame",
+   "source_page": 37
+  },
+  {
+   "id": "S53",
+   "frame_start": 825,
+   "frame_end_exclusive": 949,
+   "dur_f": 124,
+   "dur_s": 5.172,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "PAUSE"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "VHS"
+   ],
+   "type_words": [
+    "small"
+   ],
+   "color_clauses": [
+    "small framed window on black"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "small framed window on black"
+   ],
+   "study_wording": "Vintage educational-film clip presented with a VHS treatment (scanlines, 'PAUSE' overlay, tape grain): a balding teacher at a chalkboard; small framed window on black",
+   "source_page": 37
+  },
+  {
+   "id": "S54",
+   "frame_start": 949,
+   "frame_end_exclusive": 966,
+   "dur_f": 17,
+   "dur_s": 0.709,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "Woman with curly dark hair, striped shirt, turquoise-painted nails, seated on a couch against a teal wall, holding a white iPhone 17e"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Woman with curly dark hair, striped shirt, turquoise-painted nails, seated on a couch against a teal wall, holding a white iPhone 17e"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "Woman with curly dark hair, striped shirt, turquoise-painted nails, seated on a couch against a teal wall, holding a white iPhone 17e",
+   "source_page": 37
+  },
+  {
+   "id": "S55",
+   "frame_start": 966,
+   "frame_end_exclusive": 982,
+   "dur_f": 16,
+   "dur_s": 0.667,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Over-shoulder Photos app grid scroll on iPhone: selfie thumbnails, then cityscape"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "Over-shoulder Photos app grid scroll on iPhone: selfie thumbnails, then cityscape (f969+), then flowers (f971+)",
+   "source_page": 37
+  },
+  {
+   "id": "S56",
+   "frame_start": 982,
+   "frame_end_exclusive": 991,
+   "dur_f": 9,
+   "dur_s": 0.375,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "STORAGE"
+   ],
+   "strings_unquoted_from_word_cue": [
+    "STORAGE"
+   ],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "word"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "the text multiplies/echoes and zooms"
+   ],
+   "hierarchy_clauses": [
+    "Kinetic-type card: the word STORAGE over stacks of printed paper"
+   ],
+   "study_wording": "Kinetic-type card: the word STORAGE over stacks of printed paper; the text multiplies/echoes and zooms",
+   "source_page": 37
+  },
+  {
+   "id": "S57",
+   "frame_start": 991,
+   "frame_end_exclusive": 1052,
+   "dur_f": 61,
+   "dur_s": 2.544,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "THOUSANDS"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "huge"
+   ],
+   "color_clauses": [
+    "Child in orange shirt lying in a huge pile of printed photos",
+    "a huge white 'THOUSANDS' overlay enters mid-shot at f1001"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "Child in orange shirt lying in a huge pile of printed photos",
+    "a huge white 'THOUSANDS' overlay enters mid-shot at f1001"
+   ],
+   "study_wording": "Child in orange shirt lying in a huge pile of printed photos; a huge white 'THOUSANDS' overlay enters mid-shot at f1001 (an effect, not a cut) and repeats/accumulates as printed-photo inserts fill the frame",
+   "source_page": 37
+  },
+  {
+   "id": "S58",
+   "frame_start": 1052,
+   "frame_end_exclusive": 1054,
+   "dur_f": 2,
+   "dur_s": 0.083,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "Fully black frame",
+    "first of a two-frame black beat f1052-f1053 after the photo collage"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "Fully black frame (first of a two-frame black beat f1052-f1053 after the photo collage; hard edge from the collage at f1051)",
+   "source_page": 37
+  },
+  {
+   "id": "S59",
+   "frame_start": 1054,
+   "frame_end_exclusive": 1085,
+   "dur_f": 31,
+   "dur_s": 1.293,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Apple Intelligence"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "bottom",
+    "faint",
+    "title"
+   ],
+   "color_clauses": [
+    "Black frame with the 'Apple Intelligence' 3D title just beginning to rise in at the bottom edge"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "Black frame with the 'Apple Intelligence' 3D title just beginning to rise in at the bottom edge",
+    "faint"
+   ],
+   "study_wording": "Black frame with the 'Apple Intelligence' 3D title just beginning to rise in at the bottom edge (faint)",
+   "source_page": 37
+  },
+  {
+   "id": "S60",
+   "frame_start": 1085,
+   "frame_end_exclusive": 1134,
+   "dur_f": 49,
+   "dur_s": 2.044,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "Handheld shot in a flower shop: dark-skinned hand in light-green sweater holds an iPhone 17e amid dense flowers",
+    "screen shows live camera view of an orange pincushion flower among greenery, Visual Intelligence identification UI with shutter button"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Handheld shot in a flower shop: dark-skinned hand in light-green sweater holds an iPhone 17e amid dense flowers"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "Handheld shot in a flower shop: dark-skinned hand in light-green sweater holds an iPhone 17e amid dense flowers; phone screen faces camera; screen shows live camera view of an orange pincushion flower among greenery, Visual Intelligence identification UI with shutter button",
+   "source_page": 37
+  },
+  {
+   "id": "S61",
+   "frame_start": 1134,
+   "frame_end_exclusive": 1158,
+   "dur_f": 24,
+   "dur_s": 1.001,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "left",
+    "right",
+    "top"
+   ],
+   "color_clauses": [
+    "photo of a Persian cat on a magenta couch",
+    "Clean Up selected), top-left X and undo/redo, yellow checkmark top-right"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Photos Clean Up edit-mode demo on iPhone screen: hand holds phone in landscape"
+   ],
+   "hierarchy_clauses": [
+    "edit UI with right rail Portrait/Adjust/Filters/Crop/Clean Up",
+    "Clean Up selected), top-left X and undo/redo, yellow checkmark top-right"
+   ],
+   "study_wording": "Photos Clean Up edit-mode demo on iPhone screen: hand holds phone in landscape; photo of a Persian cat on a magenta couch; edit UI with right rail Portrait/Adjust/Filters/Crop/Clean Up (Clean Up selected), top-left X and undo/redo, yellow checkmark top-right",
+   "source_page": 37
+  },
+  {
+   "id": "S62",
+   "frame_start": 1158,
+   "frame_end_exclusive": 1185,
+   "dur_f": 27,
+   "dur_s": 1.126,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "iMessage Live Translation demo: phone lies at an angle on a surface flanked by art prints; Messages thread with Live Translation French- >English",
+   "source_page": 37
+  },
+  {
+   "id": "S63",
+   "frame_start": 1185,
+   "frame_end_exclusive": 1206,
+   "dur_f": 21,
+   "dur_s": 0.876,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "USB-C"
+   ],
+   "type_words": [
+    "background",
+    "bottom"
+   ],
+   "color_clauses": [
+    "Extreme close-up macro of the bottom edge of an iPhone 17e with a light pink metallic rail: a hand inserts a white USB-C cable into the port",
+    "lock screen shows a pink/magenta abstract wallpaper with a circular charging battery glyph",
+    "warm dark background"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "Extreme close-up macro of the bottom edge of an iPhone 17e with a light pink metallic rail: a hand inserts a white USB-C cable into the port",
+    "speaker holes and microphone hole visible on the bottom rail",
+    "warm dark background"
+   ],
+   "study_wording": "Extreme close-up macro of the bottom edge of an iPhone 17e with a light pink metallic rail: a hand inserts a white USB-C cable into the port; lock screen shows a pink/magenta abstract wallpaper with a circular charging battery glyph; speaker holes and microphone hole visible on the bottom rail; warm dark background",
+   "source_page": 37
+  },
+  {
+   "id": "S64",
+   "frame_start": 1206,
+   "frame_end_exclusive": 1220,
+   "dur_f": 14,
+   "dur_s": 0.584,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [
+    "Graphic card on a pink textured background: oversized white status-bar icons - cellular signal bars, Wi-Fi symbol, and an empty battery outline"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "Graphic card on a pink textured background: oversized white status-bar icons - cellular signal bars, Wi-Fi symbol, and an empty battery outline"
+   ],
+   "study_wording": "Graphic card on a pink textured background: oversized white status-bar icons - cellular signal bars, Wi-Fi symbol, and an empty battery outline",
+   "source_page": 37
+  },
+  {
+   "id": "S65",
+   "frame_start": 1220,
+   "frame_end_exclusive": 1251,
+   "dur_f": 31,
+   "dur_s": 1.293,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "centered",
+    "left",
+    "logo",
+    "top"
+   ],
+   "color_clauses": [
+    "Hand holds the back of a white iPhone 17e horizontally: single rear camera lens top-left, Apple logo centered on the back glass, light rail",
+    "warm blurred background with bokeh lights"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Hand holds the back of a white iPhone 17e horizontally: single rear camera lens top-left, Apple logo centered on the back glass, light rail",
+    "warm blurred background with bokeh lights"
+   ],
+   "hierarchy_clauses": [
+    "Hand holds the back of a white iPhone 17e horizontally: single rear camera lens top-left, Apple logo centered on the back glass, light rail",
+    "warm blurred background with bokeh lights"
+   ],
+   "study_wording": "Hand holds the back of a white iPhone 17e horizontally: single rear camera lens top-left, Apple logo centered on the back glass, light rail; warm blurred background with bokeh lights",
+   "source_page": 38
+  },
+  {
+   "id": "S66",
+   "frame_start": 1251,
+   "frame_end_exclusive": 1277,
+   "dur_f": 26,
+   "dur_s": 1.084,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "large",
+    "right"
+   ],
+   "color_clauses": [
+    "A white iPhone 17e in landscape lies on a slanted wooden beam against a deep blue textured wall",
+    "inclinometer) UI: dark field with a horizontal reference line and a large white degree readout",
+    "two dark pill-shaped buttons on the right edge of the screen"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "inclinometer) UI: dark field with a horizontal reference line and a large white degree readout",
+    "two dark pill-shaped buttons on the right edge of the screen"
+   ],
+   "study_wording": "A white iPhone 17e in landscape lies on a slanted wooden beam against a deep blue textured wall; its screen runs a level (inclinometer) UI: dark field with a horizontal reference line and a large white degree readout; two dark pill-shaped buttons on the right edge of the screen; readout shows 17°",
+   "source_page": 38
+  },
+  {
+   "id": "S67",
+   "frame_start": 1277,
+   "frame_end_exclusive": 1289,
+   "dur_f": 12,
+   "dur_s": 0.501,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "dim",
+    "top"
+   ],
+   "color_clauses": [
+    "Hand holds an iPhone 17e in portrait over a dark blurred background",
+    "dim home screen visible behind a Control Center flashlight brightness control: a tall rounded-rectangle vertical slider with a white fill segment and a flashlight icon at the top"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Hand holds an iPhone 17e in portrait over a dark blurred background",
+    "dim home screen visible behind a Control Center flashlight brightness control: a tall rounded-rectangle vertical slider with a white fill segment and a flashlight icon at the top",
+    "thumb rests on the slider"
+   ],
+   "hierarchy_clauses": [
+    "Hand holds an iPhone 17e in portrait over a dark blurred background",
+    "dim home screen visible behind a Control Center flashlight brightness control: a tall rounded-rectangle vertical slider with a white fill segment and a flashlight icon at the top"
+   ],
+   "study_wording": "Hand holds an iPhone 17e in portrait over a dark blurred background; dim home screen visible behind a Control Center flashlight brightness control: a tall rounded-rectangle vertical slider with a white fill segment and a flashlight icon at the top; thumb rests on the slider",
+   "source_page": 38
+  },
+  {
+   "id": "S68",
+   "frame_start": 1289,
+   "frame_end_exclusive": 1304,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "Dark room lit only by a circular flashlight beam: a child wearing a colorful costume mask",
+    "green headdress with red/yellow feathers, exaggerated pink face) stands behind a wooden table with hands raised",
+    "everything outside the beam is near-black"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Dark room lit only by a circular flashlight beam: a child wearing a colorful costume mask"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "Dark room lit only by a circular flashlight beam: a child wearing a colorful costume mask (green headdress with red/yellow feathers, exaggerated pink face) stands behind a wooden table with hands raised; picture frame and objects on the table visible inside the beam; everything outside the beam is near-black",
+   "source_page": 38
+  },
+  {
+   "id": "S69",
+   "frame_start": 1304,
+   "frame_end_exclusive": 1326,
+   "dur_f": 22,
+   "dur_s": 0.918,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "iMessage / Today 2:30 PM",
+    "Just got an A on my chemistry final!",
+    "Congratulations!",
+    "Replay",
+    "Congratulations!"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "small"
+   ],
+   "color_clauses": [
+    "Screen recording of an iMessage conversation shown as a phone-screen inset against a solid green backdrop: header 'iMessage / Today 2:30 PM', grey incoming bubble 'Just got an A on my chemistry final!' marked Delivered, white outgoing bubble 'Congratulations!' with a 'Replay' option beneath",
+    "a first small white firework spark appears beside the 'Congratulations!' bubble"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "a first small white firework spark appears beside the 'Congratulations!' bubble"
+   ],
+   "study_wording": "Screen recording of an iMessage conversation shown as a phone-screen inset against a solid green backdrop: header 'iMessage / Today 2:30 PM', grey incoming bubble 'Just got an A on my chemistry final!' marked Delivered, white outgoing bubble 'Congratulations!' with a 'Replay' option beneath; a first small white firework spark appears beside the 'Congratulations!' bubble",
+   "source_page": 38
+  },
+  {
+   "id": "S70",
+   "frame_start": 1326,
+   "frame_end_exclusive": 1342,
+   "dur_f": 16,
+   "dur_s": 0.667,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "End"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "SOS"
+   ],
+   "type_words": [
+    "right",
+    "top"
+   ],
+   "color_clauses": [
+    "Outdoors against a steep rocky mountainside with scattered trees: a person in a teal jacket holds a white iPhone up showing the Emergency SOS via satellite interface - dark screen with a green radar wedge sweeping a circular reticle, red 'End' button top right"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Outdoors against a steep rocky mountainside with scattered trees: a person in a teal jacket holds a white iPhone up showing the Emergency SOS via satellite interface - dark screen with a green radar wedge sweeping a circular reticle, red 'End' button top right"
+   ],
+   "hierarchy_clauses": [
+    "Outdoors against a steep rocky mountainside with scattered trees: a person in a teal jacket holds a white iPhone up showing the Emergency SOS via satellite interface - dark screen with a green radar wedge sweeping a circular reticle, red 'End' button top right"
+   ],
+   "study_wording": "Outdoors against a steep rocky mountainside with scattered trees: a person in a teal jacket holds a white iPhone up showing the Emergency SOS via satellite interface - dark screen with a green radar wedge sweeping a circular reticle, red 'End' button top right",
+   "source_page": 38
+  },
+  {
+   "id": "S71",
+   "frame_start": 1342,
+   "frame_end_exclusive": 1356,
+   "dur_f": 14,
+   "dur_s": 0.584,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "heavy",
+    "top"
+   ],
+   "color_clauses": [
+    "heavy circular red and green lens flares drift across the frame"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "heavy circular red and green lens flares drift across the frame"
+   ],
+   "hierarchy_clauses": [
+    "Wide shot of a forested mountain valley between steep granite cliffs, backlit by a bright sun at frame top",
+    "heavy circular red and green lens flares drift across the frame"
+   ],
+   "study_wording": "Wide shot of a forested mountain valley between steep granite cliffs, backlit by a bright sun at frame top; heavy circular red and green lens flares drift across the frame; no people or devices visible",
+   "source_page": 38
+  },
+  {
+   "id": "S72",
+   "frame_start": 1356,
+   "frame_end_exclusive": 1371,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "large"
+   ],
+   "color_clauses": [
+    "Extreme macro of a dark iPhone's side rail at a shallow angle: an index finger rests on the Camera Control button",
+    "purple flare wallpaper with large clock numerals) is visible out of focus on the display",
+    "teal-blue seamless background"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "purple flare wallpaper with large clock numerals) is visible out of focus on the display"
+   ],
+   "hierarchy_clauses": [
+    "purple flare wallpaper with large clock numerals) is visible out of focus on the display",
+    "teal-blue seamless background"
+   ],
+   "study_wording": "Extreme macro of a dark iPhone's side rail at a shallow angle: an index finger rests on the Camera Control button; the lock screen (purple flare wallpaper with large clock numerals) is visible out of focus on the display; teal-blue seamless background",
+   "source_page": 38
+  },
+  {
+   "id": "S73",
+   "frame_start": 1371,
+   "frame_end_exclusive": 1386,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "3:28"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "right"
+   ],
+   "color_clauses": [
+    "blurred profile at frame right) looks at a black iPhone lock screen showing '3:28' over a purple lens-flare wallpaper",
+    "a Voice Memos recording Live Activity sits under the clock with a red waveform, timer and record button",
+    "blue-grey lockers behind"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "blurred profile at frame right) looks at a black iPhone lock screen showing '3:28' over a purple lens-flare wallpaper"
+   ],
+   "hierarchy_clauses": [
+    "blurred profile at frame right) looks at a black iPhone lock screen showing '3:28' over a purple lens-flare wallpaper"
+   ],
+   "study_wording": "Over-the-shoulder shot: a man (blurred profile at frame right) looks at a black iPhone lock screen showing '3:28' over a purple lens-flare wallpaper; a Voice Memos recording Live Activity sits under the clock with a red waveform, timer and record button; blue-grey lockers behind",
+   "source_page": 38
+  },
+  {
+   "id": "S74",
+   "frame_start": 1386,
+   "frame_end_exclusive": 1399,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "6:31",
+    "Steps"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "D/W/M/6M/Y"
+   ],
+   "type_words": [
+    "background",
+    "centered",
+    "title"
+   ],
+   "color_clauses": [
+    "Product-style shot of an iPhone standing centered on a deep-red seamless background, showing the Health app's Steps screen: status bar '6:31', 'Steps' title, period pills D/W/M/6M/Y, orange bar chart, and a Trends card"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "Product-style shot of an iPhone standing centered on a deep-red seamless background, showing the Health app's Steps screen: status bar '6:31', 'Steps' title, period pills D/W/M/6M/Y, orange bar chart, and a Trends card"
+   ],
+   "study_wording": "Product-style shot of an iPhone standing centered on a deep-red seamless background, showing the Health app's Steps screen: status bar '6:31', 'Steps' title, period pills D/W/M/6M/Y, orange bar chart, and a Trends card; W period pill selected with weekly average 10,749 steps (Mar 26-Apr 1, 2026)",
+   "source_page": 38
+  },
+  {
+   "id": "S75",
+   "frame_start": 1399,
+   "frame_end_exclusive": 1409,
+   "dur_f": 10,
+   "dur_s": 0.417,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "heavy"
+   ],
+   "color_clauses": [
+    "Black-and-white archival-style footage, low angle on a dance-studio floor: several dancers' legs and feet",
+    "dark trousers, light tap/character shoes) jump and stamp"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "heavy motion blur on fast steps"
+   ],
+   "hierarchy_clauses": [
+    "heavy motion blur on fast steps"
+   ],
+   "study_wording": "Black-and-white archival-style footage, low angle on a dance-studio floor: several dancers' legs and feet (dark trousers, light tap/character shoes) jump and stamp; a wall-mounted barre runs along the back wall; heavy motion blur on fast steps",
+   "source_page": 38
+  },
+  {
+   "id": "S76",
+   "frame_start": 1409,
+   "frame_end_exclusive": 1422,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "7:00",
+    "Snooze",
+    "Stop"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "dim",
+    "left"
+   ],
+   "color_clauses": [
+    "Dim bedroom nightstand: a white iPhone sits in landscape on a white charging stand, screen showing an alarm interface with a dim '7:00', an orange 'Snooze' pill and a dark 'Stop' pill"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "Dim bedroom nightstand: a white iPhone sits in landscape on a white charging stand, screen showing an alarm interface with a dim '7:00', an orange 'Snooze' pill and a dark 'Stop' pill",
+    "a glass water carafe stands left"
+   ],
+   "study_wording": "Dim bedroom nightstand: a white iPhone sits in landscape on a white charging stand, screen showing an alarm interface with a dim '7:00', an orange 'Snooze' pill and a dark 'Stop' pill; a glass water carafe stands left; shallow depth of field",
+   "source_page": 38
+  },
+  {
+   "id": "S77",
+   "frame_start": 1422,
+   "frame_end_exclusive": 1429,
+   "dur_f": 7,
+   "dur_s": 0.292,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "Vintage hand-drawn 2D cartoon presented pillarboxed in 4:3 with rounded film-gate edges, grain and scratches: an orange rooster tumbles on a wooden farm cart beside a rustic pole fence"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "Vintage hand-drawn 2D cartoon presented pillarboxed in 4:3 with rounded film-gate edges, grain and scratches: an orange rooster tumbles on a wooden farm cart beside a rustic pole fence; a cottage and stone well stand behind",
+   "source_page": 38
+  },
+  {
+   "id": "S78",
+   "frame_start": 1429,
+   "frame_end_exclusive": 1446,
+   "dur_f": 17,
+   "dur_s": 0.709,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [
+    "Night ice rink: a black iPhone lies back-up on wet reflective ice while skaters pass in the background amid colourful bokeh lights"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "Night ice rink: a black iPhone lies back-up on wet reflective ice while skaters pass in the background amid colourful bokeh lights"
+   ],
+   "study_wording": "Night ice rink: a black iPhone lies back-up on wet reflective ice while skaters pass in the background amid colourful bokeh lights; a skate sprays ice near the phone early in the shot",
+   "source_page": 38
+  },
+  {
+   "id": "S79",
+   "frame_start": 1446,
+   "frame_end_exclusive": 1454,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "corner"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Archival rocket-launch footage with rounded-corner film-gate edges: a rocket lifts off through smoke and flame"
+   ],
+   "hierarchy_clauses": [
+    "Archival rocket-launch footage with rounded-corner film-gate edges: a rocket lifts off through smoke and flame"
+   ],
+   "study_wording": "Archival rocket-launch footage with rounded-corner film-gate edges: a rocket lifts off through smoke and flame",
+   "source_page": 38
+  },
+  {
+   "id": "S80",
+   "frame_start": 1454,
+   "frame_end_exclusive": 1460,
+   "dur_f": 6,
+   "dur_s": 0.25,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "Night sky filled with a bright fireworks burst",
+   "source_page": 38
+  },
+  {
+   "id": "S81",
+   "frame_start": 1460,
+   "frame_end_exclusive": 1475,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "A live brown rooster walks across a light-coloured table",
+    "a white iPhone lies screen-up on the table showing a purple flower photo"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "A live brown rooster walks across a light-coloured table; a white iPhone lies screen-up on the table showing a purple flower photo",
+   "source_page": 39
+  },
+  {
+   "id": "S82",
+   "frame_start": 1475,
+   "frame_end_exclusive": 1517,
+   "dur_f": 42,
+   "dur_s": 1.752,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "Slapstick slow-motion phone drop: a dark iPhone tumbles past chair legs and people's sock feet toward a dark wood floor, landing flat around f1497-f1502",
+    "the landed device reads light/white-pink once on the floor"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "Slapstick slow-motion phone drop: a dark iPhone tumbles past chair legs and people's sock feet toward a dark wood floor, landing flat around f1497-f1502 (the landed device reads light/white-pink once on the floor)",
+   "source_page": 39
+  },
+  {
+   "id": "S83",
+   "frame_start": 1517,
+   "frame_end_exclusive": 1568,
+   "dur_f": 51,
+   "dur_s": 2.127,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "hero"
+   ],
+   "color_clauses": [
+    "Hero shot: a hand holds a pink iPhone 17e back-to-camera",
+    "a blurred person in a blue shirt stands behind"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "Hero shot: a hand holds a pink iPhone 17e back-to-camera",
+    "a blurred person in a blue shirt stands behind"
+   ],
+   "hierarchy_clauses": [
+    "Hero shot: a hand holds a pink iPhone 17e back-to-camera"
+   ],
+   "study_wording": "Hero shot: a hand holds a pink iPhone 17e back-to-camera; a blurred person in a blue shirt stands behind",
+   "source_page": 39
+  },
+  {
+   "id": "S84",
+   "frame_start": 1568,
+   "frame_end_exclusive": 1629,
+   "dur_f": 61,
+   "dur_s": 2.544,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "centered",
+    "end card",
+    "logo"
+   ],
+   "color_clauses": [
+    "Black end card with a white Apple logo centered"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "Black end card with a white Apple logo centered"
+   ],
+   "study_wording": "Black end card with a white Apple logo centered",
+   "source_page": 39
+  }
+ ]
+}

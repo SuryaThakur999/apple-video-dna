@@ -1,0 +1,682 @@
+{
+ "film": "iPad mini",
+ "folder": "06-ipad-mini",
+ "timebase_fps": "24000/1001",
+ "note": "Mechanically parsed from the study chronological shot table. Strings and clauses are the study's words. Tags are the study's, unchanged; null means the row has no tag. Colour is words only, no hex. NOT_RECORDED where the study says UNKNOWN. Frame bases: see style/reconciliation.md row 7.",
+ "chapter_strings": [
+  "iPad mini",
+  "960x540",
+  "The new iPad mini",
+  "So much in so little",
+  "THINNER AND LIGHTER",
+  "OLED Display",
+  "A20 PRO CHIP",
+  "Splash! RESISTANT",
+  "ALL DAY BATTERY",
+  "I found 13 photos of mosaics.",
+  "SIRI AI INSIDE",
+  "Pencil Pro",
+  "ODMS - OFFICE OF DRIVER & MOTOR SERVICES",
+  "...DELAY",
+  " [LOW HUM] [RUSTLING]",
+  "NOW SERVING 398",
+  "Now serving ticket number 398.",
+  "fast hook",
+  "SORRY",
+  "all New",
+  "Pella 67° Sunny",
+  "9:41 AM Wed Apr 1",
+  "SORRY ... DELAY",
+  "Are You Gonna Find It",
+  " ~f671, ",
+  " ~f842, ",
+  " complete ~f1452, ",
+  " f1536, ",
+  "world-in-object",
+  "Now serving ticket number 398"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "frame_start": 1,
+   "frame_end_exclusive": 82,
+   "dur_f": 81,
+   "dur_s": 3.378,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "ODMS - OFFICE OF DRIVER & MOTOR SERVICES"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "DMV-"
+   ],
+   "type_words": [
+    "logo"
+   ],
+   "color_clauses": [
+    "static wide shot of a DMV-style waiting room ('ODMS - OFFICE OF DRIVER & MOTOR SERVICES' wall logo, rows of red chairs, seated extras",
+    "a woman in a blue denim jacket walks slowly toward camera down the center aisle"
+   ],
+   "boundary_class": "film_start",
+   "boundary_text": "film_start",
+   "effect_clauses": [
+    "static wide shot of a DMV-style waiting room ('ODMS - OFFICE OF DRIVER & MOTOR SERVICES' wall logo, rows of red chairs, seated extras"
+   ],
+   "hierarchy_clauses": [
+    "static wide shot of a DMV-style waiting room ('ODMS - OFFICE OF DRIVER & MOTOR SERVICES' wall logo, rows of red chairs, seated extras"
+   ],
+   "study_wording": "static wide shot of a DMV-style waiting room ('ODMS - OFFICE OF DRIVER & MOTOR SERVICES' wall logo, rows of red chairs, seated extras); a woman in a blue denim jacket walks slowly toward camera down the center aisle",
+   "source_page": 44
+  },
+  {
+   "id": "S2",
+   "frame_start": 82,
+   "frame_end_exclusive": 131,
+   "dur_f": 49,
+   "dur_s": 2.044,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "NOW SERVING",
+    "398"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ODMS"
+   ],
+   "type_words": [
+    "digits",
+    "foreground",
+    "large",
+    "right"
+   ],
+   "color_clauses": [
+    "soft-focus foreground right) looking up at a ceiling-mounted ODMS display: blue screen, 'NOW SERVING' + large red digits '398'"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f81->f82: hard cut from waiting-room wide to over-shoulder view of ceiling-mounted NOW SERVING display (matches PA cue 'Now serving ticket number 398'))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "soft-focus foreground right) looking up at a ceiling-mounted ODMS display: blue screen, 'NOW SERVING' + large red digits '398'"
+   ],
+   "study_wording": "over-the-shoulder from behind the woman (soft-focus foreground right) looking up at a ceiling-mounted ODMS display: blue screen, 'NOW SERVING' + large red digits '398'; ~f109-112 she raises her paper ticket into frame (text illegible at 960x540)",
+   "source_page": 44
+  },
+  {
+   "id": "S3",
+   "frame_start": 131,
+   "frame_end_exclusive": 177,
+   "dur_f": 46,
+   "dur_s": 1.919,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "blue denim jacket, white tee) seated in the waiting room, holding and looking down at her paper ticket"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f130->f131: hard cut to medium shot of seated woman)",
+   "effect_clauses": [
+    "blue denim jacket, white tee) seated in the waiting room, holding and looking down at her paper ticket"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "medium shot of the woman (blue denim jacket, white tee) seated in the waiting room, holding and looking down at her paper ticket (text side not visible); bulletin board and seated extras behind",
+   "source_page": 44
+  },
+  {
+   "id": "S4",
+   "frame_start": 177,
+   "frame_end_exclusive": 329,
+   "dur_f": 152,
+   "dur_s": 6.34,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "all New",
+    "THINNER AND LIGHTER",
+    "iPad mini"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo"
+   ],
+   "color_clauses": [
+    "extreme macro of pin badges on dark fabric: green 'all New' button, teal 'THINNER AND LIGHTER' button, white 'iPad mini' pin",
+    "~f254 rack focus/pull-back, a hand pulls a black iPad mini"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f176->f177: hard cut to badge macro)",
+   "effect_clauses": [
+    "~f254 rack focus/pull-back, a hand pulls a black iPad mini",
+    "camera tilts up her torso to a low-angle two-handed hold"
+   ],
+   "hierarchy_clauses": [
+    "Apple logo) from the jacket pocket"
+   ],
+   "study_wording": "extreme macro of pin badges on dark fabric: green 'all New' button, teal 'THINNER AND LIGHTER' button, white 'iPad mini' pin; ~f254 rack focus/pull-back, a hand pulls a black iPad mini (Apple logo) from the jacket pocket (f257- 266); camera tilts up her torso to a low-angle two-handed hold; she reacts (~f325 slight smile)",
+   "source_page": 44
+  },
+  {
+   "id": "S5",
+   "frame_start": 329,
+   "frame_end_exclusive": 442,
+   "dur_f": 113,
+   "dur_s": 4.713,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "checkered floor, red booth, waitress with yellow menu"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f328->f329: hard cut to over-shoulder of iPad in lap)",
+   "effect_clauses": [
+    "over-shoulder: woman holds iPad mini in lap",
+    "she swipes the screen (~f419-434, text slides off",
+    "camera pushes into the screen until it fills the frame"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "over-shoulder: woman holds iPad mini in lap; its screen shows a diner interior scene (checkered floor, red booth, waitress with yellow menu); she swipes the screen (~f419-434, text slides off); camera pushes into the screen until it fills the frame (f439-442)",
+   "source_page": 44
+  },
+  {
+   "id": "S6",
+   "frame_start": 442,
+   "frame_end_exclusive": 516,
+   "dur_f": 74,
+   "dur_s": 3.086,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "diner scene full-frame: waitress in dark suit slides a yellow envelope across a table toward a seated customer"
+   ],
+   "boundary_class": "seamless_transition",
+   "boundary_text": "seamless_transition (push- into-screen completes ~f442 (bezel exits); scene = device screen content)",
+   "effect_clauses": [
+    "diner scene full-frame: waitress in dark suit slides a yellow envelope across a table toward a seated customer",
+    "the cup rim dissolves into a full beach aerial (~f515-516"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "diner scene full-frame: waitress in dark suit slides a yellow envelope across a table toward a seated customer; overhead table shot, a hand reaches for the envelope; camera settles on a coffee cup whose liquid surface contains a beach scene; the cup rim dissolves into a full beach aerial (~f515-516)",
+   "source_page": 44
+  },
+  {
+   "id": "S7",
+   "frame_start": 516,
+   "frame_end_exclusive": 543,
+   "dur_f": 27,
+   "dur_s": 1.126,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "left",
+    "top"
+   ],
+   "color_clauses": [],
+   "boundary_class": "seamless_transition",
+   "boundary_text": "seamless_transition (match-morph cup->ocean completes ~f516; scene = beach aerial)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "wide aerial of a crowded beach: cliff at left, ocean surf band at top, colorful umbrellas and beachgoers"
+   ],
+   "study_wording": "wide aerial of a crowded beach: cliff at left, ocean surf band at top, colorful umbrellas and beachgoers",
+   "source_page": 44
+  },
+  {
+   "id": "S8",
+   "frame_start": 543,
+   "frame_end_exclusive": 651,
+   "dur_f": 108,
+   "dur_s": 4.505,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [
+    "top-down beach aerial, closer: continuous push-in toward a woman in a colorful knit hat lying on a pink-striped blanket holding an iPad mini"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (INSTANT REFRAME f542->f543: ~2.3x punch- in on the push (identical poses; verified by zoomed- crop match of f542 vs f543) - hidden cut / punch- in, editorial shot boundary; reverses my earlier strip- based 'disproved' (recorded correction))",
+   "effect_clauses": [
+    "top-down beach aerial, closer: continuous push-in toward a woman in a colorful knit hat lying on a pink-striped blanket holding an iPad mini"
+   ],
+   "hierarchy_clauses": [
+    "top-down beach aerial, closer: continuous push-in toward a woman in a colorful knit hat lying on a pink-striped blanket holding an iPad mini"
+   ],
+   "study_wording": "top-down beach aerial, closer: continuous push-in toward a woman in a colorful knit hat lying on a pink-striped blanket holding an iPad mini (device clearly visible ~f621+)",
+   "source_page": 44
+  },
+  {
+   "id": "S9",
+   "frame_start": 651,
+   "frame_end_exclusive": 733,
+   "dur_f": 82,
+   "dur_s": 3.42,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "A20 PRO CHIP"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "UNIDENTIFIED"
+   ],
+   "type_words": [
+    "title"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (INSTANT REFRAME f650->f651: punch-in closer on device+hand (identical moment) - hidden cut on push-in (ledger 651 confirmed))",
+   "effect_clauses": [
+    "over-shoulder close push toward the iPad mini",
+    "pull- back ~f699-708",
+    "renewed push into the screen until the game world fills the frame"
+   ],
+   "hierarchy_clauses": [
+    "title UNIDENTIFIED - no title claimed"
+   ],
+   "study_wording": "over-shoulder close push toward the iPad mini; its screen shows a stylized open-world fantasy game (anime-style winged character, snowy nighttime city; title UNIDENTIFIED - no title claimed); extreme close-up of her thumb wearing a sleeve band reading 'A20 PRO CHIP' (~f669-698); starburst spell effect on screen ~f696; pull- back ~f699-708; renewed push into the screen until the game world fills the frame (f733)",
+   "source_page": 45
+  },
+  {
+   "id": "S10",
+   "frame_start": 733,
+   "frame_end_exclusive": 811,
+   "dur_f": 78,
+   "dur_s": 3.253,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "seamless_transition",
+   "boundary_text": "seamless_transition (push- into-screen completes ~f733; scene = game world interior)",
+   "effect_clauses": [
+    "camera pushes into the lantern"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "inside the game world: winged character glides down into a snowy nighttime plaza, lands near a cafe table where two game characters sit by a lantern and a stack of pancakes; camera pushes into the lantern; its glass face becomes a window into another scene (~f806-810)",
+   "source_page": 45
+  },
+  {
+   "id": "S11",
+   "frame_start": 811,
+   "frame_end_exclusive": 841,
+   "dur_f": 30,
+   "dur_s": 1.251,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "dim"
+   ],
+   "color_clauses": [
+    "an iPad mini on the coffee table shows colorful artwork, white Apple Pencil beside it"
+   ],
+   "boundary_class": "seamless_transition",
+   "boundary_text": "seamless_transition (match-morph lantern- >living room completes ~f811)",
+   "effect_clauses": [
+    "camera pushes past him toward the table"
+   ],
+   "hierarchy_clauses": [
+    "dim cozy living room at night: a blond man in a plaid shirt sits in an armchair drinking from a mug"
+   ],
+   "study_wording": "dim cozy living room at night: a blond man in a plaid shirt sits in an armchair drinking from a mug; an iPad mini on the coffee table shows colorful artwork, white Apple Pencil beside it; camera pushes past him toward the table",
+   "source_page": 45
+  },
+  {
+   "id": "S12",
+   "frame_start": 841,
+   "frame_end_exclusive": 915,
+   "dur_f": 74,
+   "dur_s": 3.086,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Gallery",
+    "Splash! RESISTANT"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "label",
+    "left",
+    "top"
+   ],
+   "color_clauses": [
+    "coffee-table close-up: iPad mini showing a neon-city digital illustration in a drawing app",
+    "white Apple Pencil, papers, pink tape roll",
+    "with lime) f885-914"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f840->f841: hard cut from living-room wide to coffee-table close-up (strips confirmed))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "left toolbar, 'Gallery' label top-left"
+   ],
+   "study_wording": "coffee-table close-up: iPad mini showing a neon-city digital illustration in a drawing app (left toolbar, 'Gallery' label top-left; Procreate-like, INFERRED); white Apple Pencil, papers, pink tape roll; a hand brings in a mug reading 'Splash! RESISTANT' (~f842); device screen dims ~f856; a hand crosses the lens ~f870-884 and takes the iPad out of frame; mug alone (with lime) f885-914",
+   "source_page": 45
+  },
+  {
+   "id": "S13",
+   "frame_start": 915,
+   "frame_end_exclusive": 1000,
+   "dur_f": 85,
+   "dur_s": 3.545,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "over-shoulder of a dark-haired woman seated, drawing the neon-city artwork on an iPad mini in her lap with a white Apple Pencil"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f914->f915: hard cut to over-shoulder of woman drawing (strips confirmed))",
+   "effect_clauses": [
+    "camera pushes into the screen until the artwork fills the frame (~f999-1001"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "over-shoulder of a dark-haired woman seated, drawing the neon-city artwork on an iPad mini in her lap with a white Apple Pencil; side table with mug and pastry; extreme close-up of Pencil tip drawing (f941-963); camera pushes into the screen until the artwork fills the frame (~f999-1001)",
+   "source_page": 45
+  },
+  {
+   "id": "S14",
+   "frame_start": 1000,
+   "frame_end_exclusive": 1086,
+   "dur_f": 86,
+   "dur_s": 3.587,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "small"
+   ],
+   "color_clauses": [
+    "the neon-city artwork becomes an animated 3D city",
+    "greenish skin, teal eyes, red pupils) in extreme close-up (~f1049-1068"
+   ],
+   "boundary_class": "seamless_transition",
+   "boundary_text": "seamless_transition (push- into-screen completes ~f1000 (ledger did not flag); scene = artwork world)",
+   "effect_clauses": [
+    "a small flying sci-fi taxi appears (~f1023) and grows as the camera pushes to its windshield"
+   ],
+   "hierarchy_clauses": [
+    "a small flying sci-fi taxi appears (~f1023) and grows as the camera pushes to its windshield"
+   ],
+   "study_wording": "the neon-city artwork becomes an animated 3D city; a small flying sci-fi taxi appears (~f1023) and grows as the camera pushes to its windshield (f1044-1048); inside, an alien creature driver (greenish skin, teal eyes, red pupils) in extreme close-up (~f1049-1068); its skin texture crossfades into sand (~f1070-1085)",
+   "source_page": 45
+  },
+  {
+   "id": "S15",
+   "frame_start": 1086,
+   "frame_end_exclusive": 1115,
+   "dur_f": 29,
+   "dur_s": 1.21,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "seamless_transition",
+   "boundary_text": "seamless_transition (match-morph creature- >sand completes; first full canyon frame ~f1086)",
+   "effect_clauses": [
+    "aerial desert canyon: camera descends/pushes toward an archaeological dig-site platform with people"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "aerial desert canyon: camera descends/pushes toward an archaeological dig-site platform with people",
+   "source_page": 45
+  },
+  {
+   "id": "S16",
+   "frame_start": 1115,
+   "frame_end_exclusive": 1340,
+   "dur_f": 225,
+   "dur_s": 9.384,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Pella 67° Sunny",
+    "9:41 AM Wed Apr 1",
+    "I found 13 photos of mosaics.",
+    "Show More"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1114->f1115: hard cut to steeper, closer aerial of the dig site (strips confirmed; ledger 1115 confirmed))",
+   "effect_clauses": [
+    "a notification card slides in (~f1210-1213): 'I found 13 photos of mosaics.' + mosaic photo grid + 'Show More'",
+    "camera pushes into the photo grid (~f1243+), pans across mosaic portrait tiles, to extreme mosaic texture",
+    "tiles begin resolving into city buildings (~f1333"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "closer aerial of the dig site descending to a seated bald man with glasses beside an ancient mosaic floor, using an iPhone; its screen shows a weather widget 'Pella 67° Sunny', status bar '9:41 AM Wed Apr 1' (legible f1155+); a notification card slides in (~f1210-1213): 'I found 13 photos of mosaics.' + mosaic photo grid + 'Show More'; camera pushes into the photo grid (~f1243+), pans across mosaic portrait tiles, to extreme mosaic texture (f1309-1332); tiles begin resolving into city buildings (~f1333)",
+   "source_page": 45
+  },
+  {
+   "id": "S17",
+   "frame_start": 1340,
+   "frame_end_exclusive": 1374,
+   "dur_f": 34,
+   "dur_s": 1.418,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "seamless_transition",
+   "boundary_text": "seamless_transition (match-morph mosaic- >city completes ~f1340 (ledger 1340 confirmed))",
+   "effect_clauses": [
+    "tilt-shift aerial of a desert city of sand-colored low-rise buildings",
+    "mosaic tiles resolved into buildings",
+    "camera pushes down toward one building"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "tilt-shift aerial of a desert city of sand-colored low-rise buildings (mosaic tiles resolved into buildings); camera pushes down toward one building",
+   "source_page": 45
+  },
+  {
+   "id": "S18",
+   "frame_start": 1374,
+   "frame_end_exclusive": 1392,
+   "dur_f": 18,
+   "dur_s": 0.751,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "OFFICE OF DRIVER & MOTOR SERVICES"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "DMV",
+    "ODMS"
+   ],
+   "type_words": [
+    "logo",
+    "top"
+   ],
+   "color_clauses": [
+    "opening location): red chairs, people milling, ODMS wall logo 'OFFICE OF DRIVER & MOTOR SERVICES'"
+   ],
+   "boundary_class": "seamless_transition",
+   "boundary_text": "seamless_transition (push through building window - > DMV interior f1372-1374 (ledger 1374 confirmed); loop back to opening location)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "top-down wide of the DMV waiting room",
+    "opening location): red chairs, people milling, ODMS wall logo 'OFFICE OF DRIVER & MOTOR SERVICES'"
+   ],
+   "study_wording": "top-down wide of the DMV waiting room (opening location): red chairs, people milling, ODMS wall logo 'OFFICE OF DRIVER & MOTOR SERVICES'",
+   "source_page": 45
+  },
+  {
+   "id": "S19",
+   "frame_start": 1392,
+   "frame_end_exclusive": 1536,
+   "dur_f": 144,
+   "dur_s": 6.006,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "BEFORE YOUR DRIVING TEST",
+    "ALL DAY BATTERY"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ODMS",
+    "LED",
+    "DMV"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "medium angle on the red chair rows: the woman in blue seated using her iPad mini with red strap",
+    "red LED conf ticker progressively spells 'ALL DAY BATTERY'",
+    "a man in a blue/yellow varsity jacket dances down the chair rows (~f1489-1535"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1391->f1392: hard cut to medium angle hair rows (strips irmed; NEW - prior er missed this cut))",
+   "effect_clauses": [
+    "slow push (~f1393-1416",
+    "camera rises to a wood-paneled wall with on c ODMS posters ('BEFORE YOUR DRIVING TEST'",
+    "hold",
+    "pull-back from wall (~f1469-1476) revealing the full DMV wide"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "medium angle on the red chair rows: the woman in blue seated using her iPad mini with red strap; slow push (~f1393-1416); camera rises to a wood-paneled wall with on c ODMS posters ('BEFORE YOUR DRIVING TEST'); red LED conf ticker progressively spells 'ALL DAY BATTERY' (letters ledg accrue ~f1419-1452, complete ~f1452); hold; pull-back from wall (~f1469-1476) revealing the full DMV wide; a man in a blue/yellow varsity jacket dances down the chair rows (~f1489-1535)",
+   "source_page": 45
+  },
+  {
+   "id": "S20",
+   "frame_start": 1536,
+   "frame_end_exclusive": 1673,
+   "dur_f": 137,
+   "dur_s": 5.714,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "The new iPad mini",
+    "...RY FOR THE DELAY",
+    "So much in so little"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "LED"
+   ],
+   "type_words": [
+    "background",
+    "logo"
+   ],
+   "color_clauses": [
+    "low-angle close-up of the woman in blue holding a space- gray iPad mini",
+    "fade to black at f1673"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1535->f1536: hard cut to low-angle close-up of woman holding iPad mini (strips confirmed; ledger 1536 confirmed))",
+   "effect_clauses": [
+    "low-angle close-up of the woman in blue holding a space- gray iPad mini",
+    "camera pull-back/settle ~f1594",
+    "fade to black at f1673"
+   ],
+   "hierarchy_clauses": [
+    "Apple logo), overlay text 'The new iPad mini'",
+    "background LED ticker '...RY FOR THE DELAY'"
+   ],
+   "study_wording": "low-angle close-up of the woman in blue holding a space- gray iPad mini (Apple logo), overlay text 'The new iPad mini' (f1536-~1567); she stands (~f1565-1568) and walks between the chair rows toward the counter, camera follows (background LED ticker '...RY FOR THE DELAY'); camera pull-back/settle ~f1594; overlay 'So much in so little' (~f1635-1672); fade to black at f1673",
+   "source_page": 46
+  },
+  {
+   "id": "S21",
+   "frame_start": 1673,
+   "frame_end_exclusive": 1734,
+   "dur_f": 61,
+   "dur_s": 2.544,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo",
+    "tiny"
+   ],
+   "color_clauses": [
+    "black frame",
+    "a tiny white dot grows/rack-focuses into the white Apple logo (~f1674-1680",
+    "black to f1733"
+   ],
+   "boundary_class": "seamless_transition",
+   "boundary_text": "seamless_transition (fade to black at f1673 ends the narrative; black + logo sequence begins)",
+   "effect_clauses": [
+    "logo holds to ~f1724, then fades out (~f1720-1726"
+   ],
+   "hierarchy_clauses": [
+    "a tiny white dot grows/rack-focuses into the white Apple logo (~f1674-1680",
+    "logo holds to ~f1724, then fades out (~f1720-1726"
+   ],
+   "study_wording": "black frame; a tiny white dot grows/rack-focuses into the white Apple logo (~f1674-1680); logo holds to ~f1724, then fades out (~f1720-1726); black to f1733",
+   "source_page": 46
+  },
+  {
+   "id": "S22",
+   "frame_start": 1734,
+   "frame_end_exclusive": 1806,
+   "dur_f": 72,
+   "dur_s": 3.003,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "centered",
+    "end card",
+    "legal"
+   ],
+   "color_clauses": [
+    "end card: multi-line legal text block centered on black, static hold to film end"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1733->f1734: hard cut from black to legal end card)",
+   "effect_clauses": [
+    "end card: multi-line legal text block centered on black, static hold to film end"
+   ],
+   "hierarchy_clauses": [
+    "end card: multi-line legal text block centered on black, static hold to film end"
+   ],
+   "study_wording": "end card: multi-line legal text block centered on black, static hold to film end (f1805)",
+   "source_page": 46
+  }
+ ]
+}

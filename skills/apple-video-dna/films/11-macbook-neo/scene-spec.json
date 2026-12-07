@@ -1,0 +1,78 @@
+{
+  "timebase": "24000/1001",
+  "duration_s": 15,
+  "design": "near-continuous take; cuts are events",
+  "scenes": [
+    {
+      "id": "hook_spin",
+      "span_s": [
+        0,
+        4
+      ],
+      "type": "held-take",
+      "swaps": [
+        {
+          "kind": "blur-masked 1-frame",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "morph_A",
+      "span_s": [
+        4,
+        7.5
+      ],
+      "type": "morph",
+      "frames": 15
+    },
+    {
+      "id": "ui_vignette",
+      "span_s": [
+        7.5,
+        10.5
+      ],
+      "type": "in-shot-ui"
+    },
+    {
+      "id": "dim_room",
+      "span_s": [
+        10.5,
+        12
+      ],
+      "type": "hard-cut-sequence",
+      "cuts": 2
+    },
+    {
+      "id": "return",
+      "span_s": [
+        12,
+        13.5
+      ],
+      "type": "morph-back",
+      "swaps": [
+        {
+          "kind": "discrete static-frame",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "title",
+      "span_s": [
+        13.5,
+        15
+      ],
+      "type": "type-on",
+      "gag": "hand-erasure optional"
+    }
+  ],
+  "color": {
+    "void": "white",
+    "accents": "colorway set per object",
+    "hue_cycling": false
+  },
+  "signature": {
+    "clock": "9:41 + weekday-date only if a device screen appears"
+  }
+}

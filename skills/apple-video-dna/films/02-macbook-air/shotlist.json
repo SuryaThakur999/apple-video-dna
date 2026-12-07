@@ -1,0 +1,206 @@
+{
+ "film": "MacBook Air",
+ "template_sum_s": 15.0,
+ "timebase_fps": "24000/1001",
+ "template_15s": {
+  "source": "Template 2 part B",
+  "note": "Rows with ranges (for example 2-6 0.55s ea) are expanded to one row per shot; the sum is template_sum_s. Original template timings from the study; the study gives no per-row provenance tag, so tag is null. Timing for the build comes from here.",
+  "rows": [
+   {
+    "id": "T1",
+    "dur_text": "1.5s",
+    "dur_s": 1.5,
+    "dur_f": null,
+    "each": false,
+    "text": "wide lifestyle scene drift env none",
+    "tag": null,
+    "source_page": 135
+   },
+   {
+    "id": "T2",
+    "dur_text": "2.5s",
+    "dur_s": 2.5,
+    "dur_f": null,
+    "each": false,
+    "text": "fullscreen world A push toward screen content ends matched to device screen content region",
+    "tag": null,
+    "source_page": 135
+   },
+   {
+    "id": "T3",
+    "dur_text": "2.0s",
+    "dur_s": 2.0,
+    "dur_f": null,
+    "each": false,
+    "text": "medium device on desk static device, env world A now ON the screen (handoff)",
+    "tag": null,
+    "source_page": 135
+   },
+   {
+    "id": "T4",
+    "dur_text": "2.5s",
+    "dur_s": 2.5,
+    "dur_f": null,
+    "each": false,
+    "text": "close screen content pull out to fullscreen UI in-shot UI animation",
+    "tag": null,
+    "source_page": 135
+   },
+   {
+    "id": "T5",
+    "dur_text": "2.0s",
+    "dur_s": 2.0,
+    "dur_f": null,
+    "each": false,
+    "text": "medium vignette B handheld env caption in-shot (edit/demo)",
+    "tag": null,
+    "source_page": 135
+   },
+   {
+    "id": "T6",
+    "dur_text": "1.5s",
+    "dur_s": 1.5,
+    "dur_f": null,
+    "each": false,
+    "text": "hero device 3/4 slow orbit device none",
+    "tag": null,
+    "source_page": 135
+   },
+   {
+    "id": "T7",
+    "dur_text": "3.0s",
+    "dur_s": 3.0,
+    "dur_f": null,
+    "each": false,
+    "text": "static wordmark + legal none type on none black",
+    "tag": null,
+    "source_page": 135
+   }
+  ]
+ },
+ "measured_shots": {
+  "source": "chapter chronological shot table",
+  "note": "Real durations of the source film shots in frames; tag is the study row tag (null if none).",
+  "rows": [
+   {
+    "id": "S1",
+    "dur_f": 77,
+    "dur_s": 3.212,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S2",
+    "dur_f": 13,
+    "dur_s": 0.542,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S3",
+    "dur_f": 19,
+    "dur_s": 0.792,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S4",
+    "dur_f": 141,
+    "dur_s": 5.881,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S5",
+    "dur_f": 7,
+    "dur_s": 0.292,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S6",
+    "dur_f": 8,
+    "dur_s": 0.334,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S7",
+    "dur_f": 11,
+    "dur_s": 0.459,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S8",
+    "dur_f": 83,
+    "dur_s": 3.462,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S9",
+    "dur_f": 38,
+    "dur_s": 1.585,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S10",
+    "dur_f": 241,
+    "dur_s": 10.052,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S11",
+    "dur_f": 13,
+    "dur_s": 0.542,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S12",
+    "dur_f": 129,
+    "dur_s": 5.38,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S13",
+    "dur_f": 90,
+    "dur_s": 3.754,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S14",
+    "dur_f": 18,
+    "dur_s": 0.751,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S15",
+    "dur_f": 13,
+    "dur_s": 0.542,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S16",
+    "dur_f": 14,
+    "dur_s": 0.584,
+    "tag": "OBSERVED",
+    "source_page": 15
+   },
+   {
+    "id": "S17",
+    "dur_f": 165,
+    "dur_s": 6.882,
+    "tag": "OBSERVED",
+    "source_page": 16
+   }
+  ]
+ }
+}

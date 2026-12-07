@@ -1,0 +1,69 @@
+{
+  "timebase": "24000/1001",
+  "duration_s": 15,
+  "design": "kinetic word volley + stylized UI vignettes + spec stack",
+  "scenes": [
+    {
+      "id": "macro_teaser",
+      "span_s": [
+        0,
+        1.3
+      ]
+    },
+    {
+      "id": "volley",
+      "span_s": [
+        1.3,
+        4.05
+      ],
+      "type": "word cards",
+      "max_words_per_card": 2
+    },
+    {
+      "id": "ui_vignettes",
+      "span_s": [
+        4.05,
+        9.05
+      ],
+      "type": "isolated UI on black",
+      "count": 3
+    },
+    {
+      "id": "spec_stack",
+      "span_s": [
+        9.05,
+        10.75
+      ],
+      "type": "build",
+      "advance": "1-2 frame"
+    },
+    {
+      "id": "hero_flash",
+      "span_s": [
+        10.75,
+        12.25
+      ],
+      "events": [
+        "optional 1-frame flash insert"
+      ]
+    },
+    {
+      "id": "endcard",
+      "span_s": [
+        12.25,
+        15
+      ],
+      "type": "quiet logo + legal"
+    }
+  ],
+  "audio_lock": "~78% of cuts within 100ms inclusive (source 42/54)",
+  "color": {
+    "accents": [
+      "purple",
+      "copper",
+      "teal"
+    ],
+    "field": "black",
+    "hue_cycling": false
+  }
+}

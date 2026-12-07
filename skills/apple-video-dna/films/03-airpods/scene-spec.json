@@ -1,0 +1,64 @@
+{
+  "timebase": "30/1",
+  "duration_s": 15,
+  "scenes": [
+    {
+      "id": "macro_hook",
+      "span_s": [
+        0,
+        1.5
+      ]
+    },
+    {
+      "id": "context",
+      "span_s": [
+        1.5,
+        4
+      ]
+    },
+    {
+      "id": "typographic_demo",
+      "span_s": [
+        4,
+        7
+      ],
+      "type": "word transformation",
+      "note": "concept demo via type, never speech"
+    },
+    {
+      "id": "component_macro",
+      "span_s": [
+        7,
+        9.5
+      ]
+    },
+    {
+      "id": "ritual",
+      "span_s": [
+        9.5,
+        11.5
+      ]
+    },
+    {
+      "id": "hero",
+      "span_s": [
+        11.5,
+        13
+      ]
+    },
+    {
+      "id": "endcard",
+      "span_s": [
+        13,
+        15
+      ]
+    }
+  ],
+  "color": {
+    "field": "near-white",
+    "accents": [
+      "chromatic gradient on type"
+    ],
+    "hue_cycling": false
+  }
+}

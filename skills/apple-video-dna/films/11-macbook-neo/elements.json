@@ -1,0 +1,1484 @@
+{
+ "film": "MacBook Neo",
+ "folder": "11-macbook-neo",
+ "timebase_fps": "24000/1001",
+ "note": "Mechanically parsed from the study chronological shot table. Strings and clauses are the study's words. Tags are the study's, unchanged; null means the row has no tag. Colour is words only, no hex. NOT_RECORDED where the study says UNKNOWN. Frame bases: see style/reconciliation.md row 7.",
+ "chapter_strings": [
+  "native",
+  "continuous",
+  "OPENING NIGHT",
+  "Opening Night Checklist",
+  "Chad Benjamin Porter",
+  "6 Week Soccer Training Program",
+  "Give me a 6 week soccer training program.",
+  "6-Week Soccer Training Program",
+  "Notes header f3577",
+  "iPhone lock screen 9:41 f4685+",
+  "possible cut (lighting change)",
+  "9:41",
+  "Wed Apr 1",
+  "Pocket Yoga",
+  "Rainfrog, LLC",
+  "$2.99",
+  "One-time charge",
+  "Done",
+  "A18 PRO",
+  "LUCKY CHARMS",
+  "NEW EXHIBIT",
+  "SPECIAL OFFER",
+  "TAICHI IN THE PARK",
+  "BOOKSHOPPE",
+  "Welcome! Employee Portal",
+  "A Night at the Planetarium",
+  "NEARBY MARKET SOCIAL MEDIA PLANNING",
+  "NEARBY MARKET",
+  "POP-UP",
+  "TICKETS ON SALE",
+  "CRAFTED SOAPS",
+  "Aga",
+  "Image Archive",
+  "Image ID: 2125550179",
+  "San Francisco 54° Partly Cloudy",
+  "Marina Green, San Francisco, CA",
+  "MacBook Neo",
+  "An amazing all-new Mac at a surprising price.",
+  "Presto",
+  "passed",
+  "Wed Apr 1 9:41 AM"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "frame_start": 1,
+   "frame_end_exclusive": 49,
+   "dur_f": 48,
+   "dur_s": 2.002,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo"
+   ],
+   "color_clauses": [
+    "white void studio",
+    "silver MacBook lid"
+   ],
+   "boundary_class": "film_start",
+   "boundary_text": "film_start",
+   "effect_clauses": [
+    "two hands rotate/tilt it"
+   ],
+   "hierarchy_clauses": [
+    "Apple logo) enters f11-12"
+   ],
+   "study_wording": "white void studio; silver MacBook lid (Apple logo) enters f11-12; two hands rotate/tilt it",
+   "source_page": 94
+  },
+  {
+   "id": "S2",
+   "frame_start": 49,
+   "frame_end_exclusive": 97,
+   "dur_f": 48,
+   "dur_s": 2.002,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "colorway cycles silver->pink->navy->yellow-green during single blur frames"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (in-shot blur-masked color swaps (strip-verified): silver->pink f56-57, pink->navy f66-67, navy->yellow-green f77- 79)",
+   "effect_clauses": [
+    "hands spin device with motion blur",
+    "colorway cycles silver->pink->navy->yellow-green during single blur frames"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "hands spin device with motion blur; colorway cycles silver->pink->navy->yellow-green during single blur frames",
+   "source_page": 94
+  },
+  {
+   "id": "S3",
+   "frame_start": 97,
+   "frame_end_exclusive": 145,
+   "dur_f": 48,
+   "dur_s": 2.002,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "thin"
+   ],
+   "color_clauses": [
+    "yellow-green device tilted flat",
+    "screen shows yellow-green stripe wallpaper matching body"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "screen shows yellow-green stripe wallpaper matching body"
+   ],
+   "hierarchy_clauses": [
+    "edge-on thin profile presented"
+   ],
+   "study_wording": "yellow-green device tilted flat; edge-on thin profile presented; hand opens lid f135-138; screen shows yellow-green stripe wallpaper matching body",
+   "source_page": 94
+  },
+  {
+   "id": "S4",
+   "frame_start": 145,
+   "frame_end_exclusive": 241,
+   "dur_f": 96,
+   "dur_s": 4.004,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "open yellow MacBook hold",
+    "white void"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "open yellow MacBook hold"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "open yellow MacBook hold; hands withdraw f157- 162; hand re-enters f204, tilts/lifts; device lifted out of frame f220-224; white void",
+   "source_page": 94
+  },
+  {
+   "id": "S5",
+   "frame_start": 241,
+   "frame_end_exclusive": 361,
+   "dur_f": 120,
+   "dur_s": 5.005,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "KNOCKS"
+   ],
+   "type_words": [
+    "left",
+    "thin"
+   ],
+   "color_clauses": [
+    "white void",
+    "dark gray thin slab/panel slides in from left f254-258",
+    "lighting brightens ~f358"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "dark gray thin slab/panel slides in from left f254-258",
+    "two hands grip/slide/tilt slab"
+   ],
+   "hierarchy_clauses": [
+    "dark gray thin slab/panel slides in from left f254-258"
+   ],
+   "study_wording": "white void; dark gray thin slab/panel slides in from left f254-258; hands tap/knock on slab f262+ (VTT [KNOCKS] 11.7-13.4s aligns, ~f280- 321); two hands grip/slide/tilt slab; lighting brightens ~f358",
+   "source_page": 94
+  },
+  {
+   "id": "S6",
+   "frame_start": 361,
+   "frame_end_exclusive": 505,
+   "dur_f": 144,
+   "dur_s": 6.006,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "slab now bright silver",
+    "lighting"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "edge-on rotations"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "slab now bright silver (lighting); edge-on rotations; flat panel fills frame f433+; hand strokes flat lid f475-481; hands lift/tilt closed MacBook",
+   "source_page": 94
+  },
+  {
+   "id": "S7",
+   "frame_start": 505,
+   "frame_end_exclusive": 601,
+   "dur_f": 96,
+   "dur_s": 4.004,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "thin"
+   ],
+   "color_clauses": [
+    "slow rotate as lighting dims",
+    "laptop opened 45- 90deg ~f577-600 and placed down, screen dark/off"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "slow rotate as lighting dims"
+   ],
+   "hierarchy_clauses": [
+    "closed MacBook held at angle, thin side profile"
+   ],
+   "study_wording": "closed MacBook held at angle, thin side profile; slow rotate as lighting dims; laptop opened 45- 90deg ~f577-600 and placed down, screen dark/off",
+   "source_page": 94
+  },
+  {
+   "id": "S8",
+   "frame_start": 601,
+   "frame_end_exclusive": 721,
+   "dur_f": 120,
+   "dur_s": 5.005,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "MAGENTA GLOWING"
+   ],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [
+    "open MacBook dark screen",
+    "hands enter holding translucent MAGENTA GLOWING keyboard component f625-628",
+    "blue-white glow top edge ~f706+"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hands enter holding translucent MAGENTA GLOWING keyboard component f625-628",
+    "unit rotated, keys glowing",
+    "blue-white glow top edge ~f706+"
+   ],
+   "hierarchy_clauses": [
+    "blue-white glow top edge ~f706+"
+   ],
+   "study_wording": "open MacBook dark screen; hands enter holding translucent MAGENTA GLOWING keyboard component f625-628; room darkens; unit rotated, keys glowing; blue-white glow top edge ~f706+",
+   "source_page": 94
+  },
+  {
+   "id": "S9",
+   "frame_start": 721,
+   "frame_end_exclusive": 841,
+   "dur_f": 120,
+   "dur_s": 5.005,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "purple/blue gradient band) f721+",
+    "ribbon taut over dark deck"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hands stretch glowing ribbon",
+    "laid on deck ~f828 and glow unfolds into full glowing key grid",
+    "ribbon->keyboard morph f828- 840"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "hands stretch glowing ribbon (purple/blue gradient band) f721+; ribbon taut over dark deck; laid on deck ~f828 and glow unfolds into full glowing key grid (ribbon->keyboard morph f828- 840)",
+   "source_page": 94
+  },
+  {
+   "id": "S10",
+   "frame_start": 841,
+   "frame_end_exclusive": 961,
+   "dur_f": 120,
+   "dur_s": 5.005,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ON",
+    "OUT"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "screen ON with gradient-orb wallpaper f841",
+    "dark scene brightens ~f889- 912"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hand pinches orb OUT of screen f913-916",
+    "orb becomes physical ball, floats off"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "screen ON with gradient-orb wallpaper f841 (screen-on moment); dark scene brightens ~f889- 912; hand pinches orb OUT of screen f913-916; orb becomes physical ball, floats off",
+   "source_page": 94
+  },
+  {
+   "id": "S11",
+   "frame_start": 961,
+   "frame_end_exclusive": 1081,
+   "dur_f": 120,
+   "dur_s": 5.005,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "CHIP"
+   ],
+   "type_words": [
+    "small"
+   ],
+   "color_clauses": [
+    "teal orb beside laptop",
+    "hand closes ~f997 holding small white/silver CHIP"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "orb floats away",
+    "hand closes ~f997 holding small white/silver CHIP",
+    "chip rotated/presented",
+    "laptop w/ allpaper slides in f1053+"
+   ],
+   "hierarchy_clauses": [
+    "hand closes ~f997 holding small white/silver CHIP"
+   ],
+   "study_wording": "teal orb beside laptop; orb floats away; hand closes ~f997 holding small white/silver CHIP (orb- >chip in hand); chip rotated/presented; laptop w/ allpaper slides in f1053+; hands clasp",
+   "source_page": 94
+  },
+  {
+   "id": "S12",
+   "frame_start": 1081,
+   "frame_end_exclusive": 1177,
+   "dur_f": 96,
+   "dur_s": 4.004,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "bottom"
+   ],
+   "color_clauses": [
+    "gray keycap rain begins f1085+",
+    "keycaps tumble/drift in white void"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "gray keycap rain begins f1085+",
+    "keycaps tumble/drift in white void",
+    "colorful device row rises at bottom f1172+",
+    "iPhone lock screen rises into frame f1174+"
+   ],
+   "hierarchy_clauses": [
+    "colorful device row rises at bottom f1172+"
+   ],
+   "study_wording": "laptop sinks away; gray keycap rain begins f1085+; keycaps tumble/drift in white void; colorful device row rises at bottom f1172+; iPhone lock screen rises into frame f1174+",
+   "source_page": 95
+  },
+  {
+   "id": "S13",
+   "frame_start": 1177,
+   "frame_end_exclusive": 1297,
+   "dur_f": 120,
+   "dur_s": 5.005,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "big"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "iPhone lock screen w/ big clock behind raining keycaps",
+    "keyboard assembles, complete ~f1272"
+   ],
+   "hierarchy_clauses": [
+    "iPhone lock screen w/ big clock behind raining keycaps"
+   ],
+   "study_wording": "iPhone lock screen w/ big clock behind raining keycaps; device row below; keycaps settle; hands place individual keycaps; keyboard assembles, complete ~f1272",
+   "source_page": 95
+  },
+  {
+   "id": "S14",
+   "frame_start": 1297,
+   "frame_end_exclusive": 1369,
+   "dur_f": 72,
+   "dur_s": 3.003,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hand slides over keyboard/trackpad",
+    "camera rises toward top view f1345+"
+   ],
+   "hierarchy_clauses": [
+    "camera rises toward top view f1345+"
+   ],
+   "study_wording": "hand slides over keyboard/trackpad; close-up finger taps trackpad repeatedly f1321+; camera rises toward top view f1345+",
+   "source_page": 95
+  },
+  {
+   "id": "S15",
+   "frame_start": 1369,
+   "frame_end_exclusive": 1513,
+   "dur_f": 144,
+   "dur_s": 6.006,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "right"
+   ],
+   "color_clauses": [
+    "dark screen wakes ~f1377 to starfield",
+    "striped rocket animation f1381+ w/ blue planet"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "pull back",
+    "rocket exits screen right edge f1480-1483 and floats in void beside laptop",
+    "screen->world morph",
+    "explodes into confetti burst ~f1501-1504"
+   ],
+   "hierarchy_clauses": [
+    "rocket exits screen right edge f1480-1483 and floats in void beside laptop"
+   ],
+   "study_wording": "pull back; dark screen wakes ~f1377 to starfield; striped rocket animation f1381+ w/ blue planet; rocket exits screen right edge f1480-1483 and floats in void beside laptop (screen->world morph); explodes into confetti burst ~f1501-1504",
+   "source_page": 95
+  },
+  {
+   "id": "S16",
+   "frame_start": 1513,
+   "frame_end_exclusive": 1585,
+   "dur_f": 72,
+   "dur_s": 3.003,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "right"
+   ],
+   "color_clauses": [
+    "screen wakes ~f1579 w/ pastel purple/green circle pattern"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "confetti spreads",
+    "hand wipes confetti aside f1574-1580"
+   ],
+   "hierarchy_clauses": [
+    "camera pans right across keyboard"
+   ],
+   "study_wording": "confetti spreads; camera pans right across keyboard; hand wipes confetti aside f1574-1580; screen wakes ~f1579 w/ pastel purple/green circle pattern",
+   "source_page": 95
+  },
+  {
+   "id": "S17",
+   "frame_start": 1585,
+   "frame_end_exclusive": 1705,
+   "dur_f": 120,
+   "dur_s": 5.005,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ID"
+   ],
+   "type_words": [
+    "right",
+    "top"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "keyboard close-up hold w/ circle pattern on screen",
+    "camera pushes into screen f1681+"
+   ],
+   "hierarchy_clauses": [
+    "finger enters f1645, presses round top- right Touch ID key repeatedly"
+   ],
+   "study_wording": "keyboard close-up hold w/ circle pattern on screen; finger enters f1645, presses round top- right Touch ID key repeatedly; camera pushes into screen f1681+; photo card pops ~f1695",
+   "source_page": 95
+  },
+  {
+   "id": "S18",
+   "frame_start": 1705,
+   "frame_end_exclusive": 1777,
+   "dur_f": 72,
+   "dur_s": 3.003,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ID"
+   ],
+   "type_words": [
+    "bottom"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "camera drifts across sheet",
+    "sheet slides away ~f1767"
+   ],
+   "hierarchy_clauses": [
+    "Touch ID fingerprint icon at sheet bottom"
+   ],
+   "study_wording": "App Store purchase sheet UI demo; camera drifts across sheet; Touch ID fingerprint icon at sheet bottom; sheet slides away ~f1767",
+   "source_page": 95
+  },
+  {
+   "id": "S19",
+   "frame_start": 1777,
+   "frame_end_exclusive": 1969,
+   "dur_f": 192,
+   "dur_s": 8.008,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "USB-C"
+   ],
+   "type_words": [
+    "left"
+   ],
+   "color_clauses": [
+    "side-view silver laptop, blob wallpaper",
+    "silver reflective sphere rolls in f1921+"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hand types f1807+"
+   ],
+   "hierarchy_clauses": [
+    "left side shows 2x USB-C ports + headphone jack f1825+"
+   ],
+   "study_wording": "side-view silver laptop, blob wallpaper; hand types f1807+; left side shows 2x USB-C ports + headphone jack f1825+; typing ends ~f1875; camera dollies along side; silver reflective sphere rolls in f1921+; hand grabs it f1951",
+   "source_page": 95
+  },
+  {
+   "id": "S20",
+   "frame_start": 1969,
+   "frame_end_exclusive": 2089,
+   "dur_f": 120,
+   "dur_s": 5.005,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "ball turns translucent/iridescent",
+    "silver->purple- >green) f1969+"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "bubble drifts up, camera follows"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "ball turns translucent/iridescent (silver->purple- >green) f1969+; two hands stretch bubble; splits into multi-bubble chain f2024+; compressed back to single bubble f2047-2055; bubble drifts up, camera follows",
+   "source_page": 95
+  },
+  {
+   "id": "S21",
+   "frame_start": 2089,
+   "frame_end_exclusive": 2185,
+   "dur_f": 96,
+   "dur_s": 4.004,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "faint",
+    "right",
+    "small",
+    "tiny",
+    "top"
+   ],
+   "color_clauses": [
+    "macro: tiny bubble bead rolls along black top bezel f2113+",
+    "room goes dark ~f2139",
+    "bubble becomes small blue glowing dot w/ faint trail"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "bubble becomes small blue glowing dot w/ faint trail",
+    "dot drifts down-right, shrinks, exits"
+   ],
+   "hierarchy_clauses": [
+    "macro: tiny bubble bead rolls along black top bezel f2113+",
+    "bubble becomes small blue glowing dot w/ faint trail",
+    "dot drifts down-right, shrinks, exits"
+   ],
+   "study_wording": "macro: tiny bubble bead rolls along black top bezel f2113+; room goes dark ~f2139; bubble becomes small blue glowing dot w/ faint trail; dot drifts down-right, shrinks, exits",
+   "source_page": 95
+  },
+  {
+   "id": "S22",
+   "frame_start": 2185,
+   "frame_end_exclusive": 2473,
+   "dur_f": 288,
+   "dur_s": 12.012,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "live-action-style video rises from black ~f2192: blue/white classic convertible on cobblestones, playing on laptop screen",
+    "couple driving, columned square, dark sedans"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "live-action-style video rises from black ~f2192: blue/white classic convertible on cobblestones, playing on laptop screen",
+    "camera orbits"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "live-action-style video rises from black ~f2192: blue/white classic convertible on cobblestones, playing on laptop screen; camera orbits; hands stretch perforated honeycomb metal strip f2243- 2280; car video continues (couple driving, columned square, dark sedans); hand rests on lid f2451+, lid closed by f2472",
+   "source_page": 95
+  },
+  {
+   "id": "S23",
+   "frame_start": 2473,
+   "frame_end_exclusive": 2713,
+   "dur_f": 240,
+   "dur_s": 10.01,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo",
+    "thin"
+   ],
+   "color_clauses": [
+    "closed silver laptop lifted/rotated showing Apple logo",
+    "spun in hands, colorway cycles silver->navy- >pink->yellow-green during blur frames"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous (in-shot blur-masked color swaps (strip-verified): silver->navy ~f2531, navy- >pink ~f2560, pink->yellow- green ~f2621)",
+   "effect_clauses": [
+    "closed silver laptop lifted/rotated showing Apple logo",
+    "spun in hands, colorway cycles silver->navy- >pink->yellow-green during blur frames"
+   ],
+   "hierarchy_clauses": [
+    "closed silver laptop lifted/rotated showing Apple logo",
+    "tilted to thin side profile"
+   ],
+   "study_wording": "closed silver laptop lifted/rotated showing Apple logo; spun in hands, colorway cycles silver->navy- >pink->yellow-green during blur frames; tossed hand-to-hand; tilted to thin side profile",
+   "source_page": 95
+  },
+  {
+   "id": "S24",
+   "frame_start": 2713,
+   "frame_end_exclusive": 2881,
+   "dur_f": 168,
+   "dur_s": 7.007,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "tiny"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "thumb tap f2731+ knocks tiny particles/bits off lid"
+   ],
+   "hierarchy_clauses": [
+    "thumb tap f2731+ knocks tiny particles/bits off lid",
+    "bits bounce/roll, stand upright as tiny pins"
+   ],
+   "study_wording": "second hand knocks on lid f2719+ (knock demo 2); thumb tap f2731+ knocks tiny particles/bits off lid; bits bounce/roll, stand upright as tiny pins; pins vanish ~f2797; laptop set flat f2857; hands withdraw f2873",
+   "source_page": 95
+  },
+  {
+   "id": "S25",
+   "frame_start": 2881,
+   "frame_end_exclusive": 3073,
+   "dur_f": 192,
+   "dur_s": 8.008,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "small"
+   ],
+   "color_clauses": [
+    "small dark chip emerges at front edge f2899+"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "bounces, floats up f2917+",
+    "grows to reveal text",
+    "laptop slides back f3009"
+   ],
+   "hierarchy_clauses": [
+    "small dark chip emerges at front edge f2899+"
+   ],
+   "study_wording": "small dark chip emerges at front edge f2899+; bounces, floats up f2917+; grows to reveal text; hand catches f2985, flips chip between fingers; laptop slides back f3009; chip lands on lid, tips off f3035, caught f3041; other hand opens laptop f3068-3072, screen wakes",
+   "source_page": 95
+  },
+  {
+   "id": "S26",
+   "frame_start": 3073,
+   "frame_end_exclusive": 3265,
+   "dur_f": 192,
+   "dur_s": 8.008,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "DAW"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "dark-mode Finder grid f3145+",
+    "dark DAW w/ colored track lanes f3212"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "chat window slides in f3237"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "screen: colorful design app w/ vibrant poster; hand drags/resizes image; dark-mode Finder grid f3145+; notification popup f3177+; dark DAW w/ colored track lanes f3212; chat window slides in f3237; doc side-by-side grows f3241+",
+   "source_page": 96
+  },
+  {
+   "id": "S27",
+   "frame_start": 3265,
+   "frame_end_exclusive": 3337,
+   "dur_f": 72,
+   "dur_s": 3.003,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "desert offroad game window opens f3274, expands fullscreen f3280",
+    "game window slides out f3321"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "desert offroad game window opens f3274, expands fullscreen f3280; motorbike/buggy canyon gameplay; game window slides out f3321; poster window appears f3325",
+   "source_page": 96
+  },
+  {
+   "id": "S28",
+   "frame_start": 3337,
+   "frame_end_exclusive": 3409,
+   "dur_f": 72,
+   "dur_s": 3.003,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "right"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "video-player/editor window slides in right f3379, grows fullscreen"
+   ],
+   "hierarchy_clauses": [
+    "video-player/editor window slides in right f3379, grows fullscreen"
+   ],
+   "study_wording": "website montage continues; video-player/editor window slides in right f3379, grows fullscreen",
+   "source_page": 96
+  },
+  {
+   "id": "S29",
+   "frame_start": 3409,
+   "frame_end_exclusive": 3564,
+   "dur_f": 155,
+   "dur_s": 6.465,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "left",
+    "right"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "clip scrolls, sun flare",
+    "editor slides left ~f3563"
+   ],
+   "hierarchy_clauses": [
+    "video editor: soccer clip on sand pitch, right inspector panel",
+    "editor slides left ~f3563"
+   ],
+   "study_wording": "video editor: soccer clip on sand pitch, right inspector panel; hands typing/trackpad; clip scrolls, sun flare; editor slides left ~f3563",
+   "source_page": 96
+  },
+  {
+   "id": "S30",
+   "frame_start": 3564,
+   "frame_end_exclusive": 3697,
+   "dur_f": 133,
+   "dur_s": 5.547,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Notes"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "CORRECTED"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "laptop on gray surface"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "ChatGPT app window expands on blob wallpaper f3567+",
+    "FaceTime/video-call window slides in f3662+"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "ChatGPT app window expands on blob wallpaper f3567+ (CORRECTED from the first viewing pass 'Notes'): user prompt, response generates; FaceTime/video-call window slides in f3662+; person w/ hat+sunglasses on call; laptop on gray surface",
+   "source_page": 96
+  },
+  {
+   "id": "S31",
+   "frame_start": 3697,
+   "frame_end_exclusive": 3723,
+   "dur_f": 26,
+   "dur_s": 1.084,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "OVERHEAD"
+   ],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "OVERHEAD top-down: hands typing"
+   ],
+   "study_wording": "OVERHEAD top-down: hands typing; screen shows cut (CUT f3696->f3697: hard Messages + FaceTime split cut, frontal->overhead angle change (strip-verified))",
+   "source_page": 96
+  },
+  {
+   "id": "S32",
+   "frame_start": 3723,
+   "frame_end_exclusive": 3745,
+   "dur_f": 22,
+   "dur_s": 0.918,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "dim"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "camera slow orbit"
+   ],
+   "hierarchy_clauses": [
+    "dim room",
+    "subtle exposure shift to dim room"
+   ],
+   "study_wording": "dim room; laptop screen plays underwater-woman cut (CUT f3722->f3723: hard cut video; camera slow orbit; subtle exposure shift to dim room (strip-verified)) ~f3739 (metric blip, cleared - no boundary)",
+   "source_page": 96
+  },
+  {
+   "id": "S33",
+   "frame_start": 3745,
+   "frame_end_exclusive": 3782,
+   "dur_f": 37,
+   "dur_s": 1.543,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "dim"
+   ],
+   "color_clauses": [
+    "orange ball beside"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3744->f3745: hard cut (strip-verified; the first viewing pass 'possible cut/lighting change' upgraded to confirmed))",
+   "effect_clauses": [
+    "hand pinch gesture"
+   ],
+   "hierarchy_clauses": [
+    "dim room"
+   ],
+   "study_wording": "dim room; laptop screen shows bright window- blinds scene; orange ball beside; hand pinch gesture",
+   "source_page": 96
+  },
+  {
+   "id": "S34",
+   "frame_start": 3782,
+   "frame_end_exclusive": 3841,
+   "dur_f": 59,
+   "dur_s": 2.461,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "dim"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3781->f3782: hard cut (strip-verified))",
+   "effect_clauses": [
+    "laptop rises/floats"
+   ],
+   "hierarchy_clauses": [
+    "dim room"
+   ],
+   "study_wording": "dim room; screen shows man behind window-bars reaching out; room brightens f3793+; laptop rises/floats; hand reaches in",
+   "source_page": 96
+  },
+  {
+   "id": "S35",
+   "frame_start": 3841,
+   "frame_end_exclusive": 3943,
+   "dur_f": 102,
+   "dur_s": 4.254,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "small"
+   ],
+   "color_clauses": [
+    "white void",
+    "small blue chip appears between fingers f3849",
+    "chip held, slight rotation, blue face w/ image"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hand pinch-gesture close-up f3823+",
+    "pinch->chip in-shot morph",
+    "chip held, slight rotation, blue face w/ image"
+   ],
+   "hierarchy_clauses": [
+    "small blue chip appears between fingers f3849"
+   ],
+   "study_wording": "white void; hand pinch-gesture close-up f3823+; small blue chip appears between fingers f3849 (pinch->chip in-shot morph); chip held, slight rotation, blue face w/ image",
+   "source_page": 96
+  },
+  {
+   "id": "S36",
+   "frame_start": 3943,
+   "frame_end_exclusive": 4043,
+   "dur_f": 100,
+   "dur_s": 4.171,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo"
+   ],
+   "color_clauses": [
+    "chip rotates f3943+, flips to black face w/ white Apple logo f3946+",
+    "flips back to blue face f4014- 4018"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "chip rotates f3943+, flips to black face w/ white Apple logo f3946+"
+   ],
+   "hierarchy_clauses": [
+    "chip rotates f3943+, flips to black face w/ white Apple logo f3946+"
+   ],
+   "study_wording": "chip rotates f3943+, flips to black face w/ white Apple logo f3946+; flips back to blue face f4014- 4018",
+   "source_page": 96
+  },
+  {
+   "id": "S37",
+   "frame_start": 4043,
+   "frame_end_exclusive": 4177,
+   "dur_f": 134,
+   "dur_s": 5.589,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "TV/"
+   ],
+   "type_words": [
+    "bottom"
+   ],
+   "color_clauses": [
+    "yellow-green laptop edge enters f4043+"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "row lifts to screen bottom f4160+, icons become Dock"
+   ],
+   "hierarchy_clauses": [
+    "row lifts to screen bottom f4160+, icons become Dock"
+   ],
+   "study_wording": "yellow-green laptop edge enters f4043+; hand lowers chip, sets it on desk f4081; chip multiplies into row of app-icon chips f4092+ (Messages/Phone/Notes/Apple TV/Music/App Store/Safari...); row complete ~18 icons f4152; row lifts to screen bottom f4160+, icons become Dock",
+   "source_page": 96
+  },
+  {
+   "id": "S38",
+   "frame_start": 4177,
+   "frame_end_exclusive": 4345,
+   "dur_f": 168,
+   "dur_s": 7.007,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "hero"
+   ],
+   "color_clauses": [
+    "hero frontal yellow-green laptop, green-yellow wallpaper + Dock",
+    "blank white window opens f4342"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hero frontal yellow-green laptop, green-yellow wallpaper + Dock"
+   ],
+   "hierarchy_clauses": [
+    "hero frontal yellow-green laptop, green-yellow wallpaper + Dock"
+   ],
+   "study_wording": "hero frontal yellow-green laptop, green-yellow wallpaper + Dock; hand exits; Launchpad-like app grid opens f4245+, persists, closes f4335; blank white window opens f4342",
+   "source_page": 96
+  },
+  {
+   "id": "S39",
+   "frame_start": 4345,
+   "frame_end_exclusive": 4513,
+   "dur_f": 168,
+   "dur_s": 7.007,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "CRAFTED SOAPS"
+   ],
+   "type_words": [
+    "right"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "Messages chat panel slides in f4351",
+    "chat scrolls",
+    "camera slow push/zoom"
+   ],
+   "hierarchy_clauses": [
+    "camera whips right off laptop f4507-4512"
+   ],
+   "study_wording": "CRAFTED SOAPS site loads f4349; Messages chat panel slides in f4351; hands typing; chat scrolls; camera slow push/zoom; camera whips right off laptop f4507-4512",
+   "source_page": 96
+  },
+  {
+   "id": "S40",
+   "frame_start": 4513,
+   "frame_end_exclusive": 4697,
+   "dur_f": 184,
+   "dur_s": 7.674,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hand holds iPhone w/ same Messages thread",
+    "thumb scrolls",
+    "card scrolls",
+    "phone rotates f4669-4672, app zooms out to home screen f4673+",
+    "phone rotates flat f4690+, set down"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "hand holds iPhone w/ same Messages thread (continuity); thumb scrolls; Image Archive app opens f4591 (flower mantis card); card scrolls; phone rotates f4669-4672, app zooms out to home screen f4673+; phone rotates flat f4690+, set down",
+   "source_page": 97
+  },
+  {
+   "id": "S41",
+   "frame_start": 4697,
+   "frame_end_exclusive": 4795,
+   "dur_f": 98,
+   "dur_s": 4.087,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Sticky"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "yellow laptop enters f4697+"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "yellow laptop enters f4697+; 'Sticky' site on screen w/ plant card panel; hands type",
+   "source_page": 97
+  },
+  {
+   "id": "S42",
+   "frame_start": 4795,
+   "frame_end_exclusive": 4909,
+   "dur_f": 114,
+   "dur_s": 4.755,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "blue header panel f4840+"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "windows tile/split-screen animation f4795+; hands typing; chat panel + app grid; blue header panel f4840+",
+   "source_page": 97
+  },
+  {
+   "id": "S43",
+   "frame_start": 4909,
+   "frame_end_exclusive": 4963,
+   "dur_f": 54,
+   "dur_s": 2.252,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "overhead closed yellow laptop"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hand swipes window f4897-4908, pushes lid closed f4909-4914",
+    "hands adjust, pinch edges f4944+"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "hand swipes window f4897-4908, pushes lid closed f4909-4914 (lid close 2); overhead closed yellow laptop; hands adjust, pinch edges f4944+",
+   "source_page": 97
+  },
+  {
+   "id": "S44",
+   "frame_start": 4963,
+   "frame_end_exclusive": 5017,
+   "dur_f": 54,
+   "dur_s": 2.252,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "white paper wings bloom from laptop f4963+",
+    "white square glyph rises on lid f4993+, blooms to shapes f4999-5007, fades"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "paper unfold morph",
+    "wings fold back, retract to plain laptop f4986+",
+    "white square glyph rises on lid f4993+, blooms to shapes f4999-5007, fades"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "white paper wings bloom from laptop f4963+ (paper unfold morph); wings fold back, retract to plain laptop f4986+; white square glyph rises on lid f4993+, blooms to shapes f4999-5007, fades",
+   "source_page": 97
+  },
+  {
+   "id": "S45",
+   "frame_start": 5017,
+   "frame_end_exclusive": 5064,
+   "dur_f": 47,
+   "dur_s": 1.96,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "corner"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hands re-enter f5018+, pinch corner f5023+, laptop spins on desk f5031+"
+   ],
+   "hierarchy_clauses": [
+    "hands re-enter f5018+, pinch corner f5023+, laptop spins on desk f5031+"
+   ],
+   "study_wording": "hands re-enter f5018+, pinch corner f5023+, laptop spins on desk f5031+; settles, hands frame it",
+   "source_page": 97
+  },
+  {
+   "id": "S46",
+   "frame_start": 5064,
+   "frame_end_exclusive": 5105,
+   "dur_f": 41,
+   "dur_s": 1.71,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "finale color swap sequence on held laptop: yellow- continuous",
+    "in-shot discrete 1- green -> pink",
+    "f5064) -> navy",
+    "f5074) -> silver frame color swaps",
+    "hands and framing static throughout verified, static camera/hands): yellow-green->pink f5063-5064, pink->navy f5073-5074, navy- >silver f5081-5082"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "finale color swap sequence on held laptop: yellow- continuous",
+    "f5074) -> silver frame color swaps",
+    "hands and framing static throughout verified, static camera/hands): yellow-green->pink f5063-5064, pink->navy f5073-5074, navy- >silver f5081-5082",
+    "f5064 swap below metric threshold"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "finale color swap sequence on held laptop: yellow- continuous (in-shot discrete 1- green -> pink (f5064) -> navy (f5074) -> silver frame color swaps (strip- (f5082); hands and framing static throughout verified, static camera/hands): yellow-green->pink f5063-5064, pink->navy f5073-5074, navy- >silver f5081-5082; f5064 swap below metric threshold)",
+   "source_page": 97
+  },
+  {
+   "id": "S47",
+   "frame_start": 5105,
+   "frame_end_exclusive": 5161,
+   "dur_f": 56,
+   "dur_s": 2.336,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "MacBook Neo"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "bottom",
+    "centered",
+    "right",
+    "title"
+   ],
+   "color_clauses": [
+    "silver laptop held",
+    "'MacBook Neo' title types on f5105-5109, centered on gradient"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "slides out right f5105-5110",
+    "'MacBook Neo' title types on f5105-5109, centered on gradient",
+    "hand rises from bottom f5148+"
+   ],
+   "hierarchy_clauses": [
+    "slides out right f5105-5110",
+    "'MacBook Neo' title types on f5105-5109, centered on gradient",
+    "hand rises from bottom f5148+"
+   ],
+   "study_wording": "silver laptop held; slides out right f5105-5110; 'MacBook Neo' title types on f5105-5109, centered on gradient; bg slowly darkens; hand rises from bottom f5148+",
+   "source_page": 97
+  },
+  {
+   "id": "S48",
+   "frame_start": 5161,
+   "frame_end_exclusive": 5211,
+   "dur_f": 50,
+   "dur_s": 2.085,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "title"
+   ],
+   "color_clauses": [
+    "gray blob appears f5170+",
+    "hand pinches blob f5179+, holds pinched gray circle"
+   ],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hand swipes across title f5161+, wiping letters away",
+    "hand pinches blob f5179+, holds pinched gray circle"
+   ],
+   "hierarchy_clauses": [
+    "hand swipes across title f5161+, wiping letters away"
+   ],
+   "study_wording": "hand swipes across title f5161+, wiping letters away; gray blob appears f5170+; hand pinches blob f5179+, holds pinched gray circle",
+   "source_page": 97
+  },
+  {
+   "id": "S49",
+   "frame_start": 5211,
+   "frame_end_exclusive": 5253,
+   "dur_f": 42,
+   "dur_s": 1.752,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "hand opens f5211-5213 revealing Apple logo",
+    "blob->Apple logo morph"
+   ],
+   "hierarchy_clauses": [
+    "hand opens f5211-5213 revealing Apple logo",
+    "blob->Apple logo morph",
+    "hand points/taps logo f5215+"
+   ],
+   "study_wording": "hand opens f5211-5213 revealing Apple logo (blob->Apple logo morph); hand points/taps logo f5215+; gestures around it",
+   "source_page": 97
+  },
+  {
+   "id": "S50",
+   "frame_start": 5253,
+   "frame_end_exclusive": 5316,
+   "dur_f": 63,
+   "dur_s": 2.628,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "end card",
+    "legal",
+    "logo"
+   ],
+   "color_clauses": [],
+   "boundary_class": "continuous",
+   "boundary_text": "continuous",
+   "effect_clauses": [
+    "legal fine print fades in f5253+",
+    "Apple logo + fine print end card hold w/ gentle brightness pulse"
+   ],
+   "hierarchy_clauses": [
+    "legal fine print fades in f5253+",
+    "Apple logo + fine print end card hold w/ gentle brightness pulse"
+   ],
+   "study_wording": "legal fine print fades in f5253+; Apple logo + fine print end card hold w/ gentle brightness pulse; film ends f5315",
+   "source_page": 97
+  }
+ ]
+}

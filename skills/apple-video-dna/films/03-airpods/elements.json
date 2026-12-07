@@ -1,0 +1,446 @@
+{
+ "film": "AirPods",
+ "folder": "03-airpods",
+ "timebase_fps": "30/1",
+ "note": "Mechanically parsed from the study chronological shot table. Strings and clauses are the study's words. Tags are the study's, unchanged; null means the row has no tag. Colour is words only, no hex. NOT_RECORDED where the study says UNKNOWN. Frame bases: see style/reconciliation.md row 7.",
+ "chapter_strings": [
+  "AirPods Pro 3",
+  "The world's best in-ear Active Noise Cancellation",
+  "Heart rate sensing / during workouts",
+  "L",
+  "A more secure fit for more ears",
+  "A clinical-grade / Hearing Aid feature",
+  "Live Translation",
+  "Hola",
+  "Hello",
+  "Up to 8 hours listening time with ANC",
+  "\"BLUH BLUH BLUH\" by: _BY.ALEXANDER",
+  "Heart rate sensing",
+  "world's best"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "frame_start": 1,
+   "frame_end_exclusive": 75,
+   "dur_f": 74,
+   "dur_s": 2.467,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "AirPods Pro 3"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "centered",
+    "title"
+   ],
+   "color_clauses": [
+    "OBSERVED: white background, centered black title 'AirPods Pro 3'"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "visually quiet roughly f29-38, not a long clean hold"
+   ],
+   "hierarchy_clauses": [
+    "OBSERVED: white background, centered black title 'AirPods Pro 3'"
+   ],
+   "study_wording": "OBSERVED: white background, centered black title 'AirPods Pro 3'; recurrent distortion; visually quiet roughly f29-38, not a long clean hold",
+   "source_page": 21
+  },
+  {
+   "id": "S2",
+   "frame_start": 75,
+   "frame_end_exclusive": 202,
+   "dur_f": 127,
+   "dur_s": 4.233,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "headline"
+   ],
+   "color_clauses": [
+    "OBSERVED: CUT f75 to live-action: low-angle dancer silhouette, arms raised, white AirPods visible"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "continuous, NO cut) resolves into 'The world's best in- ear Active Noise Cancellation' headline hold with expanding rings"
+   ],
+   "hierarchy_clauses": [
+    "continuous, NO cut) resolves into 'The world's best in- ear Active Noise Cancellation' headline hold with expanding rings"
+   ],
+   "study_wording": "OBSERVED: CUT f75 to live-action: low-angle dancer silhouette, arms raised, white AirPods visible; dance with slice-band glitch effects; glitch-burst transition f128-131 (continuous, NO cut) resolves into 'The world's best in- ear Active Noise Cancellation' headline hold with expanding rings; mild glitch accents to f201",
+   "source_page": 21
+  },
+  {
+   "id": "S3",
+   "frame_start": 202,
+   "frame_end_exclusive": 348,
+   "dur_f": 146,
+   "dur_s": 4.867,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: pair of black AirPods on white f202"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: pair of black AirPods on white f202; forward travel through chromatic ring tunnel f267-309; dancer inside tunnel to f347",
+   "source_page": 21
+  },
+  {
+   "id": "S4",
+   "frame_start": 348,
+   "frame_end_exclusive": 432,
+   "dur_f": 84,
+   "dur_s": 2.8,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Heart rate sensing / during workouts"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: macro dark earbud components f348",
+    "earbud lightens dark- >white",
+    "expanding iridescent chromatic rings around vent f389-430"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "'Heart rate sensing / during workouts' slides in f361-363",
+    "expanding iridescent chromatic rings around vent f389-430"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: macro dark earbud components f348; earbud lightens dark- >white; 'Heart rate sensing / during workouts' slides in f361-363; expanding iridescent chromatic rings around vent f389-430",
+   "source_page": 21
+  },
+  {
+   "id": "S5",
+   "frame_start": 432,
+   "frame_end_exclusive": 462,
+   "dur_f": 30,
+   "dur_s": 1.0,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "large"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "OBSERVED: CUT f431: dancer in wide stance inside large chromatic ring helix wrap"
+   ],
+   "study_wording": "OBSERVED: CUT f431: dancer in wide stance inside large chromatic ring helix wrap; rings at head and waist",
+   "source_page": 21
+  },
+  {
+   "id": "S6",
+   "frame_start": 462,
+   "frame_end_exclusive": 533,
+   "dur_f": 71,
+   "dur_s": 2.367,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "large"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: CUT f462: breakdancer floor power moves, body horizontal, large floating glass chromatic ring discs refracting legs",
+    "headspin bridge hold f532"
+   ],
+   "hierarchy_clauses": [
+    "OBSERVED: CUT f462: breakdancer floor power moves, body horizontal, large floating glass chromatic ring discs refracting legs"
+   ],
+   "study_wording": "OBSERVED: CUT f462: breakdancer floor power moves, body horizontal, large floating glass chromatic ring discs refracting legs; headspin bridge hold f532",
+   "source_page": 21
+  },
+  {
+   "id": "S7",
+   "frame_start": 533,
+   "frame_end_exclusive": 570,
+   "dur_f": 37,
+   "dur_s": 1.233,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: CUT f533: standing dancer bent forward, deep backbend hold, glass rings drifting around"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: CUT f533: standing dancer bent forward, deep backbend hold, glass rings drifting around",
+   "source_page": 21
+  },
+  {
+   "id": "S8",
+   "frame_start": 570,
+   "frame_end_exclusive": 672,
+   "dur_f": 102,
+   "dur_s": 3.4,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "L",
+    "A more secure fit for more ears"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "left",
+    "word"
+   ],
+   "color_clauses": [
+    "OBSERVED: CUT f570: single white left earbud ('L' marking) rotating on white"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: CUT f570: single white left earbud ('L' marking) rotating on white",
+    "'A more secure fit for more ears' builds word-by-word f595-607, holds, dissolves f643-648"
+   ],
+   "hierarchy_clauses": [
+    "OBSERVED: CUT f570: single white left earbud ('L' marking) rotating on white",
+    "'A more secure fit for more ears' builds word-by-word f595-607, holds, dissolves f643-648"
+   ],
+   "study_wording": "OBSERVED: CUT f570: single white left earbud ('L' marking) rotating on white; earbud + row of 5 silicone ear tips; 'A more secure fit for more ears' builds word-by-word f595-607, holds, dissolves f643-648",
+   "source_page": 21
+  },
+  {
+   "id": "S9",
+   "frame_start": 672,
+   "frame_end_exclusive": 708,
+   "dur_f": 36,
+   "dur_s": 1.2,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: CUT f672: red-haired dancer in black inside flowing white fabric tunnel"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "spin, vortex rings widening with iridescence f689-697"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: CUT f672: red-haired dancer in black inside flowing white fabric tunnel; spin, vortex rings widening with iridescence f689-697",
+   "source_page": 21
+  },
+  {
+   "id": "S10",
+   "frame_start": 708,
+   "frame_end_exclusive": 846,
+   "dur_f": 138,
+   "dur_s": 4.6,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "A clinical-grade / Hearing Aid feature"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: CUT f708: close-up backlit profile of woman wearing white earbud, eyes closed",
+    "blue dotted ring around earbud"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "'A clinical-grade / Hearing Aid feature' two-line build f714-733, long hold to f845"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: CUT f708: close-up backlit profile of woman wearing white earbud, eyes closed; blue dotted ring around earbud; 'A clinical-grade / Hearing Aid feature' two-line build f714-733, long hold to f845",
+   "source_page": 21
+  },
+  {
+   "id": "S11",
+   "frame_start": 846,
+   "frame_end_exclusive": 961,
+   "dur_f": 115,
+   "dur_s": 3.833,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Live Translation",
+    "Hola",
+    "Hello"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "headline",
+    "left",
+    "top"
+   ],
+   "color_clauses": [
+    "gradient 'Hello'",
+    "blue->magenta->pink) builds f917-924, holds to f958, fades f959-960"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "'Hola' fades in left f864-867, exits f893-896",
+    "blue->magenta->pink) builds f917-924, holds to f958, fades f959-960"
+   ],
+   "hierarchy_clauses": [
+    "'Live Translation' headline enters top f857-861",
+    "'Hola' fades in left f864-867, exits f893-896"
+   ],
+   "study_wording": "OBSERVED: CUT f846: extreme macro earbud tip speaker mesh; 'Live Translation' headline enters top f857-861; 'Hola' fades in left f864-867, exits f893-896; gradient 'Hello' (blue->magenta->pink) builds f917-924, holds to f958, fades f959-960",
+   "source_page": 21
+  },
+  {
+   "id": "S12",
+   "frame_start": 961,
+   "frame_end_exclusive": 1032,
+   "dur_f": 71,
+   "dur_s": 2.367,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "right"
+   ],
+   "color_clauses": [
+    "OBSERVED: CUT f961: dark silhouetted dancers against white",
+    "right dancer wears white earbud",
+    "two dancers clean white f1005-1031"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "right dancer wears white earbud"
+   ],
+   "study_wording": "OBSERVED: CUT f961: dark silhouetted dancers against white; chromatic vortex warp f967-980; dancers inside swirling translucent ring f981-1004 (right dancer wears white earbud); two dancers clean white f1005-1031",
+   "source_page": 21
+  },
+  {
+   "id": "S13",
+   "frame_start": 1032,
+   "frame_end_exclusive": 1078,
+   "dur_f": 46,
+   "dur_s": 1.533,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: CUT f1032: pair of glossy black earbuds on white",
+    "black->white dark-to-white f1032-1044 during rotation"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "black->white dark-to-white f1032-1044 during rotation"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: CUT f1032: pair of glossy black earbuds on white; black->white dark-to-white f1032-1044 during rotation; motion continues to f1077",
+   "source_page": 21
+  },
+  {
+   "id": "S14",
+   "frame_start": 1078,
+   "frame_end_exclusive": 1140,
+   "dur_f": 62,
+   "dur_s": 2.067,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Up to 8 hours listening time with ANC"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "LED"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "OBSERVED: CUT f1078: white charging case floating",
+    "tint wash + glass lightning-bolt + 'Up to 8 hours listening time with ANC' glitch-scramble build f1083-1088",
+    "green status LED"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "OBSERVED: CUT f1078: white charging case floating",
+    "tint wash + glass lightning-bolt + 'Up to 8 hours listening time with ANC' glitch-scramble build f1083-1088",
+    "hold f1089-1139"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "OBSERVED: CUT f1078: white charging case floating; tint wash + glass lightning-bolt + 'Up to 8 hours listening time with ANC' glitch-scramble build f1083-1088; hold f1089-1139 (green status LED)",
+   "source_page": 22
+  },
+  {
+   "id": "S15",
+   "frame_start": 1140,
+   "frame_end_exclusive": 1287,
+   "dur_f": 147,
+   "dur_s": 4.9,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "lid opens f1141-1156, exploded view",
+    "hold f1173-1187",
+    "push-in f1188-1196",
+    "overhead hold f1197-1204",
+    "chromatic vortex morph to Apple logo f1227-1234",
+    "logo hold f1235-1286 with glitch pulse f1262-1266"
+   ],
+   "hierarchy_clauses": [
+    "chromatic vortex morph to Apple logo f1227-1234",
+    "logo hold f1235-1286 with glitch pulse f1262-1266"
+   ],
+   "study_wording": "OBSERVED: CUT f1140: earbuds + case lineup; lid opens f1141-1156, exploded view; earbuds settle into wells f1157-1172; hold f1173-1187; push-in f1188-1196; overhead hold f1197-1204; lid closes f1205-1212; case darkens to silhouette f1213-1226; chromatic vortex morph to Apple logo f1227-1234 (continuous, NO cut); logo hold f1235-1286 with glitch pulse f1262-1266",
+   "source_page": 22
+  }
+ ]
+}

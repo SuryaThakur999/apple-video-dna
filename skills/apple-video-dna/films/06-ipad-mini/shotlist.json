@@ -1,0 +1,231 @@
+{
+ "film": "iPad mini",
+ "template_sum_s": 15.0,
+ "timebase_fps": "24000/1001",
+ "template_15s": {
+  "source": "Template 6 part B",
+  "note": "Rows with ranges (for example 2-6 0.55s ea) are expanded to one row per shot; the sum is template_sum_s. Original template timings from the study; the study gives no per-row provenance tag, so tag is null. Timing for the build comes from here.",
+  "rows": [
+   {
+    "id": "T1",
+    "dur_text": "2.0s",
+    "dur_s": 2.0,
+    "dur_f": null,
+    "each": false,
+    "text": "close device in hand, world A on screen static device, hands world A plays",
+    "tag": null,
+    "source_page": 141
+   },
+   {
+    "id": "T2",
+    "dur_text": "3.2s",
+    "dur_s": 3.2,
+    "dur_f": null,
+    "each": false,
+    "text": "close world A morphs to world B in place morph ~15 frames screen content morph",
+    "tag": null,
+    "source_page": 141
+   },
+   {
+    "id": "T3",
+    "dur_text": "3.2s",
+    "dur_s": 3.2,
+    "dur_f": null,
+    "each": false,
+    "text": "medium push into screen -> fullscreen world B push content content bridge",
+    "tag": null,
+    "source_page": 141
+   },
+   {
+    "id": "T4",
+    "dur_text": "3.2s",
+    "dur_s": 3.2,
+    "dur_f": null,
+    "each": false,
+    "text": "close world B morphs to world C morph screen content morph",
+    "tag": null,
+    "source_page": 141
+   },
+   {
+    "id": "T5",
+    "dur_text": "1.4s",
+    "dur_s": 1.4,
+    "dur_f": null,
+    "each": false,
+    "text": "hero device 3/4 static device none",
+    "tag": null,
+    "source_page": 141
+   },
+   {
+    "id": "T6",
+    "dur_text": "2.0s",
+    "dur_s": 2.0,
+    "dur_f": null,
+    "each": false,
+    "text": "static wordmark + legal none type on black none",
+    "tag": null,
+    "source_page": 141
+   }
+  ]
+ },
+ "measured_shots": {
+  "source": "chapter chronological shot table",
+  "note": "Real durations of the source film shots in frames; tag is the study row tag (null if none).",
+  "rows": [
+   {
+    "id": "S1",
+    "dur_f": 81,
+    "dur_s": 3.378,
+    "tag": null,
+    "source_page": 44
+   },
+   {
+    "id": "S2",
+    "dur_f": 49,
+    "dur_s": 2.044,
+    "tag": null,
+    "source_page": 44
+   },
+   {
+    "id": "S3",
+    "dur_f": 46,
+    "dur_s": 1.919,
+    "tag": null,
+    "source_page": 44
+   },
+   {
+    "id": "S4",
+    "dur_f": 152,
+    "dur_s": 6.34,
+    "tag": null,
+    "source_page": 44
+   },
+   {
+    "id": "S5",
+    "dur_f": 113,
+    "dur_s": 4.713,
+    "tag": null,
+    "source_page": 44
+   },
+   {
+    "id": "S6",
+    "dur_f": 74,
+    "dur_s": 3.086,
+    "tag": null,
+    "source_page": 44
+   },
+   {
+    "id": "S7",
+    "dur_f": 27,
+    "dur_s": 1.126,
+    "tag": null,
+    "source_page": 44
+   },
+   {
+    "id": "S8",
+    "dur_f": 108,
+    "dur_s": 4.505,
+    "tag": null,
+    "source_page": 44
+   },
+   {
+    "id": "S9",
+    "dur_f": 82,
+    "dur_s": 3.42,
+    "tag": null,
+    "source_page": 45
+   },
+   {
+    "id": "S10",
+    "dur_f": 78,
+    "dur_s": 3.253,
+    "tag": null,
+    "source_page": 45
+   },
+   {
+    "id": "S11",
+    "dur_f": 30,
+    "dur_s": 1.251,
+    "tag": null,
+    "source_page": 45
+   },
+   {
+    "id": "S12",
+    "dur_f": 74,
+    "dur_s": 3.086,
+    "tag": null,
+    "source_page": 45
+   },
+   {
+    "id": "S13",
+    "dur_f": 85,
+    "dur_s": 3.545,
+    "tag": null,
+    "source_page": 45
+   },
+   {
+    "id": "S14",
+    "dur_f": 86,
+    "dur_s": 3.587,
+    "tag": null,
+    "source_page": 45
+   },
+   {
+    "id": "S15",
+    "dur_f": 29,
+    "dur_s": 1.21,
+    "tag": null,
+    "source_page": 45
+   },
+   {
+    "id": "S16",
+    "dur_f": 225,
+    "dur_s": 9.384,
+    "tag": null,
+    "source_page": 45
+   },
+   {
+    "id": "S17",
+    "dur_f": 34,
+    "dur_s": 1.418,
+    "tag": null,
+    "source_page": 45
+   },
+   {
+    "id": "S18",
+    "dur_f": 18,
+    "dur_s": 0.751,
+    "tag": null,
+    "source_page": 45
+   },
+   {
+    "id": "S19",
+    "dur_f": 144,
+    "dur_s": 6.006,
+    "tag": null,
+    "source_page": 45
+   },
+   {
+    "id": "S20",
+    "dur_f": 137,
+    "dur_s": 5.714,
+    "tag": null,
+    "source_page": 46
+   },
+   {
+    "id": "S21",
+    "dur_f": 61,
+    "dur_s": 2.544,
+    "tag": null,
+    "source_page": 46
+   },
+   {
+    "id": "S22",
+    "dur_f": 72,
+    "dur_s": 3.003,
+    "tag": null,
+    "source_page": 46
+   }
+  ]
+ }
+}

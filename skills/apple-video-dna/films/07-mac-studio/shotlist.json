@@ -1,0 +1,534 @@
+{
+ "film": "Mac Studio",
+ "template_sum_s": 15.0,
+ "timebase_fps": "24000/1001",
+ "template_15s": {
+  "source": "Template 7 part B",
+  "note": "Rows with ranges (for example 2-6 0.55s ea) are expanded to one row per shot; the sum is template_sum_s. Original template timings from the study; the study gives no per-row provenance tag, so tag is null. Timing for the build comes from here.",
+  "rows": [
+   {
+    "id": "T1",
+    "dur_text": "1.3s",
+    "dur_s": 1.3,
+    "dur_f": null,
+    "each": false,
+    "text": "macro | product detail | slow push | object | none",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   },
+   {
+    "id": "T2",
+    "dur_text": "0.55s",
+    "dur_s": 0.55,
+    "dur_f": null,
+    "each": false,
+    "text": "type cards | volley (5 words) | hard cuts near onsets | type on black | none",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   },
+   {
+    "id": "T3",
+    "dur_text": "0.55s",
+    "dur_s": 0.55,
+    "dur_f": null,
+    "each": false,
+    "text": "type cards | volley (5 words) | hard cuts near onsets | type on black | none",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   },
+   {
+    "id": "T4",
+    "dur_text": "0.55s",
+    "dur_s": 0.55,
+    "dur_f": null,
+    "each": false,
+    "text": "type cards | volley (5 words) | hard cuts near onsets | type on black | none",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   },
+   {
+    "id": "T5",
+    "dur_text": "0.55s",
+    "dur_s": 0.55,
+    "dur_f": null,
+    "each": false,
+    "text": "type cards | volley (5 words) | hard cuts near onsets | type on black | none",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   },
+   {
+    "id": "T6",
+    "dur_text": "0.55s",
+    "dur_s": 0.55,
+    "dur_f": null,
+    "each": false,
+    "text": "type cards | volley (5 words) | hard cuts near onsets | type on black | none",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   },
+   {
+    "id": "T7",
+    "dur_text": "2s",
+    "dur_s": 2.0,
+    "dur_f": null,
+    "each": false,
+    "text": "UI scene | code-editor vignette | static | UI comp on black | in-shot typing/build",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   },
+   {
+    "id": "T8",
+    "dur_text": "1.5s",
+    "dur_s": 1.5,
+    "dur_f": null,
+    "each": false,
+    "text": "UI scene | node-graph vignette | static | UI comp | in-shot render",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   },
+   {
+    "id": "T9",
+    "dur_text": "1.5s",
+    "dur_s": 1.5,
+    "dur_f": null,
+    "each": false,
+    "text": "UI scene | timeline vignette | static | UI comp | in-shot playhead",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   },
+   {
+    "id": "T10",
+    "dur_text": "1.7s",
+    "dur_s": 1.7,
+    "dur_f": null,
+    "each": false,
+    "text": "type stack | spec stack build | hard 1-2-frame advances | type on black | numerals giant",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   },
+   {
+    "id": "T11",
+    "dur_text": "1.5s",
+    "dur_s": 1.5,
+    "dur_f": null,
+    "each": false,
+    "text": "hero | product 3/4 | static | object | optional 1-frame material flash at name",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   },
+   {
+    "id": "T12",
+    "dur_text": "2.75s",
+    "dur_s": 2.75,
+    "dur_f": null,
+    "each": false,
+    "text": "static | logo + legal (verbatim punctuation) | none | type on black | none",
+    "tag": null,
+    "source_page": 142,
+    "expanded_from_range": true
+   }
+  ]
+ },
+ "measured_shots": {
+  "source": "chapter chronological shot table",
+  "note": "Real durations of the source film shots in frames; tag is the study row tag (null if none).",
+  "rows": [
+   {
+    "id": "S1",
+    "dur_f": 32,
+    "dur_s": 1.335,
+    "tag": null,
+    "source_page": 56
+   },
+   {
+    "id": "S2",
+    "dur_f": 18,
+    "dur_s": 0.751,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S3",
+    "dur_f": 15,
+    "dur_s": 0.626,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S4",
+    "dur_f": 12,
+    "dur_s": 0.501,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S5",
+    "dur_f": 1,
+    "dur_s": 0.042,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S6",
+    "dur_f": 1,
+    "dur_s": 0.042,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S7",
+    "dur_f": 8,
+    "dur_s": 0.334,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S8",
+    "dur_f": 31,
+    "dur_s": 1.293,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S9",
+    "dur_f": 11,
+    "dur_s": 0.459,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S10",
+    "dur_f": 11,
+    "dur_s": 0.459,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S11",
+    "dur_f": 49,
+    "dur_s": 2.044,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S12",
+    "dur_f": 52,
+    "dur_s": 2.169,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S13",
+    "dur_f": 31,
+    "dur_s": 1.293,
+    "tag": null,
+    "source_page": 51
+   },
+   {
+    "id": "S14",
+    "dur_f": 8,
+    "dur_s": 0.334,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S15",
+    "dur_f": 28,
+    "dur_s": 1.168,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S16",
+    "dur_f": 79,
+    "dur_s": 3.295,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S17",
+    "dur_f": 56,
+    "dur_s": 2.336,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S18",
+    "dur_f": 65,
+    "dur_s": 2.711,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S19",
+    "dur_f": 11,
+    "dur_s": 0.459,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S20",
+    "dur_f": 32,
+    "dur_s": 1.335,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S21",
+    "dur_f": 17,
+    "dur_s": 0.709,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S22",
+    "dur_f": 35,
+    "dur_s": 1.46,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S23",
+    "dur_f": 7,
+    "dur_s": 0.292,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S24",
+    "dur_f": 7,
+    "dur_s": 0.292,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S25",
+    "dur_f": 17,
+    "dur_s": 0.709,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S26",
+    "dur_f": 107,
+    "dur_s": 4.463,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S27",
+    "dur_f": 34,
+    "dur_s": 1.418,
+    "tag": null,
+    "source_page": 52
+   },
+   {
+    "id": "S28",
+    "dur_f": 29,
+    "dur_s": 1.21,
+    "tag": null,
+    "source_page": 53
+   },
+   {
+    "id": "S29",
+    "dur_f": 14,
+    "dur_s": 0.584,
+    "tag": null,
+    "source_page": 53
+   },
+   {
+    "id": "S30",
+    "dur_f": 10,
+    "dur_s": 0.417,
+    "tag": null,
+    "source_page": 53
+   },
+   {
+    "id": "S31",
+    "dur_f": 45,
+    "dur_s": 1.877,
+    "tag": null,
+    "source_page": 53
+   },
+   {
+    "id": "S32",
+    "dur_f": 58,
+    "dur_s": 2.419,
+    "tag": null,
+    "source_page": 53
+   },
+   {
+    "id": "S33",
+    "dur_f": 6,
+    "dur_s": 0.25,
+    "tag": null,
+    "source_page": 53
+   },
+   {
+    "id": "S34",
+    "dur_f": 7,
+    "dur_s": 0.292,
+    "tag": null,
+    "source_page": 53
+   },
+   {
+    "id": "S35",
+    "dur_f": 21,
+    "dur_s": 0.876,
+    "tag": null,
+    "source_page": 53
+   },
+   {
+    "id": "S36",
+    "dur_f": 30,
+    "dur_s": 1.251,
+    "tag": null,
+    "source_page": 53
+   },
+   {
+    "id": "S37",
+    "dur_f": 13,
+    "dur_s": 0.542,
+    "tag": null,
+    "source_page": 53
+   },
+   {
+    "id": "S38",
+    "dur_f": 20,
+    "dur_s": 0.834,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S39",
+    "dur_f": 21,
+    "dur_s": 0.876,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S40",
+    "dur_f": 24,
+    "dur_s": 1.001,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S41",
+    "dur_f": 22,
+    "dur_s": 0.918,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S42",
+    "dur_f": 54,
+    "dur_s": 2.252,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S43",
+    "dur_f": 38,
+    "dur_s": 1.585,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S44",
+    "dur_f": 34,
+    "dur_s": 1.418,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S45",
+    "dur_f": 34,
+    "dur_s": 1.418,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S46",
+    "dur_f": 42,
+    "dur_s": 1.752,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S47",
+    "dur_f": 90,
+    "dur_s": 3.754,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S48",
+    "dur_f": 31,
+    "dur_s": 1.293,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S49",
+    "dur_f": 51,
+    "dur_s": 2.127,
+    "tag": null,
+    "source_page": 54
+   },
+   {
+    "id": "S50",
+    "dur_f": 44,
+    "dur_s": 1.835,
+    "tag": null,
+    "source_page": 55
+   },
+   {
+    "id": "S51",
+    "dur_f": 108,
+    "dur_s": 4.505,
+    "tag": null,
+    "source_page": 55
+   },
+   {
+    "id": "S52",
+    "dur_f": 29,
+    "dur_s": 1.21,
+    "tag": null,
+    "source_page": 55
+   },
+   {
+    "id": "S53",
+    "dur_f": 96,
+    "dur_s": 4.004,
+    "tag": null,
+    "source_page": 55
+   },
+   {
+    "id": "S54",
+    "dur_f": 36,
+    "dur_s": 1.502,
+    "tag": null,
+    "source_page": 55
+   },
+   {
+    "id": "S55",
+    "dur_f": 78,
+    "dur_s": 3.253,
+    "tag": null,
+    "source_page": 55
+   }
+  ]
+ }
+}

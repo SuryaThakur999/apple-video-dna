@@ -1,0 +1,332 @@
+{
+ "film": "iPad Air",
+ "template_sum_s": 15.0,
+ "timebase_fps": "24000/1001",
+ "template_15s": {
+  "source": "Template 4 part B",
+  "note": "Rows with ranges (for example 2-6 0.55s ea) are expanded to one row per shot; the sum is template_sum_s. Original template timings from the study; the study gives no per-row provenance tag, so tag is null. Timing for the build comes from here.",
+  "rows": [
+   {
+    "id": "T1",
+    "dur_text": "1.0s",
+    "dur_s": 1.0,
+    "dur_f": null,
+    "each": false,
+    "text": "close device + intro overlay static device, type overlay on",
+    "tag": null,
+    "source_page": 138
+   },
+   {
+    "id": "T2",
+    "dur_text": "2.5s",
+    "dur_s": 2.5,
+    "dur_f": null,
+    "each": false,
+    "text": "medium creative vignette (drawing) pan env, device in-shot app UI",
+    "tag": null,
+    "source_page": 138
+   },
+   {
+    "id": "T3",
+    "dur_text": "3.0s",
+    "dur_s": 3.0,
+    "dur_f": null,
+    "each": false,
+    "text": "escalation -> playful objects fill frame, then match-cut: they build then objects -> display reveal reveal were on the display match cut screen",
+    "tag": null,
+    "source_page": 138
+   },
+   {
+    "id": "T4",
+    "dur_text": "2.0s",
+    "dur_s": 2.0,
+    "dur_f": null,
+    "each": false,
+    "text": "rotated 180 device used upside-down in bed static person, rotated device presentation",
+    "tag": null,
+    "source_page": 138
+   },
+   {
+    "id": "T5",
+    "dur_text": "2.0s",
+    "dur_s": 2.0,
+    "dur_f": null,
+    "each": false,
+    "text": "close stylus precision macro slow push stylus, in-shot stroke screen render",
+    "tag": null,
+    "source_page": 138
+   },
+   {
+    "id": "T6",
+    "dur_text": "1.5s",
+    "dur_s": 1.5,
+    "dur_f": null,
+    "each": false,
+    "text": "hero device 3/4 + restatement overlay static device, type overlay on",
+    "tag": null,
+    "source_page": 138
+   },
+   {
+    "id": "T7",
+    "dur_text": "3.0s",
+    "dur_s": 3.0,
+    "dur_f": null,
+    "each": false,
+    "text": "static wordmark + legal none type on none black",
+    "tag": null,
+    "source_page": 138
+   }
+  ]
+ },
+ "measured_shots": {
+  "source": "chapter chronological shot table",
+  "note": "Real durations of the source film shots in frames; tag is the study row tag (null if none).",
+  "rows": [
+   {
+    "id": "S1",
+    "dur_f": 59,
+    "dur_s": 2.461,
+    "tag": "OBSERVED",
+    "source_page": 26
+   },
+   {
+    "id": "S2",
+    "dur_f": 43,
+    "dur_s": 1.793,
+    "tag": "OBSERVED",
+    "source_page": 26
+   },
+   {
+    "id": "S3",
+    "dur_f": 33,
+    "dur_s": 1.376,
+    "tag": "OBSERVED",
+    "source_page": 26
+   },
+   {
+    "id": "S4",
+    "dur_f": 63,
+    "dur_s": 2.628,
+    "tag": "OBSERVED",
+    "source_page": 26
+   },
+   {
+    "id": "S5",
+    "dur_f": 46,
+    "dur_s": 1.919,
+    "tag": "OBSERVED",
+    "source_page": 26
+   },
+   {
+    "id": "S6",
+    "dur_f": 49,
+    "dur_s": 2.044,
+    "tag": "OBSERVED",
+    "source_page": 26
+   },
+   {
+    "id": "S7",
+    "dur_f": 22,
+    "dur_s": 0.918,
+    "tag": "OBSERVED",
+    "source_page": 26
+   },
+   {
+    "id": "S8",
+    "dur_f": 50,
+    "dur_s": 2.085,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S9",
+    "dur_f": 31,
+    "dur_s": 1.293,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S10",
+    "dur_f": 54,
+    "dur_s": 2.252,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S11",
+    "dur_f": 45,
+    "dur_s": 1.877,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S12",
+    "dur_f": 29,
+    "dur_s": 1.21,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S13",
+    "dur_f": 30,
+    "dur_s": 1.251,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S14",
+    "dur_f": 18,
+    "dur_s": 0.751,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S15",
+    "dur_f": 30,
+    "dur_s": 1.251,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S16",
+    "dur_f": 31,
+    "dur_s": 1.293,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S17",
+    "dur_f": 21,
+    "dur_s": 0.876,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S18",
+    "dur_f": 50,
+    "dur_s": 2.085,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S19",
+    "dur_f": 25,
+    "dur_s": 1.043,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S20",
+    "dur_f": 37,
+    "dur_s": 1.543,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S21",
+    "dur_f": 25,
+    "dur_s": 1.043,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S22",
+    "dur_f": 30,
+    "dur_s": 1.251,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S23",
+    "dur_f": 41,
+    "dur_s": 1.71,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S24",
+    "dur_f": 49,
+    "dur_s": 2.044,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S25",
+    "dur_f": 28,
+    "dur_s": 1.168,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S26",
+    "dur_f": 30,
+    "dur_s": 1.251,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S27",
+    "dur_f": 22,
+    "dur_s": 0.918,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S28",
+    "dur_f": 35,
+    "dur_s": 1.46,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S29",
+    "dur_f": 68,
+    "dur_s": 2.836,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S30",
+    "dur_f": 52,
+    "dur_s": 2.169,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S31",
+    "dur_f": 24,
+    "dur_s": 1.001,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S32",
+    "dur_f": 24,
+    "dur_s": 1.001,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S33",
+    "dur_f": 78,
+    "dur_s": 3.253,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S34",
+    "dur_f": 209,
+    "dur_s": 8.717,
+    "tag": "OBSERVED",
+    "source_page": 27
+   },
+   {
+    "id": "S35",
+    "dur_f": 72,
+    "dur_s": 3.003,
+    "tag": "OBSERVED",
+    "source_page": 28
+   }
+  ]
+ }
+}

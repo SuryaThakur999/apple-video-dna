@@ -1,0 +1,992 @@
+{
+ "film": "iPhone Air",
+ "folder": "09-iphone-air",
+ "timebase_fps": "30000/1001",
+ "note": "Mechanically parsed from the study chronological shot table. Strings and clauses are the study's words. Tags are the study's, unchanged; null means the row has no tag. Colour is words only, no hex. NOT_RECORDED where the study says UNKNOWN. Frame bases: see style/reconciliation.md row 7.",
+ "chapter_strings": [
+  "native",
+  "Abidur Chowdhury / Industrial Designer, iPhone",
+  "9:41",
+  "Tue Apr 1",
+  "ZOOM",
+  "ROTATE",
+  "VIDEO",
+  "PHOTO",
+  "Battery life varies by use.",
+  "English Audio",
+  "Lambent Rag",
+  "passed",
+  "Our intention was to make an iPhone that feels like a piece of the future.",
+  "Powerful, yet so thin and light, it seems to disappear in your hands.",
+  "The core structure is a radically thin frame, made from Grade 5 spacecraft titanium",
+  "we polished the frame to a pristine mirrored finish",
+  "crafted in a palette of colors that evoke lightness.",
+  "For the first time, Ceramic Shield encloses the titanium frame on both sides.",
+  "Our high-temperature process creates nanocrystals, which has significantly improved toughness",
+  "three times more scratch resistant",
+  "we had to rethink the architecture of the iPhone, starting by redesigning our iconic plateau.",
+  "The new Center Stage camera perfectly frames selfies [CAMERA SHUTTER] in portrait and landscape [CAMERA SHUTTER] without turning the phone.",
+  "without turning the phone",
+  "Our Fusion camera is a technical marvel. It captures gorgeous 48-megapixel photos, next- gen portraits, majestic landscapes, and incredible low-light images.",
+  "The plateau also houses our latest A19 Pro chip, which is built for Apple Intelligence.",
+  "We then dedicated every last bit of space to our high-density battery, resulting in remarkable all-day battery life.",
+  "The impossibly thin profile allowed us to stretch the display without adding any extra bulk."
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "frame_start": 1,
+   "frame_end_exclusive": 279,
+   "dur_f": 278,
+   "dur_s": 9.276,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "lower-third"
+   ],
+   "color_clauses": [],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "lower-third credit fades in ~115-121 and out ~241-245"
+   ],
+   "hierarchy_clauses": [
+    "lower-third credit fades in ~115-121 and out ~241-245"
+   ],
+   "study_wording": "extreme close-up side-profile macro of iPhone Air edge, shallow film_start depth of field; lower-third credit fades in ~115-121 and out ~241-245",
+   "source_page": 74
+  },
+  {
+   "id": "S2",
+   "frame_start": 279,
+   "frame_end_exclusive": 455,
+   "dur_f": 176,
+   "dur_s": 5.873,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "hero"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f278- >f279: punch-out from edge macro to wide (editorial reframe, corpus taxonomy))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "wide shot: full iPhone Air balanced edge-down on a fingertip, thinness hero"
+   ],
+   "study_wording": "wide shot: full iPhone Air balanced edge-down on a fingertip, thinness hero",
+   "source_page": 74
+  },
+  {
+   "id": "S3",
+   "frame_start": 455,
+   "frame_end_exclusive": 512,
+   "dur_f": 57,
+   "dur_s": 1.902,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f454- >f455: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "overhead teardown desk: disassembled iPhone Air components laid out on work surface",
+   "source_page": 74
+  },
+  {
+   "id": "S4",
+   "frame_start": 512,
+   "frame_end_exclusive": 611,
+   "dur_f": 99,
+   "dur_s": 3.303,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f511- >f512: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "floor-level low angle: scattered components across floor plane",
+   "source_page": 74
+  },
+  {
+   "id": "S5",
+   "frame_start": 611,
+   "frame_end_exclusive": 691,
+   "dur_f": 80,
+   "dur_s": 2.669,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f610- >f611: hard cut (strip-verified))",
+   "effect_clauses": [
+    "components floating in air around a person seated at a desk"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "components floating in air around a person seated at a desk (design-studio interior)",
+   "source_page": 74
+  },
+  {
+   "id": "S6",
+   "frame_start": 691,
+   "frame_end_exclusive": 740,
+   "dur_f": 49,
+   "dur_s": 1.635,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f690- >f691: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "device edge macro held between fingers, bright",
+   "source_page": 74
+  },
+  {
+   "id": "S7",
+   "frame_start": 740,
+   "frame_end_exclusive": 811,
+   "dur_f": 71,
+   "dur_s": 2.369,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark scene: gloved hands working on bare chassis"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f739- >f740: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "dark scene: gloved hands working on bare chassis",
+   "source_page": 74
+  },
+  {
+   "id": "S8",
+   "frame_start": 811,
+   "frame_end_exclusive": 839,
+   "dur_f": 28,
+   "dur_s": 0.934,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f810- >f811: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "bright side-profile flat-lay of the device",
+   "source_page": 74
+  },
+  {
+   "id": "S9",
+   "frame_start": 839,
+   "frame_end_exclusive": 862,
+   "dur_f": 23,
+   "dur_s": 0.767,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f838- >f839: punch-in to brighter edge view (editorial reframe, corpus taxonomy))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "brighter close side-profile of edge",
+   "source_page": 74
+  },
+  {
+   "id": "S10",
+   "frame_start": 862,
+   "frame_end_exclusive": 887,
+   "dur_f": 25,
+   "dur_s": 0.834,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f861- >f862: punch-in to button close-up (editorial reframe, corpus taxonomy))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme close-up of side button",
+   "source_page": 74
+  },
+  {
+   "id": "S11",
+   "frame_start": 887,
+   "frame_end_exclusive": 1133,
+   "dur_f": 246,
+   "dur_s": 8.208,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f886- >f887: hard cut (strip-verified))",
+   "effect_clauses": [
+    "bright lab: hand-held iPhone Air floats/rotates"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "bright lab: hand-held iPhone Air floats/rotates; lock screen visible; in-shot motion cluster f944-951 (continuous, no cut)",
+   "source_page": 75
+  },
+  {
+   "id": "S12",
+   "frame_start": 1133,
+   "frame_end_exclusive": 1208,
+   "dur_f": 75,
+   "dur_s": 2.503,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "warm interior: device floats above open palm"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1132- >f1133: hard cut (strip-verified))",
+   "effect_clauses": [
+    "warm interior: device floats above open palm"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "warm interior: device floats above open palm",
+   "source_page": 75
+  },
+  {
+   "id": "S13",
+   "frame_start": 1208,
+   "frame_end_exclusive": 1269,
+   "dur_f": 61,
+   "dur_s": 2.035,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "large",
+    "tiny",
+    "top"
+   ],
+   "color_clauses": [
+    "dark stage: silhouette of presenter against large glowing panel"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1207- >f1208: hard cut (strip-verified))",
+   "effect_clauses": [
+    "dark stage: silhouette of presenter against large glowing panel"
+   ],
+   "hierarchy_clauses": [
+    "dark stage: silhouette of presenter against large glowing panel",
+    "panel-top glyph = tiny device-outline silhouettes"
+   ],
+   "study_wording": "dark stage: silhouette of presenter against large glowing panel; panel-top glyph = tiny device-outline silhouettes (graphic, no text)",
+   "source_page": 75
+  },
+  {
+   "id": "S14",
+   "frame_start": 1269,
+   "frame_end_exclusive": 1381,
+   "dur_f": 112,
+   "dur_s": 3.737,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "light blue, cream/gold, white/light, black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1268- >f1269: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "lightbox display: 4 iPhone Air units in 4 colors (light blue, cream/gold, white/light, black)",
+   "source_page": 75
+  },
+  {
+   "id": "S15",
+   "frame_start": 1381,
+   "frame_end_exclusive": 1539,
+   "dur_f": 158,
+   "dur_s": 5.272,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1380- >f1381: hard cut (strip-verified))",
+   "effect_clauses": [
+    "two devices behind droplet-covered glass, blurred person behind glass"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "two devices behind droplet-covered glass, blurred person behind glass",
+   "source_page": 75
+  },
+  {
+   "id": "S16",
+   "frame_start": 1539,
+   "frame_end_exclusive": 1612,
+   "dur_f": 73,
+   "dur_s": 2.436,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "near-black field of floating particles / crystalline specks"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1538- >f1539: hard cut (strip-verified))",
+   "effect_clauses": [
+    "near-black field of floating particles / crystalline specks"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "near-black field of floating particles / crystalline specks",
+   "source_page": 75
+  },
+  {
+   "id": "S17",
+   "frame_start": 1612,
+   "frame_end_exclusive": 1667,
+   "dur_f": 55,
+   "dur_s": 1.835,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dip-to-black f1612-1619, then crystal form rises from black f1620+, blurry faceted surface to f1666"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1611- >f1612: hard cut to near-black dip span (strip- verified))",
+   "effect_clauses": [
+    "dip-to-black f1612-1619, then crystal form rises from black f1620+, blurry faceted surface to f1666"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "dip-to-black f1612-1619, then crystal form rises from black f1620+, blurry faceted surface to f1666; f1664/1665 pair spikes = in-shot focus/motion, NO cut",
+   "source_page": 75
+  },
+  {
+   "id": "S18",
+   "frame_start": 1667,
+   "frame_end_exclusive": 1816,
+   "dur_f": 149,
+   "dur_s": 4.972,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1666- >f1667: hard cut (strip-verified))",
+   "effect_clauses": [
+    "bright interior: tilted floating device with glass panel, hand reaching in"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "bright interior: tilted floating device with glass panel, hand reaching in; lock screen visible",
+   "source_page": 75
+  },
+  {
+   "id": "S19",
+   "frame_start": 1816,
+   "frame_end_exclusive": 1858,
+   "dur_f": 42,
+   "dur_s": 1.401,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "small"
+   ],
+   "color_clauses": [
+    "dark room: glowing cream panel with small falling specks"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1815- >f1816: hard cut (strip-verified))",
+   "effect_clauses": [
+    "dark room: glowing cream panel with small falling specks"
+   ],
+   "hierarchy_clauses": [
+    "dark room: glowing cream panel with small falling specks"
+   ],
+   "study_wording": "dark room: glowing cream panel with small falling specks",
+   "source_page": 75
+  },
+  {
+   "id": "S20",
+   "frame_start": 1858,
+   "frame_end_exclusive": 1976,
+   "dur_f": 118,
+   "dur_s": 3.937,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1857- >f1858: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "device edge-drop fall close-up, then hand lifts device off table; lock screen visible at lift",
+   "source_page": 75
+  },
+  {
+   "id": "S21",
+   "frame_start": 1976,
+   "frame_end_exclusive": 2057,
+   "dur_f": 81,
+   "dur_s": 2.703,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1975- >f1976: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "silhouette of person behind horizontal louvers, backlit",
+   "source_page": 75
+  },
+  {
+   "id": "S22",
+   "frame_start": 2057,
+   "frame_end_exclusive": 2113,
+   "dur_f": 56,
+   "dur_s": 1.869,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2056- >f2057: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "wide interior: person walking through bright modern space",
+   "source_page": 75
+  },
+  {
+   "id": "S23",
+   "frame_start": 2113,
+   "frame_end_exclusive": 2176,
+   "dur_f": 63,
+   "dur_s": 2.102,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "over-shoulder view down teal-lit corridor with floating glass shards"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2112- >f2113: hard cut (strip-verified))",
+   "effect_clauses": [
+    "over-shoulder view down teal-lit corridor with floating glass shards"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "over-shoulder view down teal-lit corridor with floating glass shards",
+   "source_page": 75
+  },
+  {
+   "id": "S24",
+   "frame_start": 2176,
+   "frame_end_exclusive": 2276,
+   "dur_f": 100,
+   "dur_s": 3.337,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "corner"
+   ],
+   "color_clauses": [
+    "white unit, camera plateau cutout"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2175- >f2176: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "extreme close-up: device back corner macro"
+   ],
+   "study_wording": "extreme close-up: device back corner macro (white unit, camera plateau cutout)",
+   "source_page": 75
+  },
+  {
+   "id": "S25",
+   "frame_start": 2276,
+   "frame_end_exclusive": 2404,
+   "dur_f": 128,
+   "dur_s": 4.271,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark lens reveal: light streak sweeping across black, lens element emerges",
+    "rainbow flare near end"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2275- >f2276: hard cut (strip-verified))",
+   "effect_clauses": [
+    "dark lens reveal: light streak sweeping across black, lens element emerges",
+    "rainbow flare near end"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "dark lens reveal: light streak sweeping across black, lens element emerges; rainbow flare near end",
+   "source_page": 75
+  },
+  {
+   "id": "S26",
+   "frame_start": 2404,
+   "frame_end_exclusive": 2516,
+   "dur_f": 112,
+   "dur_s": 3.737,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark overhead workbench: camera-module parts floating and assembling"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2403- >f2404: hard cut (strip-verified))",
+   "effect_clauses": [
+    "dark overhead workbench: camera-module parts floating and assembling"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "dark overhead workbench: camera-module parts floating and assembling",
+   "source_page": 75
+  },
+  {
+   "id": "S27",
+   "frame_start": 2516,
+   "frame_end_exclusive": 2615,
+   "dur_f": 99,
+   "dur_s": 3.303,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "extreme close-up: camera plateau with blue lens element visible"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2515- >f2516: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme close-up: camera plateau with blue lens element visible",
+   "source_page": 75
+  },
+  {
+   "id": "S28",
+   "frame_start": 2615,
+   "frame_end_exclusive": 2735,
+   "dur_f": 120,
+   "dur_s": 4.004,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "dim"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2614- >f2615: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "capture dim) adjudicated IN-SHOT, no cuts"
+   ],
+   "study_wording": "Camera app viewfinder on device: initially two women on beach, later five women; capture events f2637-2639 (viewfinder blank-out + dimmed return) and ~f2729-2730 (capture dim) adjudicated IN-SHOT, no cuts",
+   "source_page": 75
+  },
+  {
+   "id": "S29",
+   "frame_start": 2735,
+   "frame_end_exclusive": 2776,
+   "dur_f": 41,
+   "dur_s": 1.368,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2734- >f2735: hard cut from viewfinder to ull-frame captured hoto (strip- erified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "full-frame captured photo: five women on beach f p v",
+   "source_page": 75
+  },
+  {
+   "id": "S30",
+   "frame_start": 2776,
+   "frame_end_exclusive": 2916,
+   "dur_f": 140,
+   "dur_s": 4.671,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "X-"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "white camera plateau macro resolving into X-ray view of internals"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2775- >f2776: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "white camera plateau macro resolving into X-ray view of internals (camera mechanism + logic board)",
+   "source_page": 76
+  },
+  {
+   "id": "S31",
+   "frame_start": 2916,
+   "frame_end_exclusive": 2996,
+   "dur_f": 80,
+   "dur_s": 2.669,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "jungle woman"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "CORRECTED"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "full-frame photo: man in rust/orange outfit against dried palm cut"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "full-frame photo: man in rust/orange outfit against dried palm cut (CUT f2915- thatch (CORRECTED at banking: subject is a man, earlier ledger >f2916: hard cut note 'jungle woman' wrong) (strip-verified))",
+   "source_page": 76
+  },
+  {
+   "id": "S32",
+   "frame_start": 2996,
+   "frame_end_exclusive": 3058,
+   "dur_f": 62,
+   "dur_s": 2.069,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2995- >f2996: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "full-frame photo: man at window at dusk",
+   "source_page": 76
+  },
+  {
+   "id": "S33",
+   "frame_start": 3058,
+   "frame_end_exclusive": 3108,
+   "dur_f": 50,
+   "dur_s": 1.668,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3057- >f3058: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "full-frame photo: mountain spires landscape",
+   "source_page": 76
+  },
+  {
+   "id": "S34",
+   "frame_start": 3108,
+   "frame_end_exclusive": 3176,
+   "dur_f": 68,
+   "dur_s": 2.269,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "full-frame photo: woman in yellow dress seated in dark concrete room"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3107- >f3108: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "full-frame photo: woman in yellow dress seated in dark concrete room",
+   "source_page": 76
+  },
+  {
+   "id": "S35",
+   "frame_start": 3176,
+   "frame_end_exclusive": 3352,
+   "dur_f": 176,
+   "dur_s": 5.873,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "small"
+   ],
+   "color_clauses": [
+    "dark scene: small device/chip silhouettes inside oval spotlight"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3175- >f3176: hard cut (strip-verified))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "dark scene: small device/chip silhouettes inside oval spotlight"
+   ],
+   "study_wording": "dark scene: small device/chip silhouettes inside oval spotlight",
+   "source_page": 76
+  },
+  {
+   "id": "S36",
+   "frame_start": 3352,
+   "frame_end_exclusive": 3596,
+   "dur_f": 244,
+   "dur_s": 8.141,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "bottom",
+    "caption"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3351- >f3352: hard cut (strip-verified))",
+   "effect_clauses": [
+    "lab table: components morph/assemble on surface, hand places battery plate"
+   ],
+   "hierarchy_clauses": [
+    "persistent bottom caption"
+   ],
+   "study_wording": "lab table: components morph/assemble on surface, hand places battery plate; persistent bottom caption",
+   "source_page": 76
+  },
+  {
+   "id": "S37",
+   "frame_start": 3596,
+   "frame_end_exclusive": 3689,
+   "dur_f": 93,
+   "dur_s": 3.103,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3595- >f3596: hard cut (strip-verified))",
+   "effect_clauses": [
+    "lab silhouette panels: blurred person behind glass panels, floating parts"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "lab silhouette panels: blurred person behind glass panels, floating parts",
+   "source_page": 76
+  },
+  {
+   "id": "S38",
+   "frame_start": 3689,
+   "frame_end_exclusive": 3753,
+   "dur_f": 64,
+   "dur_s": 2.135,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3688- >f3689: hard cut (strip-verified))",
+   "effect_clauses": [
+    "extreme close-up: device thinness held between fingers, blurred face behind"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme close-up: device thinness held between fingers, blurred face behind",
+   "source_page": 76
+  },
+  {
+   "id": "S39",
+   "frame_start": 3753,
+   "frame_end_exclusive": 3900,
+   "dur_f": 147,
+   "dur_s": 4.905,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "bottom",
+    "hero"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3752- >f3753: hard cut to CGI hero lock screen (strip- verified))",
+   "effect_clauses": [
+    "bottom flashlight/camera icons visible f3899"
+   ],
+   "hierarchy_clauses": [
+    "CGI hero: iPhone Air lock screen, glare sweep",
+    "bottom flashlight/camera icons visible f3899"
+   ],
+   "study_wording": "CGI hero: iPhone Air lock screen, glare sweep; bottom flashlight/camera icons visible f3899",
+   "source_page": 76
+  },
+  {
+   "id": "S40",
+   "frame_start": 3900,
+   "frame_end_exclusive": 4233,
+   "dur_f": 333,
+   "dur_s": 11.111,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "hero"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3899- >f3900: hard cut (strip-verified))",
+   "effect_clauses": [
+    "ghost line-art outlines fade in ~f4154-4162"
+   ],
+   "hierarchy_clauses": [
+    "CGI edge-on hero: device edge-on with lock screen, hand interaction"
+   ],
+   "study_wording": "CGI edge-on hero: device edge-on with lock screen, hand interaction; ghost line-art outlines fade in ~f4154-4162 (continuous in-shot, NO cut)",
+   "source_page": 76
+  },
+  {
+   "id": "S41",
+   "frame_start": 4233,
+   "frame_end_exclusive": 4338,
+   "dur_f": 105,
+   "dur_s": 3.504,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "END CARD"
+   ],
+   "type_words": [
+    "centered",
+    "end card",
+    "logo"
+   ],
+   "color_clauses": [
+    "END CARD: black Apple logo centered on pale beige, static hold to film end f4337 correction: banking candidate boundary at f4237 REMOVED - computational comparison showed identical logo position/count/bounds, pairdiff 0.001 = JPEG noise, no discontinuity"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f4232- >f4233: instant swap solid phone+fingers -> line-art outline ghosts (pair metric 6.65, flagged))",
+   "effect_clauses": [
+    "END CARD: black Apple logo centered on pale beige, static hold to film end f4337 correction: banking candidate boundary at f4237 REMOVED - computational comparison showed identical logo position/count/bounds, pairdiff 0.001 = JPEG noise, no discontinuity"
+   ],
+   "hierarchy_clauses": [
+    "line-art outline ghosts resolve into solid Apple logo by ~f4236",
+    "END CARD: black Apple logo centered on pale beige, static hold to film end f4337 correction: banking candidate boundary at f4237 REMOVED - computational comparison showed identical logo position/count/bounds, pairdiff 0.001 = JPEG noise, no discontinuity"
+   ],
+   "study_wording": "line-art outline ghosts resolve into solid Apple logo by ~f4236; END CARD: black Apple logo centered on pale beige, static hold to film end f4337 correction: banking candidate boundary at f4237 REMOVED - computational comparison showed identical logo position/count/bounds, pairdiff 0.001 = JPEG noise, no discontinuity; single shot 4233-4337)",
+   "source_page": 76
+  }
+ ]
+}

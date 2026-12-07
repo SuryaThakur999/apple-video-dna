@@ -1,0 +1,53 @@
+{
+  "timebase": "24000/1001",
+  "duration_s": 15,
+  "scenes": [
+    {
+      "id": "hook",
+      "span_s": [
+        0,
+        1.5
+      ],
+      "type": "diegetic-close",
+      "clock": "story-time only"
+    },
+    {
+      "id": "proof",
+      "span_s": [
+        1.5,
+        11.5
+      ],
+      "type": "domestic-montage",
+      "avg_shot_s": 1.7,
+      "cut_style": "hard, angle changes allowed in-scene",
+      "captions": "in-shot slide+fade"
+    },
+    {
+      "id": "restate",
+      "span_s": [
+        11.5,
+        13.5
+      ],
+      "type": "wide-settle"
+    },
+    {
+      "id": "endcard",
+      "span_s": [
+        13.5,
+        15.0
+      ],
+      "type": "static-type"
+    }
+  ],
+  "transitions": {
+    "fade_to_black": "at most 1, multi-frame",
+    "black_beats": "none of the 1-frame species"
+  },
+  "color": {
+    "grade": "warm domestic, stable within shot",
+    "hue_cycling": false
+  },
+  "signature": {
+    "clock": "FORBIDDEN 9:41 in this category unless the piece is a product launch"
+  }
+}

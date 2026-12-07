@@ -1,0 +1,3126 @@
+{
+ "film": "iPhone 18 Pro",
+ "folder": "08-iphone-18-pro",
+ "timebase_fps": "24000/1001",
+ "note": "Mechanically parsed from the study chronological shot table. Strings and clauses are the study's words. Tags are the study's, unchanged; null means the row has no tag. Colour is words only, no hex. NOT_RECORDED where the study says UNKNOWN. Frame bases: see style/reconciliation.md row 7.",
+ "chapter_strings": [
+  "iPhone 18 Pro",
+  "Stampede",
+  "A20 PRO",
+  "18 Pro Max",
+  "Artemis II Mission / Shot on iPhone 17 Pro / April 2, 2026",
+  "You start with the chip.",
+  "TAPTIC ENGINE",
+  "shot on iPhone",
+  "Shot on iPhone",
+  "0.5 mm",
+  "previous-generation models",
+  "shot on device",
+  "captured on our device",
+  "Back to work.",
+  "Here are a couple of photos from the beach...",
+  "7.09",
+  "A19 PRO",
+  "Shot on footage hook   [1,261)              [device]",
+  "where do you go next? Back to work."
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "frame_start": 1,
+   "frame_end_exclusive": 226,
+   "dur_f": 225,
+   "dur_s": 9.384,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "dim",
+    "logo"
+   ],
+   "color_clauses": [
+    "window rim light, control panels, photo film-strip on wall",
+    "phone rotates showing white/silver back, triple-camera triangular plateau, Apple logo"
+   ],
+   "boundary_class": "film_start",
+   "boundary_text": "film_start",
+   "effect_clauses": [
+    "slow pull-back reveals the phone floating in a dim spacecraft cabin",
+    "phone rotates showing white/silver back, triple-camera triangular plateau, Apple logo"
+   ],
+   "hierarchy_clauses": [
+    "slow pull-back reveals the phone floating in a dim spacecraft cabin",
+    "phone rotates showing white/silver back, triple-camera triangular plateau, Apple logo"
+   ],
+   "study_wording": "earthrise over the lunar horizon playing on an iPhone screen; slow pull-back reveals the phone floating in a dim spacecraft cabin (window rim light, control panels, photo film-strip on wall); phone rotates showing white/silver back, triple-camera triangular plateau, Apple logo",
+   "source_page": 61
+  },
+  {
+   "id": "S2",
+   "frame_start": 226,
+   "frame_end_exclusive": 261,
+   "dur_f": 35,
+   "dur_s": 1.46,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "dim"
+   ],
+   "color_clauses": [
+    "dark riveted frame/window containing a dim lab room with central desk"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f225- >f226: dark-on- dark cut, metric MISS (pairdiff below thr 13.848); pixel-verified at banking)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "dark riveted frame/window containing a dim lab room with central desk"
+   ],
+   "study_wording": "dark riveted frame/window containing a dim lab room with central desk; room lights rise slowly",
+   "source_page": 61
+  },
+  {
+   "id": "S3",
+   "frame_start": 261,
+   "frame_end_exclusive": 277,
+   "dur_f": 16,
+   "dur_s": 0.667,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "corner"
+   ],
+   "color_clauses": [
+    "bright lab room corner with window, door and vertical light fixture"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f260- >f261: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "bright lab room corner with window, door and vertical light fixture"
+   ],
+   "study_wording": "bright lab room corner with window, door and vertical light fixture",
+   "source_page": 61
+  },
+  {
+   "id": "S4",
+   "frame_start": 277,
+   "frame_end_exclusive": 291,
+   "dur_f": 14,
+   "dur_s": 0.584,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f276- >f277: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "flat-lay exploded teardown of iPhone components on pale background"
+   ],
+   "hierarchy_clauses": [
+    "flat-lay exploded teardown of iPhone components on pale background"
+   ],
+   "study_wording": "flat-lay exploded teardown of iPhone components on pale background",
+   "source_page": 61
+  },
+  {
+   "id": "S5",
+   "frame_start": 291,
+   "frame_end_exclusive": 304,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f290- >f291: punch-in to chassis camera- plateau interior (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "chassis camera-plateau interior: camera rings and internals macro",
+   "source_page": 61
+  },
+  {
+   "id": "S6",
+   "frame_start": 304,
+   "frame_end_exclusive": 327,
+   "dur_f": 23,
+   "dur_s": 0.959,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [
+    "single black flex/logic component on pale background"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f303- >f304: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "single black flex/logic component on pale background"
+   ],
+   "study_wording": "single black flex/logic component on pale background",
+   "source_page": 61
+  },
+  {
+   "id": "S7",
+   "frame_start": 327,
+   "frame_end_exclusive": 361,
+   "dur_f": 34,
+   "dur_s": 1.418,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "small"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f326- >f327: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "vertical scroll down teardown column: chassis, display, camera module, small parts"
+   ],
+   "hierarchy_clauses": [
+    "vertical scroll down teardown column: chassis, display, camera module, small parts"
+   ],
+   "study_wording": "vertical scroll down teardown column: chassis, display, camera module, small parts",
+   "source_page": 62
+  },
+  {
+   "id": "S8",
+   "frame_start": 361,
+   "frame_end_exclusive": 384,
+   "dur_f": 23,
+   "dur_s": 0.959,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "A19 PRO"
+   ],
+   "type_words": [
+    "hero"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f360- >f361: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "A19 PRO chip hero in teardown layout, etched markings legible"
+   ],
+   "study_wording": "A19 PRO chip hero in teardown layout, etched markings legible",
+   "source_page": 62
+  },
+  {
+   "id": "S9",
+   "frame_start": 384,
+   "frame_end_exclusive": 509,
+   "dur_f": 125,
+   "dur_s": 5.214,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Memory Cache",
+    "GPU",
+    "Media Engine",
+    "Neural Engine",
+    "12.04",
+    "90.39",
+    "51.70"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "small"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f383- >f384: hard cut into blueprint die- schematic (metric- flagged); blur transition out f505-508 (precision- checked, boundary 509 correct))",
+   "effect_clauses": [
+    "animated blueprint die-schematic on drawing-table: diagram builds from grid to full annotated sheet",
+    "labels incl. 'Memory Cache','GPU','Media Engine','Neural Engine' - small), block-by- block highlight sweep, dimension callouts ('12.04','90.39','51.70' observed), dense circuit-grid pan, zoom- out f498-508"
+   ],
+   "hierarchy_clauses": [
+    "labels incl. 'Memory Cache','GPU','Media Engine','Neural Engine' - small), block-by- block highlight sweep, dimension callouts ('12.04','90.39','51.70' observed), dense circuit-grid pan, zoom- out f498-508"
+   ],
+   "study_wording": "animated blueprint die-schematic on drawing-table: diagram builds from grid to full annotated sheet (labels incl. 'Memory Cache','GPU','Media Engine','Neural Engine' - small), block-by- block highlight sweep, dimension callouts ('12.04','90.39','51.70' observed), dense circuit-grid pan, zoom- out f498-508",
+   "source_page": 62
+  },
+  {
+   "id": "S10",
+   "frame_start": 509,
+   "frame_end_exclusive": 527,
+   "dur_f": 18,
+   "dur_s": 0.751,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "small"
+   ],
+   "color_clauses": [
+    "live-action: person in light-gray knit sweater at desk with laptop and pencil",
+    "close-up hands sketching over small dark flex parts and silver plate"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f508- >f509: blur- transition cut to live action (precision- checked))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "close-up hands sketching over small dark flex parts and silver plate"
+   ],
+   "study_wording": "live-action: person in light-gray knit sweater at desk with laptop and pencil; close-up hands sketching over small dark flex parts and silver plate",
+   "source_page": 62
+  },
+  {
+   "id": "S11",
+   "frame_start": 527,
+   "frame_end_exclusive": 573,
+   "dur_f": 46,
+   "dur_s": 1.919,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "PCB"
+   ],
+   "type_words": [
+    "tiny"
+   ],
+   "color_clauses": [
+    "black frame with tiny blue circuit dots",
+    "INFERRED) blue-glowing silicon structures like a 3D city on dark PCB, push- in with radial zoom blur f539-540"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f526- >f527: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "INFERRED) blue-glowing silicon structures like a 3D city on dark PCB, push- in with radial zoom blur f539-540",
+    "slow pull-back of glowing die f541-572"
+   ],
+   "hierarchy_clauses": [
+    "black frame with tiny blue circuit dots"
+   ],
+   "study_wording": "black frame with tiny blue circuit dots; macro CGI (INFERRED) blue-glowing silicon structures like a 3D city on dark PCB, push- in with radial zoom blur f539-540; slow pull-back of glowing die f541-572",
+   "source_page": 62
+  },
+  {
+   "id": "S12",
+   "frame_start": 573,
+   "frame_end_exclusive": 621,
+   "dur_f": 48,
+   "dur_s": 2.002,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark macro of connector/port with blue light streak",
+    "abstract light-trails over metal traces, push to connector"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f572- >f573: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "abstract light-trails over metal traces, push to connector"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "dark macro of connector/port with blue light streak; abstract light-trails over metal traces, push to connector",
+   "source_page": 62
+  },
+  {
+   "id": "S13",
+   "frame_start": 621,
+   "frame_end_exclusive": 644,
+   "dur_f": 23,
+   "dur_s": 0.959,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "live-action night: gloved hands hold pink/mauve iPhone with triple-cam plateau",
+    "headlamp-wearing person, dark environment"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f620- >f621: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "live-action night: gloved hands hold pink/mauve iPhone with triple-cam plateau"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "live-action night: gloved hands hold pink/mauve iPhone with triple-cam plateau; headlamp-wearing person, dark environment",
+   "source_page": 62
+  },
+  {
+   "id": "S14",
+   "frame_start": 644,
+   "frame_end_exclusive": 664,
+   "dur_f": 20,
+   "dur_s": 0.834,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "MAP UI"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "close-up phone screen in the dark showing MAP UI",
+    "terrain map with blue water, edge icons incl. minus button + droplet glyph), gloved finger at edge"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f643- >f644: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "close-up phone screen in the dark showing MAP UI (terrain map with blue water, edge icons incl. minus button + droplet glyph), gloved finger at edge",
+   "source_page": 62
+  },
+  {
+   "id": "S15",
+   "frame_start": 664,
+   "frame_end_exclusive": 693,
+   "dur_f": 29,
+   "dur_s": 1.21,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "wide dark night mountain valley: two headlamp figures by a stream, beam sweeping cliff"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f663- >f664: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "wide dark night mountain valley: two headlamp figures by a stream, beam sweeping cliff",
+   "source_page": 62
+  },
+  {
+   "id": "S16",
+   "frame_start": 693,
+   "frame_end_exclusive": 721,
+   "dur_f": 28,
+   "dur_s": 1.168,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [
+    "lab interior: iPhone upright on stand, lock screen 9:41 with peach-pink gradient"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f692- >f693: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "push to top of screen with Dynamic Island"
+   ],
+   "hierarchy_clauses": [
+    "push to top of screen with Dynamic Island"
+   ],
+   "study_wording": "lab interior: iPhone upright on stand, lock screen 9:41 with peach-pink gradient; lab chambers and robot arm behind; push to top of screen with Dynamic Island",
+   "source_page": 62
+  },
+  {
+   "id": "S17",
+   "frame_start": 721,
+   "frame_end_exclusive": 756,
+   "dur_f": 35,
+   "dur_s": 1.46,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "bottom",
+    "top"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f720- >f721: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "hand holds iPhone against misty mountains, lock screen 9:41"
+   ],
+   "hierarchy_clauses": [
+    "Siri top-bar UI appears f724-726, then message card with mountain photo and text, fine-print disclaimer at bottom"
+   ],
+   "study_wording": "hand holds iPhone against misty mountains, lock screen 9:41; Siri top-bar UI appears f724-726, then message card with mountain photo and text, fine-print disclaimer at bottom",
+   "source_page": 62
+  },
+  {
+   "id": "S18",
+   "frame_start": 756,
+   "frame_end_exclusive": 781,
+   "dur_f": 25,
+   "dur_s": 1.043,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f755- >f756: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "wide dusk rocky seascape, lone figure on rocks, misty headlands",
+   "source_page": 62
+  },
+  {
+   "id": "S19",
+   "frame_start": 781,
+   "frame_end_exclusive": 850,
+   "dur_f": 69,
+   "dur_s": 2.878,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "A20 PRO"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ONE",
+    "PCB",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A14",
+    "A15",
+    "A16",
+    "A17",
+    "A18",
+    "A19"
+   ],
+   "type_words": [
+    "label"
+   ],
+   "color_clauses": [
+    "metric-flagged)) PRO, then bright vertical light streak f819+ and label resolves to 'A20 PRO'"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "CUT f780- etched label morphs through generations >f781: hard cut A4,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14,A15,A16,A17,A18,A19"
+   ],
+   "hierarchy_clauses": [
+    "CUT f780- etched label morphs through generations >f781: hard cut A4,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14,A15,A16,A17,A18,A19",
+    "metric-flagged)) PRO, then bright vertical light streak f819+ and label resolves to 'A20 PRO'"
+   ],
+   "study_wording": "chip-evolution montage: ONE continuous macro of chip on PCB, cut (CUT f780- etched label morphs through generations >f781: hard cut A4,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14,A15,A16,A17,A18,A19 (metric-flagged)) PRO, then bright vertical light streak f819+ and label resolves to 'A20 PRO' (fully formed f841-849)",
+   "source_page": 62
+  },
+  {
+   "id": "S20",
+   "frame_start": 850,
+   "frame_end_exclusive": 858,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "foreground"
+   ],
+   "color_clauses": [
+    "cleanroom technician in full bunny suit at microscope station, dark foreground framing"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f849- >f850: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "cleanroom technician in full bunny suit at microscope station, dark foreground framing"
+   ],
+   "study_wording": "cleanroom technician in full bunny suit at microscope station, dark foreground framing",
+   "source_page": 62
+  },
+  {
+   "id": "S21",
+   "frame_start": 858,
+   "frame_end_exclusive": 874,
+   "dur_f": 16,
+   "dur_s": 0.667,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "A20 PRO"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "label"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f857- >f858: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "circular microscope/lens view: chip die with visible 'A20 PRO' label held by tweezers"
+   ],
+   "study_wording": "circular microscope/lens view: chip die with visible 'A20 PRO' label held by tweezers",
+   "source_page": 62
+  },
+  {
+   "id": "S22",
+   "frame_start": 874,
+   "frame_end_exclusive": 887,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f873- >f874: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme close-up person's eye through circular lens (inspection)",
+   "source_page": 63
+  },
+  {
+   "id": "S23",
+   "frame_start": 887,
+   "frame_end_exclusive": 912,
+   "dur_f": 25,
+   "dur_s": 1.043,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "foreground",
+    "right"
+   ],
+   "color_clauses": [
+    "dark foreground with red glow enters f899-900 leading to thermal scene"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f886- >f887: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "high-key bright lab/office: silhouetted figures walk past desks with monitors, pan right with whip-pan blur f894-896",
+    "dark foreground with red glow enters f899-900 leading to thermal scene"
+   ],
+   "hierarchy_clauses": [
+    "high-key bright lab/office: silhouetted figures walk past desks with monitors, pan right with whip-pan blur f894-896",
+    "dark foreground with red glow enters f899-900 leading to thermal scene"
+   ],
+   "study_wording": "high-key bright lab/office: silhouetted figures walk past desks with monitors, pan right with whip-pan blur f894-896; dark foreground with red glow enters f899-900 leading to thermal scene",
+   "source_page": 63
+  },
+  {
+   "id": "S24",
+   "frame_start": 912,
+   "frame_end_exclusive": 984,
+   "dur_f": 72,
+   "dur_s": 3.003,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "COMPARISON"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "THERMAL"
+   ],
+   "type_words": [
+    "right",
+    "small",
+    "top"
+   ],
+   "color_clauses": [
+    "over-shoulder silhouette watching monitor in dark room"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f911- >f912: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "approx 46.8 at f919 rising to ~52.x by f983), small UI text panels top-right + 'COMPARISON' panel"
+   ],
+   "hierarchy_clauses": [
+    "approx 46.8 at f919 rising to ~52.x by f983), small UI text panels top-right + 'COMPARISON' panel"
+   ],
+   "study_wording": "over-shoulder silhouette watching monitor in dark room; monitor shows THERMAL image of phone internals (vapor- chamber heat spread), crosshair + climbing numeric readout (approx 46.8 at f919 rising to ~52.x by f983), small UI text panels top-right + 'COMPARISON' panel (illegible)",
+   "source_page": 63
+  },
+  {
+   "id": "S25",
+   "frame_start": 984,
+   "frame_end_exclusive": 1089,
+   "dur_f": 105,
+   "dur_s": 4.379,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "X-"
+   ],
+   "type_words": [
+    "background",
+    "corner"
+   ],
+   "color_clauses": [
+    "white graph-paper background: phone outline with vapor- chamber line drawing",
+    "battery region fills gray gradient f1022-1028",
+    "background grade shifts white- >dark smoky ~f1040-1048"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f983- >f984: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "X-ray transparent chassis with battery + logic board, slow rotation, dotted perforation texture sweeps battery area f1072-1080"
+   ],
+   "hierarchy_clauses": [
+    "white graph-paper background: phone outline with vapor- chamber line drawing",
+    "vapor chamber f984-998, chassis with corner screw bosses + dimension callouts f999-1011, internal layout/midframe",
+    "background grade shifts white- >dark smoky ~f1040-1048"
+   ],
+   "study_wording": "white graph-paper background: phone outline with vapor- chamber line drawing; in-shot line-art redraws (vapor chamber f984-998, chassis with corner screw bosses + dimension callouts f999-1011, internal layout/midframe); battery region fills gray gradient f1022-1028; background grade shifts white- >dark smoky ~f1040-1048; X-ray transparent chassis with battery + logic board, slow rotation, dotted perforation texture sweeps battery area f1072-1080",
+   "source_page": 63
+  },
+  {
+   "id": "S26",
+   "frame_start": 1089,
+   "frame_end_exclusive": 1115,
+   "dur_f": 26,
+   "dur_s": 1.084,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "CGI INFERRED"
+   ],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [
+    "top-down dark chassis: wispy vapor/cloud simulation flowing inside midframe cavity"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1088- >f1089: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "top-down dark chassis: wispy vapor/cloud simulation flowing inside midframe cavity"
+   ],
+   "study_wording": "top-down dark chassis: wispy vapor/cloud simulation flowing inside midframe cavity (vapor-chamber flow viz, CGI INFERRED)",
+   "source_page": 63
+  },
+  {
+   "id": "S27",
+   "frame_start": 1115,
+   "frame_end_exclusive": 1140,
+   "dur_f": 25,
+   "dur_s": 1.043,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1114- >f1115: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme macro droplets/dimple wick structures with vapor flowing over",
+   "source_page": 63
+  },
+  {
+   "id": "S28",
+   "frame_start": 1140,
+   "frame_end_exclusive": 1254,
+   "dur_f": 114,
+   "dur_s": 4.755,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "X-"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "dark phone X-ray with glowing amber heat region at chip area",
+    "plume spreads/cools, hue grades amber->blue-white ~f1180+"
+   ],
+   "boundary_class": "morph",
+   "boundary_text": "morph_transition (SHOT f1140-1253: X-ray heat-plume; radial zoom-blur f1211-1212 (the first viewing pass candidate '1213' proven SPURIOUS - continuous zoom through f1222); gradual morph-out ~1237-1253 to photographic chassis; boundary placed at 1254 (first fully photographic frame))",
+   "effect_clauses": [
+    "dark phone X-ray with glowing amber heat region at chip area",
+    "continuous zoom-in on logic board",
+    "morph to photographic view f1237-1253"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "dark phone X-ray with glowing amber heat region at chip area; plume spreads/cools, hue grades amber->blue-white ~f1180+; continuous zoom-in on logic board; morph to photographic view f1237-1253",
+   "source_page": 63
+  },
+  {
+   "id": "S29",
+   "frame_start": 1254,
+   "frame_end_exclusive": 1329,
+   "dur_f": 75,
+   "dur_s": 3.128,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "TAPTIC ENGINE"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "USB-C"
+   ],
+   "type_words": [
+    "label"
+   ],
+   "color_clauses": [
+    "photographic chassis pull-back: internal layout perspective - vapor-chamber grid, battery, 'TAPTIC ENGINE' label visible f1259+, USB-C port + speaker holes f1257+, pink-red anodized frame",
+    "vapor-chamber area turns opaque metallic ~f1273"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1253- >f1254: morph- transition boundary (first fully photographic frame; the first viewing pass ledger entries 1213/1261 removed as spurious))",
+   "effect_clauses": [
+    "photographic chassis pull-back: internal layout perspective - vapor-chamber grid, battery, 'TAPTIC ENGINE' label visible f1259+, USB-C port + speaker holes f1257+, pink-red anodized frame",
+    "slow settle/pull-back on lab bench, cleanroom equipment bg"
+   ],
+   "hierarchy_clauses": [
+    "photographic chassis pull-back: internal layout perspective - vapor-chamber grid, battery, 'TAPTIC ENGINE' label visible f1259+, USB-C port + speaker holes f1257+, pink-red anodized frame"
+   ],
+   "study_wording": "photographic chassis pull-back: internal layout perspective - vapor-chamber grid, battery, 'TAPTIC ENGINE' label visible f1259+, USB-C port + speaker holes f1257+, pink-red anodized frame; vapor-chamber area turns opaque metallic ~f1273; slow settle/pull-back on lab bench, cleanroom equipment bg",
+   "source_page": 63
+  },
+  {
+   "id": "S30",
+   "frame_start": 1329,
+   "frame_end_exclusive": 1375,
+   "dur_f": 46,
+   "dur_s": 1.919,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "tiny"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1328- >f1329: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "aerial over arid canyon with tiny walking figure, snow-capped peaks"
+   ],
+   "study_wording": "aerial over arid canyon with tiny walking figure, snow-capped peaks",
+   "source_page": 63
+  },
+  {
+   "id": "S31",
+   "frame_start": 1375,
+   "frame_end_exclusive": 1399,
+   "dur_f": 24,
+   "dur_s": 1.001,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1374- >f1375: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "man scrambling up rocky slope in falling snow with tripod gear",
+   "source_page": 63
+  },
+  {
+   "id": "S32",
+   "frame_start": 1399,
+   "frame_end_exclusive": 1420,
+   "dur_f": 21,
+   "dur_s": 0.876,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "tiny"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1398- f1399: hard cut metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "wide low-angle rock tower with tiny climber > ("
+   ],
+   "study_wording": "wide low-angle rock tower with tiny climber > (",
+   "source_page": 63
+  },
+  {
+   "id": "S33",
+   "frame_start": 1420,
+   "frame_end_exclusive": 1435,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "close-up man holding black iPhone on mini-tripod"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1419- >f1420: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "close-up man holding black iPhone on mini-tripod"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "close-up man holding black iPhone on mini-tripod",
+   "source_page": 64
+  },
+  {
+   "id": "S34",
+   "frame_start": 1435,
+   "frame_end_exclusive": 1471,
+   "dur_f": 36,
+   "dur_s": 1.502,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "SOS"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "bottom",
+    "top"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1434- >f1435: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "extreme close-up phone top edge: 'SOS' + satellite glyph in status bar, sunset background, fine-print disclaimer at bottom"
+   ],
+   "study_wording": "extreme close-up phone top edge: 'SOS' + satellite glyph in status bar, sunset background, fine-print disclaimer at bottom",
+   "source_page": 64
+  },
+  {
+   "id": "S35",
+   "frame_start": 1471,
+   "frame_end_exclusive": 1495,
+   "dur_f": 24,
+   "dur_s": 1.001,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "PAPR"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "white cleanroom: person in full white PAPR suit at bench with microscopes"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1470- >f1471: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "white cleanroom: person in full white PAPR suit at bench with microscopes",
+   "source_page": 64
+  },
+  {
+   "id": "S36",
+   "frame_start": 1495,
+   "frame_end_exclusive": 1506,
+   "dur_f": 11,
+   "dur_s": 0.459,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "burgundy camera-plateau frame with water droplets streaming over it"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1494- >f1495: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "burgundy camera-plateau frame with water droplets streaming over it",
+   "source_page": 64
+  },
+  {
+   "id": "S37",
+   "frame_start": 1506,
+   "frame_end_exclusive": 1516,
+   "dur_f": 10,
+   "dur_s": 0.417,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "glossy coating/liquid streaks flowing over racked burgundy frame"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1505- >f1506: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "glossy coating/liquid streaks flowing over racked burgundy frame",
+   "source_page": 64
+  },
+  {
+   "id": "S38",
+   "frame_start": 1516,
+   "frame_end_exclusive": 1525,
+   "dur_f": 9,
+   "dur_s": 0.375,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1515- >f1516: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "frames hanging on conveyor, wet glossy",
+   "source_page": 64
+  },
+  {
+   "id": "S39",
+   "frame_start": 1525,
+   "frame_end_exclusive": 1538,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "extreme macro wet burgundy surface, bead flow"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1524- >f1525: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme macro wet burgundy surface, bead flow",
+   "source_page": 64
+  },
+  {
+   "id": "S40",
+   "frame_start": 1538,
+   "frame_end_exclusive": 1547,
+   "dur_f": 9,
+   "dur_s": 0.375,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "dim"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1537- >f1538: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "dim lab wide: person at lamp-lit workbench"
+   ],
+   "study_wording": "dim lab wide: person at lamp-lit workbench",
+   "source_page": 64
+  },
+  {
+   "id": "S41",
+   "frame_start": 1547,
+   "frame_end_exclusive": 1571,
+   "dur_f": 24,
+   "dur_s": 1.001,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "close-up woman with ponytail inspecting burgundy iPhone, slow cut"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "CUT f1546- rotate >f1547: hard cut"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "close-up woman with ponytail inspecting burgundy iPhone, slow cut (CUT f1546- rotate >f1547: hard cut (metric-flagged))",
+   "source_page": 64
+  },
+  {
+   "id": "S42",
+   "frame_start": 1571,
+   "frame_end_exclusive": 1585,
+   "dur_f": 14,
+   "dur_s": 0.584,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [
+    "burgundy/white/silver-blue/black) on pedestal",
+    "hand picks burgundy"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1570- >f1571: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "top-down four chassis colors"
+   ],
+   "study_wording": "top-down four chassis colors (burgundy/white/silver-blue/black) on pedestal; hand picks burgundy",
+   "source_page": 64
+  },
+  {
+   "id": "S43",
+   "frame_start": 1585,
+   "frame_end_exclusive": 1595,
+   "dur_f": 10,
+   "dur_s": 0.417,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "macro hand rotating burgundy back"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1584- >f1585: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "macro hand rotating burgundy back"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "macro hand rotating burgundy back",
+   "source_page": 64
+  },
+  {
+   "id": "S44",
+   "frame_start": 1595,
+   "frame_end_exclusive": 1615,
+   "dur_f": 20,
+   "dur_s": 0.834,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo"
+   ],
+   "color_clauses": [
+    "extreme close-up burgundy back glass Apple logo + plateau"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1594- >f1595: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "extreme close-up burgundy back glass Apple logo + plateau"
+   ],
+   "study_wording": "extreme close-up burgundy back glass Apple logo + plateau",
+   "source_page": 64
+  },
+  {
+   "id": "S45",
+   "frame_start": 1615,
+   "frame_end_exclusive": 1632,
+   "dur_f": 17,
+   "dur_s": 0.709,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "robotic bend/cable test rig with yellow hazard stripes"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1614- >f1615: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "robotic bend/cable test rig with yellow hazard stripes",
+   "source_page": 64
+  },
+  {
+   "id": "S46",
+   "frame_start": 1632,
+   "frame_end_exclusive": 1650,
+   "dur_f": 18,
+   "dur_s": 0.751,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1631- >f1632: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "rotating water-spray arc rig"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "rotating water-spray arc rig",
+   "source_page": 64
+  },
+  {
+   "id": "S47",
+   "frame_start": 1650,
+   "frame_end_exclusive": 1672,
+   "dur_f": 22,
+   "dur_s": 0.918,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "blue iPhone back sprayed, droplets bead, mist"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1649- >f1650: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "blue iPhone back sprayed, droplets bead, mist",
+   "source_page": 64
+  },
+  {
+   "id": "S48",
+   "frame_start": 1672,
+   "frame_end_exclusive": 1734,
+   "dur_f": 62,
+   "dur_s": 2.586,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ONE LONG SHOT"
+   ],
+   "type_words": [
+    "tiny"
+   ],
+   "color_clauses": [
+    "very dark aerial night: tiny lit figure/headlamp in dark terrain"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1671- >f1672: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "very dark aerial night: tiny lit figure/headlamp in dark terrain"
+   ],
+   "study_wording": "very dark aerial night: tiny lit figure/headlamp in dark terrain (ONE LONG SHOT)",
+   "source_page": 64
+  },
+  {
+   "id": "S49",
+   "frame_start": 1734,
+   "frame_end_exclusive": 1743,
+   "dur_f": 9,
+   "dur_s": 0.375,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1733- >f1734: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "bright high-key lab, fast pan with motion blur, silhouetted person"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "bright high-key lab, fast pan with motion blur, silhouetted person",
+   "source_page": 64
+  },
+  {
+   "id": "S50",
+   "frame_start": 1743,
+   "frame_end_exclusive": 1775,
+   "dur_f": 32,
+   "dur_s": 1.335,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1742- >f1743: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "microscope eyepiece: wireframe blueprint in reticle; measurement reticle with scale + readouts; lens-barrel outline crosses reticle",
+   "source_page": 64
+  },
+  {
+   "id": "S51",
+   "frame_start": 1775,
+   "frame_end_exclusive": 1796,
+   "dur_f": 21,
+   "dur_s": 0.876,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "top"
+   ],
+   "color_clauses": [
+    "top-down macro camera-module assembly: lens barrels + flex on light table"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1774- >f1775: blur- transition cut (metric-flagged))",
+   "effect_clauses": [
+    "top-down macro camera-module assembly: lens barrels + flex on light table"
+   ],
+   "hierarchy_clauses": [
+    "top-down macro camera-module assembly: lens barrels + flex on light table"
+   ],
+   "study_wording": "top-down macro camera-module assembly: lens barrels + flex on light table",
+   "source_page": 64
+  },
+  {
+   "id": "S52",
+   "frame_start": 1796,
+   "frame_end_exclusive": 1838,
+   "dur_f": 42,
+   "dur_s": 1.752,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark glossy burgundy plateau ring with liquid streaks, orbiting"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1795- >f1796: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "dark glossy burgundy plateau ring with liquid streaks, orbiting"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "dark glossy burgundy plateau ring with liquid streaks, orbiting",
+   "source_page": 65
+  },
+  {
+   "id": "S53",
+   "frame_start": 1838,
+   "frame_end_exclusive": 1876,
+   "dur_f": 38,
+   "dur_s": 1.585,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "X-"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1837- >f1838: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "INFERRED) camera-module cross-section: lens elements + aperture-blade assembly travel"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "X-ray CGI (INFERRED) camera-module cross-section: lens elements + aperture-blade assembly travel",
+   "source_page": 65
+  },
+  {
+   "id": "S54",
+   "frame_start": 1876,
+   "frame_end_exclusive": 1913,
+   "dur_f": 37,
+   "dur_s": 1.543,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "white blueprint camera-module wireframe",
+    "drawing fills solid black with slot pattern + tonal flicker f1896-1912"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1875- >f1876: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "whip-pan blur f1877-1887"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "white blueprint camera-module wireframe; whip-pan blur f1877-1887; settles on plateau line-drawing; drawing fills solid black with slot pattern + tonal flicker f1896-1912 (in-shot fill animation, adjudicated)",
+   "source_page": 65
+  },
+  {
+   "id": "S55",
+   "frame_start": 1913,
+   "frame_end_exclusive": 1930,
+   "dur_f": 17,
+   "dur_s": 0.709,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark blue-tinted infinite array of plateau shape receding"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1912- >f1913: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "dark blue-tinted infinite array of plateau shape receding",
+   "source_page": 65
+  },
+  {
+   "id": "S56",
+   "frame_start": 1930,
+   "frame_end_exclusive": 1954,
+   "dur_f": 24,
+   "dur_s": 1.001,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "lab spherical-lens/collimator rig, blue light strobe on/off cycles with flares"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1929- >f1930: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "lab spherical-lens/collimator rig, blue light strobe on/off cycles with flares"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "lab spherical-lens/collimator rig, blue light strobe on/off cycles with flares",
+   "source_page": 65
+  },
+  {
+   "id": "S57",
+   "frame_start": 1954,
+   "frame_end_exclusive": 1990,
+   "dur_f": 36,
+   "dur_s": 1.502,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark CGI",
+    "INFERRED) translucent light-sheet scan sweeping phone/plateau volume"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1953- >f1954: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "dark CGI (INFERRED) translucent light-sheet scan sweeping phone/plateau volume",
+   "source_page": 65
+  },
+  {
+   "id": "S58",
+   "frame_start": 1990,
+   "frame_end_exclusive": 2023,
+   "dur_f": 33,
+   "dur_s": 1.376,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "burgundy plateau macro: aperture iris blades opening/closing"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1989- >f1990: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "burgundy plateau macro: aperture iris blades opening/closing",
+   "source_page": 65
+  },
+  {
+   "id": "S59",
+   "frame_start": 2023,
+   "frame_end_exclusive": 2046,
+   "dur_f": 23,
+   "dur_s": 0.959,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark CGI",
+    "INFERRED) light beam through lens stack onto sensor"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2022- >f2023: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "dark CGI (INFERRED) light beam through lens stack onto sensor",
+   "source_page": 65
+  },
+  {
+   "id": "S60",
+   "frame_start": 2046,
+   "frame_end_exclusive": 2113,
+   "dur_f": 67,
+   "dur_s": 2.794,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "tiny"
+   ],
+   "color_clauses": [
+    "live-action cavern shaft: vertical light beam from above, tiny figure at floor"
+   ],
+   "boundary_class": "match_cut",
+   "boundary_text": "match_cut (MATCH-CUT f2045->f2046: CGI light beam -> live cavern vertical light shaft (geometry-verified at banking; metric MISS candidate confirmed as true cut))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "live-action cavern shaft: vertical light beam from above, tiny figure at floor"
+   ],
+   "study_wording": "live-action cavern shaft: vertical light beam from above, tiny figure at floor",
+   "source_page": 65
+  },
+  {
+   "id": "S61",
+   "frame_start": 2113,
+   "frame_end_exclusive": 2187,
+   "dur_f": 74,
+   "dur_s": 3.086,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ONE SHOT"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "blue misty shaft: caver rappelling on rope with headlamp"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2112- >f2113: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "blue misty shaft: caver rappelling on rope with headlamp (ONE SHOT)",
+   "source_page": 65
+  },
+  {
+   "id": "S62",
+   "frame_start": 2187,
+   "frame_end_exclusive": 2197,
+   "dur_f": 10,
+   "dur_s": 0.417,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "close-up man face upturned, dark with soft light"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2186- >f2187: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "close-up man face upturned, dark with soft light",
+   "source_page": 65
+  },
+  {
+   "id": "S63",
+   "frame_start": 2197,
+   "frame_end_exclusive": 2210,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "over-shoulder gloved hands holding mauve/pink iPhone with plateau, dark rock"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2196- >f2197: hard cut (metric-miss candidate, pixel- verified true cut))",
+   "effect_clauses": [
+    "over-shoulder gloved hands holding mauve/pink iPhone with plateau, dark rock"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "over-shoulder gloved hands holding mauve/pink iPhone with plateau, dark rock",
+   "source_page": 65
+  },
+  {
+   "id": "S64",
+   "frame_start": 2210,
+   "frame_end_exclusive": 2246,
+   "dur_f": 36,
+   "dur_s": 1.502,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "WIDE"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2209- >f2210: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "WIDE cave interior: photographer at floor filming, caver rappelling from above with headlamp; letterboxed",
+   "source_page": 65
+  },
+  {
+   "id": "S65",
+   "frame_start": 2246,
+   "frame_end_exclusive": 2293,
+   "dur_f": 47,
+   "dur_s": 1.96,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2245- >f2246: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "side view caver traversing rope with headlamp against rock wall; letterboxed",
+   "source_page": 65
+  },
+  {
+   "id": "S66",
+   "frame_start": 2293,
+   "frame_end_exclusive": 2350,
+   "dur_f": 57,
+   "dur_s": 2.377,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ONE SHOT"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2292- >f2293: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "close-up gloved hands holding mauve iPhone horizontally filming upward over man's upturned face"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "close-up gloved hands holding mauve iPhone horizontally filming upward over man's upturned face (ONE SHOT)",
+   "source_page": 65
+  },
+  {
+   "id": "S67",
+   "frame_start": 2350,
+   "frame_end_exclusive": 2437,
+   "dur_f": 87,
+   "dur_s": 3.629,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2349- >f2350: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "phone screen close-up: camera app recording rappeller; aperture readout animates f/1.4 -> f/2.0 -> f/2.8 -> f/3.2 -> f/3.5 -> f/4.0 -> f/4.5 -> f/5.6 (in-shot UI animation)",
+   "source_page": 65
+  },
+  {
+   "id": "S68",
+   "frame_start": 2437,
+   "frame_end_exclusive": 2452,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "low-angle rappeller suspended on rope against bright shaft light cut"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "low-angle rappeller suspended on rope against bright shaft light cut (CUT f2436- >f2437: hard cut (metric-flagged))",
+   "source_page": 66
+  },
+  {
+   "id": "S69",
+   "frame_start": 2452,
+   "frame_end_exclusive": 2483,
+   "dur_f": 31,
+   "dur_s": 1.293,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "cave wall with warm lamp glow behind rocks"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2451- >f2452: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "cave wall with warm lamp glow behind rocks"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "cave wall with warm lamp glow behind rocks",
+   "source_page": 66
+  },
+  {
+   "id": "S70",
+   "frame_start": 2483,
+   "frame_end_exclusive": 2511,
+   "dur_f": 28,
+   "dur_s": 1.168,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "blue jacket"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2482- >f2483: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "low-angle caver with headlamp looking up (blue jacket)",
+   "source_page": 66
+  },
+  {
+   "id": "S71",
+   "frame_start": 2511,
+   "frame_end_exclusive": 2545,
+   "dur_f": 34,
+   "dur_s": 1.418,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2510- >f2511: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "wide rocky cliff with figure + headlamp",
+   "source_page": 66
+  },
+  {
+   "id": "S72",
+   "frame_start": 2545,
+   "frame_end_exclusive": 2583,
+   "dur_f": 38,
+   "dur_s": 1.585,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "tiny"
+   ],
+   "color_clauses": [
+    "view from inside dark sea-cave/rock arch out to grey sea, tiny figures on rocks"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2544- >f2545: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "view from inside dark sea-cave/rock arch out to grey sea, tiny figures on rocks"
+   ],
+   "study_wording": "view from inside dark sea-cave/rock arch out to grey sea, tiny figures on rocks",
+   "source_page": 66
+  },
+  {
+   "id": "S73",
+   "frame_start": 2583,
+   "frame_end_exclusive": 2617,
+   "dur_f": 34,
+   "dur_s": 1.418,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2582- >f2583: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "woman in ocean holding iPhone in waterproof housing filming, seastack background",
+    "waves build, splash close-up f2614-2616"
+   ],
+   "hierarchy_clauses": [
+    "woman in ocean holding iPhone in waterproof housing filming, seastack background"
+   ],
+   "study_wording": "woman in ocean holding iPhone in waterproof housing filming, seastack background; waves build, splash close-up f2614-2616",
+   "source_page": 66
+  },
+  {
+   "id": "S74",
+   "frame_start": 2617,
+   "frame_end_exclusive": 2636,
+   "dur_f": 19,
+   "dur_s": 0.792,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "UNDERWATER"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2616- >f2617: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "UNDERWATER: person holding rig, bubbles"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "UNDERWATER: person holding rig, bubbles; churn f2632-2635 (in-shot)",
+   "source_page": 66
+  },
+  {
+   "id": "S75",
+   "frame_start": 2636,
+   "frame_end_exclusive": 2653,
+   "dur_f": 17,
+   "dur_s": 0.709,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2635- >f2636: hard cut (precision-checked at banking))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "triple cam, Apple logo) emerging from water, water streaming off"
+   ],
+   "study_wording": "iPhone back (triple cam, Apple logo) emerging from water, water streaming off",
+   "source_page": 66
+  },
+  {
+   "id": "S76",
+   "frame_start": 2653,
+   "frame_end_exclusive": 2712,
+   "dur_f": 59,
+   "dur_s": 2.461,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ONE SHOT"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2652- >f2653: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "surfer riding wave, long tracking shot along cliff coastline incl. wipeout"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "surfer riding wave, long tracking shot along cliff coastline incl. wipeout (ONE SHOT)",
+   "source_page": 66
+  },
+  {
+   "id": "S77",
+   "frame_start": 2712,
+   "frame_end_exclusive": 2719,
+   "dur_f": 7,
+   "dur_s": 0.292,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2711- >f2712: hard cut (precision-checked at banking))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "vertical 9:16 inset phone-capture: wave lip curling",
+   "source_page": 66
+  },
+  {
+   "id": "S78",
+   "frame_start": 2719,
+   "frame_end_exclusive": 2731,
+   "dur_f": 12,
+   "dur_s": 0.501,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2718- >f2719: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "surfer deep in barrel, sunny seastack background"
+   ],
+   "study_wording": "surfer deep in barrel, sunny seastack background",
+   "source_page": 66
+  },
+  {
+   "id": "S79",
+   "frame_start": 2731,
+   "frame_end_exclusive": 2747,
+   "dur_f": 16,
+   "dur_s": 0.667,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2730- >f2731: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "surfer riding through whitewater spray",
+   "source_page": 66
+  },
+  {
+   "id": "S80",
+   "frame_start": 2747,
+   "frame_end_exclusive": 2763,
+   "dur_f": 16,
+   "dur_s": 0.667,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "BLACK"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "macro BLACK iPhone camera plateau on gimbal rig"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2746- >f2747: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "macro BLACK iPhone camera plateau on gimbal rig",
+   "source_page": 66
+  },
+  {
+   "id": "S81",
+   "frame_start": 2763,
+   "frame_end_exclusive": 2822,
+   "dur_f": 59,
+   "dur_s": 2.461,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "REC",
+    "ONE SHOT"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "man filming rock spire with black iPhone on mini-tripod, taps screen"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2762- >f2763: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "in-shot UI: REC indicator, rack-focus pull visible on phone screen ~f2799-2813"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "man filming rock spire with black iPhone on mini-tripod, taps screen; in-shot UI: REC indicator, rack-focus pull visible on phone screen ~f2799-2813 (ONE SHOT)",
+   "source_page": 66
+  },
+  {
+   "id": "S82",
+   "frame_start": 2822,
+   "frame_end_exclusive": 2871,
+   "dur_f": 49,
+   "dur_s": 2.044,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "TIMELAPSE",
+    "ONE"
+   ],
+   "type_words": [
+    "tiny"
+   ],
+   "color_clauses": [
+    "TIMELAPSE rock spire day-to-night: clouds racing, figure walks in-shot ~f2835-2841, light fades to near-black with tiny lamp"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2821- >f2822: hard cut (precision-checked at banking))",
+   "effect_clauses": [
+    "TIMELAPSE rock spire day-to-night: clouds racing, figure walks in-shot ~f2835-2841, light fades to near-black with tiny lamp"
+   ],
+   "hierarchy_clauses": [
+    "TIMELAPSE rock spire day-to-night: clouds racing, figure walks in-shot ~f2835-2841, light fades to near-black with tiny lamp"
+   ],
+   "study_wording": "TIMELAPSE rock spire day-to-night: clouds racing, figure walks in-shot ~f2835-2841, light fades to near-black with tiny lamp (ONE timelapse shot, grade in-shot)",
+   "source_page": 66
+  },
+  {
+   "id": "S83",
+   "frame_start": 2871,
+   "frame_end_exclusive": 2894,
+   "dur_f": 23,
+   "dur_s": 0.959,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2870- >f2871: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "golden-hour beach: three wetsuit surfers silhouetted walking out of surf, seastack, slow-mo",
+   "source_page": 66
+  },
+  {
+   "id": "S84",
+   "frame_start": 2894,
+   "frame_end_exclusive": 2929,
+   "dur_f": 35,
+   "dur_s": 1.46,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ONE"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2893- >f2894: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "woman in wetsuit on beach reviewing iPhone, surfer with board behind (ONE shot)",
+   "source_page": 66
+  },
+  {
+   "id": "S85",
+   "frame_start": 2929,
+   "frame_end_exclusive": 2949,
+   "dur_f": 20,
+   "dur_s": 0.834,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2928- >f2929: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "close-up hands holding iPhone: Photos/edit UI with timeline, finger scrubs surfer clip"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "close-up hands holding iPhone: Photos/edit UI with timeline, finger scrubs surfer clip",
+   "source_page": 66
+  },
+  {
+   "id": "S86",
+   "frame_start": 2949,
+   "frame_end_exclusive": 2986,
+   "dur_f": 37,
+   "dur_s": 1.543,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "CINEMATIC"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2948- >f2949: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "phone-screen CINEMATIC edit view with focus brackets + timeline; rack-focus between subjects",
+   "source_page": 66
+  },
+  {
+   "id": "S87",
+   "frame_start": 2986,
+   "frame_end_exclusive": 3024,
+   "dur_f": 38,
+   "dur_s": 1.585,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "foreground"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f2985- >f2986: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "fullscreen surfing clip: focus on foreground man, shifts to background woman f2999-3000"
+   ],
+   "study_wording": "fullscreen surfing clip: focus on foreground man, shifts to background woman f2999-3000 (in-shot rack)",
+   "source_page": 67
+  },
+  {
+   "id": "S88",
+   "frame_start": 3024,
+   "frame_end_exclusive": 3040,
+   "dur_f": 16,
+   "dur_s": 0.667,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark cavern light shaft + headlamp caver"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3023- >f3024: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "dark cavern light shaft + headlamp caver",
+   "source_page": 67
+  },
+  {
+   "id": "S89",
+   "frame_start": 3040,
+   "frame_end_exclusive": 3093,
+   "dur_f": 53,
+   "dur_s": 2.211,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "STANDARD",
+    "PALETTE/TEXTURE"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3039- >f3040: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "hand holds iPhone: Photographic Styles UI, headlamp portrait"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "hand holds iPhone: Photographic Styles UI, headlamp portrait; STANDARD swatches, PALETTE/TEXTURE tabs",
+   "source_page": 67
+  },
+  {
+   "id": "S90",
+   "frame_start": 3093,
+   "frame_end_exclusive": 3150,
+   "dur_f": 57,
+   "dur_s": 2.377,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "STYLES"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3092- >f3093: hard cut (metric-miss candidate, pixel- verified true cut))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "phone-screen vertical STYLES editor, headlamp portrait; intensity 100->86",
+   "source_page": 67
+  },
+  {
+   "id": "S91",
+   "frame_start": 3150,
+   "frame_end_exclusive": 3167,
+   "dur_f": 17,
+   "dur_s": 0.709,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3149- >f3150: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "styled portrait: male caver with headlamp",
+   "source_page": 67
+  },
+  {
+   "id": "S92",
+   "frame_start": 3167,
+   "frame_end_exclusive": 3179,
+   "dur_f": 12,
+   "dur_s": 0.501,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3166- >f3167: hard cut (metric-miss candidate, pixel- verified true cut))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "styled portrait: female caver",
+   "source_page": 67
+  },
+  {
+   "id": "S93",
+   "frame_start": 3179,
+   "frame_end_exclusive": 3203,
+   "dur_f": 24,
+   "dur_s": 1.001,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ONE"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3178- >f3179: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "dusk beach rocks, distant figures; lone surfer silhouette walks (ONE shot)",
+   "source_page": 67
+  },
+  {
+   "id": "S94",
+   "frame_start": 3203,
+   "frame_end_exclusive": 3210,
+   "dur_f": 7,
+   "dur_s": 0.292,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3202- >f3203: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "portrait: woman surfer at dusk",
+   "source_page": 67
+  },
+  {
+   "id": "S95",
+   "frame_start": 3210,
+   "frame_end_exclusive": 3219,
+   "dur_f": 9,
+   "dur_s": 0.375,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3209- >f3210: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "portrait: man surfer at dusk",
+   "source_page": 67
+  },
+  {
+   "id": "S96",
+   "frame_start": 3219,
+   "frame_end_exclusive": 3242,
+   "dur_f": 23,
+   "dur_s": 0.959,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "man in mountains at dusk catches drone with light, tripod"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3218- >f3219: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "man in mountains at dusk catches drone with light, tripod",
+   "source_page": 67
+  },
+  {
+   "id": "S97",
+   "frame_start": 3242,
+   "frame_end_exclusive": 3283,
+   "dur_f": 41,
+   "dur_s": 1.71,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3241- >f3242: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "night landscape: moon + rock pinnacle silhouette, static"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "night landscape: moon + rock pinnacle silhouette, static (night- mode long)",
+   "source_page": 67
+  },
+  {
+   "id": "S98",
+   "frame_start": 3283,
+   "frame_end_exclusive": 3310,
+   "dur_f": 27,
+   "dur_s": 1.126,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ONE"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "close-up man in dark with iPhone on mini tripod filming night"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3282- >f3283: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "close-up man in dark with iPhone on mini tripod filming night (ONE shot)",
+   "source_page": 67
+  },
+  {
+   "id": "S99",
+   "frame_start": 3310,
+   "frame_end_exclusive": 3349,
+   "dur_f": 39,
+   "dur_s": 1.627,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3309- >f3310: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "hand taps camera UI on night scene",
+   "source_page": 67
+  },
+  {
+   "id": "S100",
+   "frame_start": 3349,
+   "frame_end_exclusive": 3377,
+   "dur_f": 28,
+   "dur_s": 1.168,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "WHITE BALANCE"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "fullscreen phone UI: WHITE BALANCE panel, night landscape behind"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3348- >f3349: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "fullscreen phone UI: WHITE BALANCE panel, night landscape behind",
+   "source_page": 67
+  },
+  {
+   "id": "S101",
+   "frame_start": 3377,
+   "frame_end_exclusive": 3413,
+   "dur_f": 36,
+   "dur_s": 1.502,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ONE"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "close-up man face with iPhone camera module, dark"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "close-up man face with iPhone camera module, dark (ONE shot) cut (CUT f3376- >f3377: hard cut (metric-flagged))",
+   "source_page": 67
+  },
+  {
+   "id": "S102",
+   "frame_start": 3413,
+   "frame_end_exclusive": 3461,
+   "dur_f": 48,
+   "dur_s": 2.002,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ONE"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "Milky Way over rock pinnacle with light-painting ring, long- exposure result"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3412- >f3413: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "Milky Way over rock pinnacle with light-painting ring, long- exposure result (ONE shot)",
+   "source_page": 67
+  },
+  {
+   "id": "S103",
+   "frame_start": 3461,
+   "frame_end_exclusive": 3483,
+   "dur_f": 22,
+   "dur_s": 0.918,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "pink/rose iPhone back close-up, man face behind"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3460- >f3461: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "pink/rose iPhone back close-up, man face behind; in-shot rack focus face->phone",
+   "source_page": 67
+  },
+  {
+   "id": "S104",
+   "frame_start": 3483,
+   "frame_end_exclusive": 3513,
+   "dur_f": 30,
+   "dur_s": 1.251,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark Milky Way long-exposure build-up timelapse"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3482- >f3483: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "dark Milky Way long-exposure build-up timelapse"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "dark Milky Way long-exposure build-up timelapse",
+   "source_page": 67
+  },
+  {
+   "id": "S105",
+   "frame_start": 3513,
+   "frame_end_exclusive": 3540,
+   "dur_f": 27,
+   "dur_s": 1.126,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3512- : hard cut c-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "bright sun surfer on wave >f3513 (metri",
+   "source_page": 67
+  },
+  {
+   "id": "S106",
+   "frame_start": 3540,
+   "frame_end_exclusive": 3555,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3539- >f3540: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "person in water holding iPhone in waterproof housing against wave"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "person in water holding iPhone in waterproof housing against wave",
+   "source_page": 68
+  },
+  {
+   "id": "S107",
+   "frame_start": 3555,
+   "frame_end_exclusive": 3573,
+   "dur_f": 18,
+   "dur_s": 0.751,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "lab/microscope camera-module mechanics, grey-blue"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3554- >f3555: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "lab/microscope camera-module mechanics, grey-blue",
+   "source_page": 68
+  },
+  {
+   "id": "S108",
+   "frame_start": 3573,
+   "frame_end_exclusive": 3586,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark cavern headlamp shafts"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3572- >f3573: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "dark cavern headlamp shafts",
+   "source_page": 68
+  },
+  {
+   "id": "S109",
+   "frame_start": 3586,
+   "frame_end_exclusive": 3601,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "extreme close-up pink iPhone camera lens macro"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3585- >f3586: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme close-up pink iPhone camera lens macro",
+   "source_page": 68
+  },
+  {
+   "id": "S110",
+   "frame_start": 3601,
+   "frame_end_exclusive": 3609,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3600- >f3601: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "Milky Way over mountains astro",
+   "source_page": 68
+  },
+  {
+   "id": "S111",
+   "frame_start": 3609,
+   "frame_end_exclusive": 3624,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3608- >f3609: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "vertical-format Milky Way, letterboxed",
+   "source_page": 68
+  },
+  {
+   "id": "S112",
+   "frame_start": 3624,
+   "frame_end_exclusive": 3640,
+   "dur_f": 16,
+   "dur_s": 0.667,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark mountain silhouette, man with phone, wide"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3623- >f3624: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "dark mountain silhouette, man with phone, wide",
+   "source_page": 68
+  },
+  {
+   "id": "S113",
+   "frame_start": 3640,
+   "frame_end_exclusive": 3654,
+   "dur_f": 14,
+   "dur_s": 0.584,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "pink iPhone camera module close-up pan"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3639- >f3640: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "pink iPhone camera module close-up pan"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "pink iPhone camera module close-up pan",
+   "source_page": 68
+  },
+  {
+   "id": "S114",
+   "frame_start": 3654,
+   "frame_end_exclusive": 3669,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3653- >f3654: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "night rocks backlit",
+   "source_page": 68
+  },
+  {
+   "id": "S115",
+   "frame_start": 3669,
+   "frame_end_exclusive": 3697,
+   "dur_f": 28,
+   "dur_s": 1.168,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "camera module internals close-up, dimming to black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3668- >f3669: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "camera module internals close-up, dimming to black",
+   "source_page": 68
+  },
+  {
+   "id": "S116",
+   "frame_start": 3697,
+   "frame_end_exclusive": 3698,
+   "dur_f": 1,
+   "dur_s": 0.042,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "full black frame"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3696- >f3697: single- frame BLACK BEAT banked as own shot per corpus single-frame taxonomy (iphone- 17e precedent))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "full black frame",
+   "source_page": 68
+  },
+  {
+   "id": "S117",
+   "frame_start": 3698,
+   "frame_end_exclusive": 3724,
+   "dur_f": 26,
+   "dur_s": 1.084,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "exploded teardown layout of components on white"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3697- >f3698: hard cut from black beat (metric-flagged))",
+   "effect_clauses": [
+    "exploded teardown layout of components on white"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "exploded teardown layout of components on white",
+   "source_page": 68
+  },
+  {
+   "id": "S118",
+   "frame_start": 3724,
+   "frame_end_exclusive": 3757,
+   "dur_f": 33,
+   "dur_s": 1.376,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "3D exploded floating components on dark"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3723- >f3724: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "3D exploded floating components on dark"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "3D exploded floating components on dark",
+   "source_page": 68
+  },
+  {
+   "id": "S119",
+   "frame_start": 3757,
+   "frame_end_exclusive": 3777,
+   "dur_f": 20,
+   "dur_s": 0.834,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3756- >f3757: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "overhead teardown assembling"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "overhead teardown assembling",
+   "source_page": 68
+  },
+  {
+   "id": "S120",
+   "frame_start": 3777,
+   "frame_end_exclusive": 3819,
+   "dur_f": 42,
+   "dur_s": 1.752,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "A20 PRO"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3776- >f3777: hard cut (metric-flagged))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "A20 PRO chip close-up macro, markings readable",
+   "source_page": 68
+  },
+  {
+   "id": "S121",
+   "frame_start": 3819,
+   "frame_end_exclusive": 3881,
+   "dur_f": 62,
+   "dur_s": 2.586,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3818- >f3819: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "overhead chassis + battery floating assembly"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "overhead chassis + battery floating assembly",
+   "source_page": 68
+  },
+  {
+   "id": "S122",
+   "frame_start": 3881,
+   "frame_end_exclusive": 3934,
+   "dur_f": 53,
+   "dur_s": 2.211,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3880- >f3881: hard cut (metric-flagged))",
+   "effect_clauses": [
+    "camera lens-array module close-up, barrels floating, aperture blades"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "camera lens-array module close-up, barrels floating, aperture blades",
+   "source_page": 68
+  },
+  {
+   "id": "S123",
+   "frame_start": 3934,
+   "frame_end_exclusive": 4031,
+   "dur_f": 97,
+   "dur_s": 4.046,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "assembled pink iPhone slow rotation in dark office/lab"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f3933- 4: hard cut ic-flagged))",
+   "effect_clauses": [
+    "assembled pink iPhone slow rotation in dark office/lab"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "assembled pink iPhone slow rotation in dark office/lab; screen wakes f3973-3984 showing lock screen 9:41 + date >f393 (metr",
+   "source_page": 68
+  },
+  {
+   "id": "S124",
+   "frame_start": 4031,
+   "frame_end_exclusive": 4039,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "WHITE"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "assembled iPhone rotation, WHITE color variant"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (COLOR SWAP f4030->f4031: instant pink- >white swap, same pose (pixel- verified at banking; metric- miss candidate confirmed true cut))",
+   "effect_clauses": [
+    "assembled iPhone rotation, WHITE color variant"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "assembled iPhone rotation, WHITE color variant (same geometry/pose as previous shot)",
+   "source_page": 69
+  },
+  {
+   "id": "S125",
+   "frame_start": 4039,
+   "frame_end_exclusive": 4047,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "BLACK"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "assembled iPhone rotation, BLACK color variant"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (COLOR SWAP f4038->f4039: instant white- >black swap, same pose (pixel- verified))",
+   "effect_clauses": [
+    "assembled iPhone rotation, BLACK color variant"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "assembled iPhone rotation, BLACK color variant",
+   "source_page": 69
+  },
+  {
+   "id": "S126",
+   "frame_start": 4047,
+   "frame_end_exclusive": 4055,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "BLUE"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "assembled iPhone rotation, BLUE color variant"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (COLOR SWAP f4046->f4047: instant black- >blue swap, same pose (pixel- verified; metric- miss candidate confirmed true cut))",
+   "effect_clauses": [
+    "assembled iPhone rotation, BLUE color variant"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "assembled iPhone rotation, BLUE color variant",
+   "source_page": 69
+  },
+  {
+   "id": "S127",
+   "frame_start": 4055,
+   "frame_end_exclusive": 4077,
+   "dur_f": 22,
+   "dur_s": 0.918,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "PINK"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "assembled iPhone rotation, PINK color variant"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (COLOR SWAP f4054->f4055: instant blue->pink swap, same pose (pixel-verified; metric-miss candidate confirmed true cut))",
+   "effect_clauses": [
+    "assembled iPhone rotation, PINK color variant"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "assembled iPhone rotation, PINK color variant",
+   "source_page": 69
+  },
+  {
+   "id": "S128",
+   "frame_start": 4077,
+   "frame_end_exclusive": 4134,
+   "dur_f": 57,
+   "dur_s": 2.377,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "iPhone 18 Pro"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "END CARD"
+   ],
+   "type_words": [
+    "centered",
+    "end card"
+   ],
+   "color_clauses": [
+    "END CARD: 'iPhone 18 Pro' centered on black with two-line disclaimer"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f4076- >f4077: hard cut to end card (metric-flagged))",
+   "effect_clauses": [
+    "static hold to film end f4133"
+   ],
+   "hierarchy_clauses": [
+    "END CARD: 'iPhone 18 Pro' centered on black with two-line disclaimer"
+   ],
+   "study_wording": "END CARD: 'iPhone 18 Pro' centered on black with two-line disclaimer; static hold to film end f4133",
+   "source_page": 69
+  }
+ ]
+}

@@ -1,0 +1,1631 @@
+{
+ "film": "Mac Studio",
+ "folder": "07-mac-studio",
+ "timebase_fps": "24000/1001",
+ "note": "Mechanically parsed from the study chronological shot table. Strings and clauses are the study's words. Tags are the study's, unchanged; null means the row has no tag. Colour is words only, no hex. NOT_RECORDED where the study says UNKNOWN. Frame bases: see style/reconciliation.md row 7.",
+ "chapter_strings": [
+  "Mac Studio",
+  "Upbeat electronic music",
+  "Wow",
+  "Whoa",
+  "M5 MAX",
+  "AN AI POWERHOUSE",
+  "18-CORE CPU",
+  "UP TO 40 CORE GPU",
+  "NEURAL ACCELERATORS",
+  "UP TO 614 GB/S UNIFIED MEMORY BANDWIDTH",
+  "OUR MOST POWERFUL ... CHIP",
+  "FOR AI AND EVERYTHING ELSE",
+  "UP TO 36 CORE CPU",
+  "80 CORE GPU",
+  "1.2 TB/S UNIFIED MEMORY BANDWIDTH",
+  "RUN TRILLION PARAMETER FRONTIER MODELS LOCALLY",
+  "ALL THE PORTS",
+  "4x THUNDERBOLT 5, USB-C, USB-A, HDMI, SDXC & 10G ETHERNET.",
+  "2X FASTER SSD.",
+  "THE NEW MAC STUDIO. WALL TO WALL POWER.",
+  "AI powerhouse",
+  "TRILLION PARAMETER ... LOCALLY",
+  "WALL TO WALL POWER",
+  "THE",
+  "THE what?",
+  "WITH",
+  "614 GB/S",
+  "CODE",
+  "AND",
+  "NOW",
+  "36 CORE CPU",
+  "UP",
+  "TO",
+  "1.2 TB/S",
+  "PROMPT",
+  "RENDER",
+  "wakes",
+  "ONE MORE TIME",
+  "Save Image",
+  "3840x3840",
+  "Up to 2x faster SSD as compared to previous generation Mac Studio",
+  "MORE",
+  "hidden cut",
+  "AND NOW WITH ...",
+  "WITH NEURAL ACCELERATORS",
+  "TRAIN",
+  "EDIT",
+  "FOR AI",
+  "AND EVERYTHING",
+  "ELSE",
+  "EXPORT/IMPORT",
+  "wow"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "frame_start": 1,
+   "frame_end_exclusive": 33,
+   "dur_f": 32,
+   "dur_s": 1.335,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo"
+   ],
+   "color_clauses": [
+    "chrome Apple-logo outline rotating in 3D on black, reflective bevel catching light"
+   ],
+   "boundary_class": "film_start",
+   "boundary_text": "film_start",
+   "effect_clauses": [
+    "chrome Apple-logo outline rotating in 3D on black, reflective bevel catching light"
+   ],
+   "hierarchy_clauses": [
+    "chrome Apple-logo outline rotating in 3D on black, reflective bevel catching light"
+   ],
+   "study_wording": "chrome Apple-logo outline rotating in 3D on black, reflective bevel catching light",
+   "source_page": 56
+  },
+  {
+   "id": "S2",
+   "frame_start": 33,
+   "frame_end_exclusive": 51,
+   "dur_f": 18,
+   "dur_s": 0.751,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "I/O",
+    "USB-C"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "extreme macro of the Mac Studio rear I/O panel on black: perforated grille texture, Thunderbolt/USB-C ports visible"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f32->f33: hard cut from logo rotation to Mac Studio rear-panel macro (pairdiff spike))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme macro of the Mac Studio rear I/O panel on black: perforated grille texture, Thunderbolt/USB-C ports visible",
+   "source_page": 51
+  },
+  {
+   "id": "S3",
+   "frame_start": 51,
+   "frame_end_exclusive": 66,
+   "dur_f": 15,
+   "dur_s": 0.626,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "THE"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "centered",
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey 3D-gradient type 'THE' centered on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f50->f51: hard cut to type card 'THE')",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey 3D-gradient type 'THE' centered on black"
+   ],
+   "study_wording": "giant white/grey 3D-gradient type 'THE' centered on black",
+   "source_page": 51
+  },
+  {
+   "id": "S4",
+   "frame_start": 66,
+   "frame_end_exclusive": 78,
+   "dur_f": 12,
+   "dur_s": 0.501,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Mac Studio"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "extreme macro of the Mac Studio underside: embossed 'Mac Studio' lettering on the aluminium base, raking light"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f65->f66: hard cut to underside emboss macro)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme macro of the Mac Studio underside: embossed 'Mac Studio' lettering on the aluminium base, raking light",
+   "source_page": 51
+  },
+  {
+   "id": "S5",
+   "frame_start": 78,
+   "frame_end_exclusive": 79,
+   "dur_f": 1,
+   "dur_s": 0.042,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Mac Studio"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'Mac Studio' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f77->f78: hard cut from underside emboss to type card 'Mac Studio' (sequence is type card f78 / emboss flash f79 / type card f80+, NOT an entrance animation))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'Mac Studio' on black"
+   ],
+   "study_wording": "giant white/grey type 'Mac Studio' on black (first frame of the card)",
+   "source_page": 51
+  },
+  {
+   "id": "S6",
+   "frame_start": 79,
+   "frame_end_exclusive": 80,
+   "dur_f": 1,
+   "dur_s": 0.042,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Mac Studio"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "identical shot content as S4 [66,78)): embossed 'Mac Studio' lettering on the aluminium base"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f78->f79: single- frame flash insert - full-frame return to the previous underside-emboss shot content between type-card frames; banked as its own shot per corpus single-frame taxonomy (iphone-17e black-beat precedent: 1-frame dips are shots))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "underside emboss macro (identical shot content as S4 [66,78)): embossed 'Mac Studio' lettering on the aluminium base",
+   "source_page": 51
+  },
+  {
+   "id": "S7",
+   "frame_start": 80,
+   "frame_end_exclusive": 88,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Mac Studio"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'Mac Studio' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f79->f80: hard cut back to the 'Mac Studio' type card, which then holds to f87)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'Mac Studio' on black"
+   ],
+   "study_wording": "giant white/grey type 'Mac Studio' on black",
+   "source_page": 51
+  },
+  {
+   "id": "S8",
+   "frame_start": 88,
+   "frame_end_exclusive": 119,
+   "dur_f": 31,
+   "dur_s": 1.293,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "AN AI POWERHOUSE"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'AN AI POWERHOUSE' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f87->f88: hard cut to type card 'AN AI POWERHOUSE')",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'AN AI POWERHOUSE' on black"
+   ],
+   "study_wording": "giant white/grey type 'AN AI POWERHOUSE' on black",
+   "source_page": 51
+  },
+  {
+   "id": "S9",
+   "frame_start": 119,
+   "frame_end_exclusive": 130,
+   "dur_f": 11,
+   "dur_s": 0.459,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "WITH"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'WITH' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f118->f119: hard cut to type card 'WITH')",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'WITH' on black"
+   ],
+   "study_wording": "giant white/grey type 'WITH' on black",
+   "source_page": 51
+  },
+  {
+   "id": "S10",
+   "frame_start": 130,
+   "frame_end_exclusive": 141,
+   "dur_f": 11,
+   "dur_s": 0.459,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "M5 MAX"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'M5 MAX' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f129->f130: hard cut to type card 'M5 MAX')",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'M5 MAX' on black"
+   ],
+   "study_wording": "giant white/grey type 'M5 MAX' on black",
+   "source_page": 51
+  },
+  {
+   "id": "S11",
+   "frame_start": 141,
+   "frame_end_exclusive": 190,
+   "dur_f": 49,
+   "dur_s": 2.044,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "M5"
+   ],
+   "type_words": [
+    "centered"
+   ],
+   "color_clauses": [
+    "M5 Max chip card: black field with a glowing 3D M5 Max die package render centered, animated rim light"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f140->f141: type morphs into the M5 Max chip card (banked as boundary at 141 per the first viewing pass; morph character noted))",
+   "effect_clauses": [
+    "M5 Max chip card: black field with a glowing 3D M5 Max die package render centered, animated rim light"
+   ],
+   "hierarchy_clauses": [
+    "M5 Max chip card: black field with a glowing 3D M5 Max die package render centered, animated rim light"
+   ],
+   "study_wording": "M5 Max chip card: black field with a glowing 3D M5 Max die package render centered, animated rim light",
+   "source_page": 51
+  },
+  {
+   "id": "S12",
+   "frame_start": 190,
+   "frame_end_exclusive": 242,
+   "dur_f": 52,
+   "dur_s": 2.169,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "18-CORE CPU"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "M5"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f189->f190: hard cut to '18-CORE CPU' lockup)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "type lockup '18-CORE CPU' over/around the M5 Max die; silicon die floorplan macro (functional blocks visible)",
+   "source_page": 51
+  },
+  {
+   "id": "S13",
+   "frame_start": 242,
+   "frame_end_exclusive": 273,
+   "dur_f": 31,
+   "dur_s": 1.293,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "UP TO 40 CORE GPU"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "type lockup 'UP TO 40 CORE GPU' on black/dark field"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f241->f242: hard cut to 'UP TO 40 CORE GPU' lockup)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "type lockup 'UP TO 40 CORE GPU' on black/dark field",
+   "source_page": 51
+  },
+  {
+   "id": "S14",
+   "frame_start": 273,
+   "frame_end_exclusive": 281,
+   "dur_f": 8,
+   "dur_s": 0.334,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "WITH"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'WITH' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f272->f273: hard cut to type card 'WITH')",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'WITH' on black"
+   ],
+   "study_wording": "giant white/grey type 'WITH' on black",
+   "source_page": 52
+  },
+  {
+   "id": "S15",
+   "frame_start": 281,
+   "frame_end_exclusive": 309,
+   "dur_f": 28,
+   "dur_s": 1.168,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "NEURAL ACCELERATORS"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'NEURAL ACCELERATORS' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f280->f281: hard cut to type card 'NEURAL ACCELERATORS')",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'NEURAL ACCELERATORS' on black"
+   ],
+   "study_wording": "giant white/grey type 'NEURAL ACCELERATORS' on black",
+   "source_page": 52
+  },
+  {
+   "id": "S16",
+   "frame_start": 309,
+   "frame_end_exclusive": 388,
+   "dur_f": 79,
+   "dur_s": 3.295,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "INFERRED CGI"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "INFERRED CGI): streaking light rails and particle streaks rush past camera in a dark void, purple/white palette"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f308->f309: hard cut into warp-tunnel flythrough (tunnel interior motion f326- 341 and a dim beat ~f356 account for elevated in-shot diffs))",
+   "effect_clauses": [
+    "INFERRED CGI): streaking light rails and particle streaks rush past camera in a dark void, purple/white palette"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "CGI warp tunnel (INFERRED CGI): streaking light rails and particle streaks rush past camera in a dark void, purple/white palette",
+   "source_page": 52
+  },
+  {
+   "id": "S17",
+   "frame_start": 388,
+   "frame_end_exclusive": 444,
+   "dur_f": 56,
+   "dur_s": 2.336,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "UP TO 614 GB/S UNIFIED MEMORY BANDWIDTH",
+    "CODE"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "INTO"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "dark field of circular perforated holes",
+    "camera pushes INTO one hole (~f431-434) revealing a 3D 'CODE' sculpture in purple chrome filling the frame"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f387->f388: hard cut to 'UP TO 614 GB/S UNIFIED MEMORY BANDWIDTH' lockup over perforated-hole field)",
+   "effect_clauses": [
+    "camera pushes INTO one hole (~f431-434) revealing a 3D 'CODE' sculpture in purple chrome filling the frame"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "type lockup 'UP TO 614 GB/S UNIFIED MEMORY BANDWIDTH'; dark field of circular perforated holes; camera pushes INTO one hole (~f431-434) revealing a 3D 'CODE' sculpture in purple chrome filling the frame",
+   "source_page": 52
+  },
+  {
+   "id": "S18",
+   "frame_start": 444,
+   "frame_end_exclusive": 509,
+   "dur_f": 65,
+   "dur_s": 2.711,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "(0_0)"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "ASCII-"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "INFERRED screen capture): a dark code editor types SwiftUI code character-by-character",
+    "a purple ASCII-art face '(0_0)' builds in the editor (~f497-508"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f443->f444: hard cut from 3D 'CODE' sculpture to code-editor scene (verified by f443/f444 side-by-side crop: sculpture vs editor UI; pairdiff 34.5))",
+   "effect_clauses": [
+    "INFERRED screen capture): a dark code editor types SwiftUI code character-by-character",
+    "a purple ASCII-art face '(0_0)' builds in the editor (~f497-508"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "screen-recording-style scene (INFERRED screen capture): a dark code editor types SwiftUI code character-by-character (f444-496); a purple ASCII-art face '(0_0)' builds in the editor (~f497-508)",
+   "source_page": 52
+  },
+  {
+   "id": "S19",
+   "frame_start": 509,
+   "frame_end_exclusive": 520,
+   "dur_f": 11,
+   "dur_s": 0.459,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "TRAIN"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant purple-chrome 3D type 'TRAIN' on black, glossy gradient bevel"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f508->f509: hard cut to 3D 'TRAIN' sculpture)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant purple-chrome 3D type 'TRAIN' on black, glossy gradient bevel"
+   ],
+   "study_wording": "giant purple-chrome 3D type 'TRAIN' on black, glossy gradient bevel",
+   "source_page": 52
+  },
+  {
+   "id": "S20",
+   "frame_start": 520,
+   "frame_end_exclusive": 552,
+   "dur_f": 32,
+   "dur_s": 1.335,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Save Image",
+    "3840x3840",
+    "DESKTOP/ROBOTAI/RENDER/Head..."
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "LATENT",
+    "SEED",
+    "CONTROL AFTER GENERATION",
+    "STEPS",
+    "CFG",
+    "IMAGE"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "INFERRED): a dark node-based AI image-generation editor"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f519->f520: hard cut from 'TRAIN' to node-editor UI (verified: f516-519 identical TRAIN frames, f520 node panel dominant; entrance settles ~f521, pairdiff 35.0))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "screen-recording-style scene (INFERRED): a dark node-based AI image-generation editor (ComfyUI- style, INFERRED - not named on screen): 'Save Image' node panel with fields model/positive/negative/LATENT, SEED, CONTROL AFTER GENERATION, STEPS, CFG, '3840x3840', output path 'DESKTOP/ROBOTAI/RENDER/Head...', IMAGE output",
+   "source_page": 52
+  },
+  {
+   "id": "S21",
+   "frame_start": 552,
+   "frame_end_exclusive": 569,
+   "dur_f": 17,
+   "dur_s": 0.709,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "EDIT"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant purple-chrome 3D type 'EDIT' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f551->f552: hard cut to 3D 'EDIT' sculpture (f552- >f553 brightness change is a light sweep on the same word, verified by crop - NOT a boundary at 553))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant purple-chrome 3D type 'EDIT' on black"
+   ],
+   "study_wording": "giant purple-chrome 3D type 'EDIT' on black",
+   "source_page": 52
+  },
+  {
+   "id": "S22",
+   "frame_start": 569,
+   "frame_end_exclusive": 604,
+   "dur_f": 35,
+   "dur_s": 1.46,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "NLE"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "INFERRED): a dark NLE timeline"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f568->f569: hard cut to video-editing timeline UI)",
+   "effect_clauses": [
+    "Final-Cut-Pro-style magnetic timeline, INFERRED - not named on screen): clip lanes, playhead, clips snapping/rearranging"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "screen-recording-style scene (INFERRED): a dark NLE timeline (Final-Cut-Pro-style magnetic timeline, INFERRED - not named on screen): clip lanes, playhead, clips snapping/rearranging",
+   "source_page": 52
+  },
+  {
+   "id": "S23",
+   "frame_start": 604,
+   "frame_end_exclusive": 611,
+   "dur_f": 7,
+   "dur_s": 0.292,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "AND"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'AND' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f603->f604: hard cut to type card 'AND')",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'AND' on black"
+   ],
+   "study_wording": "giant white/grey type 'AND' on black",
+   "source_page": 52
+  },
+  {
+   "id": "S24",
+   "frame_start": 611,
+   "frame_end_exclusive": 618,
+   "dur_f": 7,
+   "dur_s": 0.292,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "NOW"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'NOW' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f610->f611: hard cut 'AND'->'NOW' (same-style type swap; pairdiff 46.5 - flagged by metrics; corrects the first viewing pass note that called this a metrics miss))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'NOW' on black"
+   ],
+   "study_wording": "giant white/grey type 'NOW' on black",
+   "source_page": 52
+  },
+  {
+   "id": "S25",
+   "frame_start": 618,
+   "frame_end_exclusive": 635,
+   "dur_f": 17,
+   "dur_s": 0.709,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "WITH"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'WITH' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f617->f618: hard cut to type card 'WITH')",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'WITH' on black"
+   ],
+   "study_wording": "giant white/grey type 'WITH' on black",
+   "source_page": 52
+  },
+  {
+   "id": "S26",
+   "frame_start": 635,
+   "frame_end_exclusive": 742,
+   "dur_f": 107,
+   "dur_s": 4.463,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "M5",
+    "M5 ULTRA",
+    "INFERRED CGI"
+   ],
+   "type_words": [
+    "corner"
+   ],
+   "color_clauses": [
+    "white corner-bracket framing marks on black with a light sweep",
+    "then a grey smoke/vapor kaleidoscope"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f634->f635: hard cut to corner-brackets scene)",
+   "effect_clauses": [
+    "M5 Ultra chip card (~f649-704): glowing 3D M5 ULTRA die package render",
+    "then a grey smoke/vapor kaleidoscope",
+    "f705-741, continuous - elevated diffs from smoke motion"
+   ],
+   "hierarchy_clauses": [
+    "white corner-bracket framing marks on black with a light sweep"
+   ],
+   "study_wording": "white corner-bracket framing marks on black with a light sweep; M5 Ultra chip card (~f649-704): glowing 3D M5 ULTRA die package render; then a grey smoke/vapor kaleidoscope (INFERRED CGI) mirrors and billows (f705-741, continuous - elevated diffs from smoke motion)",
+   "source_page": 52
+  },
+  {
+   "id": "S27",
+   "frame_start": 742,
+   "frame_end_exclusive": 776,
+   "dur_f": 34,
+   "dur_s": 1.418,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "OUR MOST POWERFUL ... CHIP",
+    "CHIP"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant",
+    "word"
+   ],
+   "color_clauses": [
+    "giant grey type on black building the phrase 'OUR MOST POWERFUL ... CHIP' via reflow steps"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f741->f742: hard cut from chip card to 'OUR' type (pairdiff 70.9). In-shot reflows: 'OUR'->'OUR MOST' ~f749 (spike 67.0) and ->'OUR MOST POWERFUL' ~f756 (spike 25.1) are word-addition reflow animations, NOT boundaries)",
+   "effect_clauses": [
+    "giant grey type on black building the phrase 'OUR MOST POWERFUL ... CHIP' via reflow steps"
+   ],
+   "hierarchy_clauses": [
+    "giant grey type on black building the phrase 'OUR MOST POWERFUL ... CHIP' via reflow steps",
+    "word additions ~f749, ~f756"
+   ],
+   "study_wording": "giant grey type on black building the phrase 'OUR MOST POWERFUL ... CHIP' via reflow steps (word additions ~f749, ~f756; 'CHIP' completes the line)",
+   "source_page": 52
+  },
+  {
+   "id": "S28",
+   "frame_start": 776,
+   "frame_end_exclusive": 805,
+   "dur_f": 29,
+   "dur_s": 1.21,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "FOR AI"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'FOR AI' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f775->f776: hard cut to type card 'FOR AI')",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'FOR AI' on black"
+   ],
+   "study_wording": "giant white/grey type 'FOR AI' on black",
+   "source_page": 53
+  },
+  {
+   "id": "S29",
+   "frame_start": 805,
+   "frame_end_exclusive": 819,
+   "dur_f": 14,
+   "dur_s": 0.584,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "AND",
+    "AND EVERYTHING",
+    "EVERYTHING"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "grey type 'AND' on black, then 'AND EVERYTHING' as 'EVERYTHING' enters beside it (~f809-811"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f804->f805: hard cut 'FOR AI'->'AND' (full content swap, pairdiff 54.4). 'AND'- >'AND EVERYTHING' at ~f809 is a word-addition reflow (pairdiff 14.8), NOT a boundary - the first viewing pass boundary 809 removed on crop verification)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "grey type 'AND' on black, then 'AND EVERYTHING' as 'EVERYTHING' enters beside it (~f809-811)",
+   "source_page": 53
+  },
+  {
+   "id": "S30",
+   "frame_start": 819,
+   "frame_end_exclusive": 829,
+   "dur_f": 10,
+   "dur_s": 0.417,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "ELSE"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'ELSE' on black, scale grows"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f818->f819: hard cut 'AND EVERYTHING'->'ELSE' (full content swap))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'ELSE' on black, scale grows"
+   ],
+   "study_wording": "giant white/grey type 'ELSE' on black, scale grows",
+   "source_page": 53
+  },
+  {
+   "id": "S31",
+   "frame_start": 829,
+   "frame_end_exclusive": 874,
+   "dur_f": 45,
+   "dur_s": 1.877,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "INFERRED CGI",
+    "I/O"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "CGI purple warp tunnel",
+    "INFERRED CGI) rushes past, resolving to a Mac Studio rear three-quarter view on black with the power cable attached",
+    "white port-icon callouts appear beside the rear I/O"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f828->f829: hard cut into purple warp tunnel resolving to Mac Studio rear view)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "CGI purple warp tunnel (INFERRED CGI) rushes past, resolving to a Mac Studio rear three-quarter view on black with the power cable attached; white port-icon callouts appear beside the rear I/O",
+   "source_page": 53
+  },
+  {
+   "id": "S32",
+   "frame_start": 874,
+   "frame_end_exclusive": 932,
+   "dur_f": 58,
+   "dur_s": 2.419,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "UP TO 36 CORE CPU"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant",
+    "word"
+   ],
+   "color_clauses": [
+    "giant white/grey type building 'UP TO 36 CORE CPU' word-by-word on black over a die-floorplan backdrop"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f873->f874: hard cut to 'UP TO 36 CORE CPU' build. Word additions '36' ~f880 (spike 46.7), 'CORE' ~f888 (spike 18.0), 'CPU' ~f891 (spike 12.3) are in-shot type-build animation, NOT boundaries (verified by crops))",
+   "effect_clauses": [
+    "giant white/grey type building 'UP TO 36 CORE CPU' word-by-word on black over a die-floorplan backdrop"
+   ],
+   "hierarchy_clauses": [
+    "giant white/grey type building 'UP TO 36 CORE CPU' word-by-word on black over a die-floorplan backdrop"
+   ],
+   "study_wording": "giant white/grey type building 'UP TO 36 CORE CPU' word-by-word on black over a die-floorplan backdrop",
+   "source_page": 53
+  },
+  {
+   "id": "S33",
+   "frame_start": 932,
+   "frame_end_exclusive": 938,
+   "dur_f": 6,
+   "dur_s": 0.25,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "UP"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'UP' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f931->f932: hard cut to type card 'UP')",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'UP' on black"
+   ],
+   "study_wording": "giant white/grey type 'UP' on black",
+   "source_page": 53
+  },
+  {
+   "id": "S34",
+   "frame_start": 938,
+   "frame_end_exclusive": 945,
+   "dur_f": 7,
+   "dur_s": 0.292,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "TO"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type 'TO' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f937->f938: hard cut 'UP'->'TO' (full word swap, pairdiff 59.1; NEW boundary added on crop verification - the first viewing pass had banked 932-944 as one card))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type 'TO' on black"
+   ],
+   "study_wording": "giant white/grey type 'TO' on black",
+   "source_page": 53
+  },
+  {
+   "id": "S35",
+   "frame_start": 945,
+   "frame_end_exclusive": 966,
+   "dur_f": 21,
+   "dur_s": 0.876,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "80",
+    "CORE GPU"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type '80' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f944->f945: hard cut to '80 CORE GPU' card. Word addition 'CORE GPU' beside '80' ~f953 (spike 45.9) is in- shot type-build animation, NOT a boundary (verified by crop))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey type '80' on black"
+   ],
+   "study_wording": "giant white/grey type '80' on black; 'CORE GPU' enters beside it ~f953",
+   "source_page": 53
+  },
+  {
+   "id": "S36",
+   "frame_start": 966,
+   "frame_end_exclusive": 996,
+   "dur_f": 30,
+   "dur_s": 1.251,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "dark void of drifting particles resolves into a glowing purple circuit plane in perspective",
+    "light columns/bands animate across the plane f992-995, elevated diffs 16-26, continuous - verified same shot by 4-frame grid f992-995"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f965->f966: hard cut to dark particle field)",
+   "effect_clauses": [
+    "dark void of drifting particles resolves into a glowing purple circuit plane in perspective"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "dark void of drifting particles resolves into a glowing purple circuit plane in perspective (light columns/bands animate across the plane f992-995, elevated diffs 16-26, continuous - verified same shot by 4-frame grid f992-995)",
+   "source_page": 53
+  },
+  {
+   "id": "S37",
+   "frame_start": 996,
+   "frame_end_exclusive": 1009,
+   "dur_f": 13,
+   "dur_s": 0.542,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "INFERRED CGI"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "purple/blue/white, INFERRED CGI), light pulsing from circuit-plane perspective across blocks",
+    "f995- >f996 spike 26.1 comparable to in-shot light animation but content change confirmed visually"
+   ],
+   "boundary_class": "not stated",
+   "boundary_text": null,
+   "effect_clauses": [
+    "extreme macro of a grid of glowing rectangular blocks cut",
+    "f997 brightening is in-shot animation to glowing block-grid macro"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme macro of a grid of glowing rectangular blocks cut (CUT f995->f996: hard cut (purple/blue/white, INFERRED CGI), light pulsing from circuit-plane perspective across blocks; f997 brightening is in-shot animation to glowing block-grid macro (boundary moved from 997 to 996 on crop verification: f996 already the block grid; f995- >f996 spike 26.1 comparable to in-shot light animation but content change confirmed visually))",
+   "source_page": 53
+  },
+  {
+   "id": "S38",
+   "frame_start": 1009,
+   "frame_end_exclusive": 1029,
+   "dur_f": 20,
+   "dur_s": 0.834,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "1.2 TB/S",
+    "UNIFIED MEMORY",
+    "BANDWIDTH"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type stack building '1.2 TB/S' / 'UNIFIED MEMORY' / 'BANDWIDTH' line-by-line on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1008->f1009: hard cut to '1.2 TB/S UNIFIED MEMORY BANDWIDTH' stack. Line additions 'UNIFIED MEMORY' ~f1016 (spike 27.6) and 'BANDWIDTH' ~f1019 (spike 20.0) are in-shot type builds, NOT boundaries (verified by crops))",
+   "effect_clauses": [
+    "giant white/grey type stack building '1.2 TB/S' / 'UNIFIED MEMORY' / 'BANDWIDTH' line-by-line on black"
+   ],
+   "hierarchy_clauses": [
+    "giant white/grey type stack building '1.2 TB/S' / 'UNIFIED MEMORY' / 'BANDWIDTH' line-by-line on black"
+   ],
+   "study_wording": "giant white/grey type stack building '1.2 TB/S' / 'UNIFIED MEMORY' / 'BANDWIDTH' line-by-line on black",
+   "source_page": 54
+  },
+  {
+   "id": "S39",
+   "frame_start": 1029,
+   "frame_end_exclusive": 1050,
+   "dur_f": 21,
+   "dur_s": 0.876,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "I/O"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "Mac Studio rear three-quarter product render on black rotating slowly"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1028->f1029: hard cut to Mac Studio rear turntable)",
+   "effect_clauses": [
+    "Mac Studio rear three-quarter product render on black rotating slowly"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "Mac Studio rear three-quarter product render on black rotating slowly (turntable), rear I/O visible",
+   "source_page": 54
+  },
+  {
+   "id": "S40",
+   "frame_start": 1050,
+   "frame_end_exclusive": 1074,
+   "dur_f": 24,
+   "dur_s": 1.001,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "PROMPT"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant iridescent/holographic-gradient 3D type 'PROMPT' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1049->f1050: hard cut to 'PROMPT' type card)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant iridescent/holographic-gradient 3D type 'PROMPT' on black"
+   ],
+   "study_wording": "giant iridescent/holographic-gradient 3D type 'PROMPT' on black",
+   "source_page": 54
+  },
+  {
+   "id": "S41",
+   "frame_start": 1074,
+   "frame_end_exclusive": 1096,
+   "dur_f": 22,
+   "dur_s": 0.918,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Build a SwiftUI control panel in ContentView that visualizes the joint angles of the humanoid robot with live sliders..."
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "INFERRED): a dark AI chat/prompt UI"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1073->f1074: hard cut to AI prompt-box scene)",
+   "effect_clauses": [
+    "a prompt auto-types into the input box: 'Build a SwiftUI control panel in ContentView that visualizes the joint angles of the humanoid robot with live sliders...'"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "screen-recording-style scene (INFERRED): a dark AI chat/prompt UI; a prompt auto-types into the input box: 'Build a SwiftUI control panel in ContentView that visualizes the joint angles of the humanoid robot with live sliders...' (full transcription in ocr.json)",
+   "source_page": 54
+  },
+  {
+   "id": "S42",
+   "frame_start": 1096,
+   "frame_end_exclusive": 1150,
+   "dur_f": 54,
+   "dur_s": 2.252,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "RUN",
+    "TRILLION",
+    "PARAMETER",
+    "FRONTIER",
+    "MODELS",
+    "LOCALLY"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant white/grey type stack 'RUN' over 'TRILLION', then a continuous upward scroll reveals 'PARAMETER', 'FRONTIER', 'MODELS', 'LOCALLY'"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1095->f1096: hard cut to 'RUN/TRILLION' word stack. Upward word-stack scroll ('PARAMETER' ~f1110, 'FRONTIER' ~f1112, 'MODELS' ~f1123, 'LOCALLY' ~f1130) is continuous in-shot scroll animation with large spikes (64-86), NOT boundaries (verified by crops))",
+   "effect_clauses": [
+    "giant white/grey type stack 'RUN' over 'TRILLION', then a continuous upward scroll reveals 'PARAMETER', 'FRONTIER', 'MODELS', 'LOCALLY'",
+    "stack scrolls as a unit"
+   ],
+   "hierarchy_clauses": [
+    "giant white/grey type stack 'RUN' over 'TRILLION', then a continuous upward scroll reveals 'PARAMETER', 'FRONTIER', 'MODELS', 'LOCALLY'"
+   ],
+   "study_wording": "giant white/grey type stack 'RUN' over 'TRILLION', then a continuous upward scroll reveals 'PARAMETER', 'FRONTIER', 'MODELS', 'LOCALLY' (stack scrolls as a unit)",
+   "source_page": 54
+  },
+  {
+   "id": "S43",
+   "frame_start": 1150,
+   "frame_end_exclusive": 1188,
+   "dur_f": 38,
+   "dur_s": 1.585,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "2x2 grid of four Mac Studio front views on black, slight per-cell angle variation"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1149->f1150: hard cut to 2x2 product grid)",
+   "effect_clauses": [
+    "slow drift"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "2x2 grid of four Mac Studio front views on black, slight per-cell angle variation; slow drift",
+   "source_page": 54
+  },
+  {
+   "id": "S44",
+   "frame_start": 1188,
+   "frame_end_exclusive": 1222,
+   "dur_f": 34,
+   "dur_s": 1.418,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "RENDER"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "giant"
+   ],
+   "color_clauses": [
+    "giant iridescent/holographic-gradient 3D type 'RENDER' on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1187->f1188: hard cut to 'RENDER' type card)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant iridescent/holographic-gradient 3D type 'RENDER' on black"
+   ],
+   "study_wording": "giant iridescent/holographic-gradient 3D type 'RENDER' on black",
+   "source_page": 54
+  },
+  {
+   "id": "S45",
+   "frame_start": 1222,
+   "frame_end_exclusive": 1256,
+   "dur_f": 34,
+   "dur_s": 1.418,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "INFERRED CGI"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "dark scene: a white wireframe mecha/robot",
+    "INFERRED CGI) shade-fills progressively with metallic material",
+    "three mecha figures emerge with purple rim lighting and floor spotlights (~f1246+"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1221->f1222: hard cut from 'RENDER' to wireframe-mecha scene (pairdiff 38.4 - flagged by metrics; corrects the first viewing pass 'metrics miss' note))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "dark scene: a white wireframe mecha/robot (INFERRED CGI) shade-fills progressively with metallic material; three mecha figures emerge with purple rim lighting and floor spotlights (~f1246+)",
+   "source_page": 54
+  },
+  {
+   "id": "S46",
+   "frame_start": 1256,
+   "frame_end_exclusive": 1298,
+   "dur_f": 42,
+   "dur_s": 1.752,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "wake"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "tight close-up of the center mecha's face: glowing white eyes 'wake'"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (INSTANT REFRAME f1255- >f1256: single-frame punch-in from wide mecha trio to tight face close-up (poses identical across the boundary; verified by 4-frame grid f1253-1256 - continuous slow push f1251- 1255, then scale jump at 1256; pairdiff 60.1). NEW boundary added on verification; film-6 punch-in precedent applied)",
+   "effect_clauses": [
+    "tight close-up of the center mecha's face: glowing white eyes 'wake'"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "tight close-up of the center mecha's face: glowing white eyes 'wake' (brighten) ~f1256-1260; image kaleidoscope-mirrors outward (~f1260-1297)",
+   "source_page": 54
+  },
+  {
+   "id": "S47",
+   "frame_start": 1298,
+   "frame_end_exclusive": 1388,
+   "dur_f": 90,
+   "dur_s": 3.754,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "EXPORT/IMPORT",
+    "ALL THE PORTS"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "bottom"
+   ],
+   "color_clauses": [
+    "white/grey type 'EXPORT/IMPORT' scrolls"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1297->f1298: hard cut to 'EXPORT/IMPORT' scroll leading to 'ALL THE PORTS' lockup)",
+   "effect_clauses": [
+    "white/grey type 'EXPORT/IMPORT' scrolls",
+    "a Mac Studio rear view rises from the bottom of frame (~f1341-1344, elevated diffs - in- shot unit rise, verified) and holds to f1387"
+   ],
+   "hierarchy_clauses": [
+    "a Mac Studio rear view rises from the bottom of frame (~f1341-1344, elevated diffs - in- shot unit rise, verified) and holds to f1387"
+   ],
+   "study_wording": "white/grey type 'EXPORT/IMPORT' scrolls; resolves to the lockup 'ALL THE PORTS' (~f1339-1340, continuous); a Mac Studio rear view rises from the bottom of frame (~f1341-1344, elevated diffs - in- shot unit rise, verified) and holds to f1387",
+   "source_page": 54
+  },
+  {
+   "id": "S48",
+   "frame_start": 1388,
+   "frame_end_exclusive": 1419,
+   "dur_f": 31,
+   "dur_s": 1.293,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "USB- C/HDMI/"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "black void: loose cables"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1387->f1388: hard cut to floating-cables scene)",
+   "effect_clauses": [
+    "Thunderbolt/USB- C/HDMI/power) float and drift",
+    "the Mac Studio unit rises into frame and the cables plug themselves into the rear ports"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "black void: loose cables (Thunderbolt/USB- C/HDMI/power) float and drift; the Mac Studio unit rises into frame and the cables plug themselves into the rear ports (f1388-1418, continuous)",
+   "source_page": 54
+  },
+  {
+   "id": "S49",
+   "frame_start": 1419,
+   "frame_end_exclusive": 1470,
+   "dur_f": 51,
+   "dur_s": 2.127,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "4x THUNDERBOLT 5, USB-C, USB-A, HDMI, SDXC &",
+    "10G ETHERNET."
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "I/O"
+   ],
+   "type_words": [
+    "giant",
+    "small"
+   ],
+   "color_clauses": [
+    "giant white/grey kinetic type listing rear I/O: '4x THUNDERBOLT 5, USB-C, USB-A, HDMI, SDXC &' with a small Mac Studio icon"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1418->f1419: hard cut from product+cables to inetic port-list type (pinned at 419 on crop verification: 1418 still product; pairdiff 59.4 flagged; corrects the first iewing pass 'unflagged' note). eflow '10G ETHERNET.' line 1441-1448 in-shot)",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "giant white/grey kinetic type listing rear I/O: '4x THUNDERBOLT 5, USB-C, USB-A, HDMI, SDXC &' with a small Mac Studio icon"
+   ],
+   "study_wording": "giant white/grey kinetic type listing rear I/O: '4x THUNDERBOLT 5, USB-C, USB-A, HDMI, SDXC &' with a small Mac Studio icon; reflow adds '10G ETHERNET.' k (~f1441-1448) 1 f - v R f",
+   "source_page": 54
+  },
+  {
+   "id": "S50",
+   "frame_start": 1470,
+   "frame_end_exclusive": 1514,
+   "dur_f": 44,
+   "dur_s": 1.835,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "I/O",
+    "USB-A",
+    "HDMI",
+    "SDXC"
+   ],
+   "type_words": [],
+   "color_clauses": [
+    "raking light"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1469->f1470: hard cut from port-list type to extreme rear-ports macro (pinned at 1470 on crop verification: f1469 still type; pairdiff 92.0))",
+   "effect_clauses": [],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme macro of the Mac Studio rear I/O: Thunderbolt 5 ports, USB-A, HDMI, SDXC slot, power inlet, perforated grille; raking light",
+   "source_page": 55
+  },
+  {
+   "id": "S51",
+   "frame_start": 1514,
+   "frame_end_exclusive": 1622,
+   "dur_f": 108,
+   "dur_s": 4.505,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "ONE",
+    "MORE",
+    "TIME",
+    "ONE MORE TIME",
+    "M5 MAX 18-CORE CPU",
+    "UP TO 40- CORE GPU WITH NEURAL ACCELERATORS",
+    "UP TO 614 GB/S UNIFIED MEMORY BANDWIDTH",
+    "M5 ULTRA: UP TO 36-CORE CPU",
+    "UP TO 80-CORE GPU WITH NEURAL ACCELERATORS",
+    "1.2 TB/S",
+    "2X FASTER SSD."
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [],
+   "color_clauses": [
+    "Mac Studio front head-on on black"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1513->f1514: hard cut to Mac Studio front head- on)",
+   "effect_clauses": [
+    "'ONE MORE TIME' lockup with the unit rotating (~f1544- 1578",
+    "spec stack builds line-by-line (~f1579-1597, in-shot builds): 'M5 MAX 18-CORE CPU', 'UP TO 40- CORE GPU WITH NEURAL ACCELERATORS', 'UP TO 614 GB/S UNIFIED MEMORY BANDWIDTH', 'M5 ULTRA: UP TO 36-CORE CPU', 'UP TO 80-CORE GPU WITH NEURAL ACCELERATORS', '1.2 TB/S', '+ '2X FASTER SSD.' (~f1603",
+    "full stack holds f1604-1621"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "Mac Studio front head-on on black; 'ONE' enters (~f1524), 'MORE' slams in (~f1534), 'TIME' follows (~f1543) - entrances are in-shot animation; 'ONE MORE TIME' lockup with the unit rotating (~f1544- 1578); spec stack builds line-by-line (~f1579-1597, in-shot builds): 'M5 MAX 18-CORE CPU', 'UP TO 40- CORE GPU WITH NEURAL ACCELERATORS', 'UP TO 614 GB/S UNIFIED MEMORY BANDWIDTH', 'M5 ULTRA: UP TO 36-CORE CPU', 'UP TO 80-CORE GPU WITH NEURAL ACCELERATORS', '1.2 TB/S', '+ '2X FASTER SSD.' (~f1603); full stack holds f1604-1621",
+   "source_page": 55
+  },
+  {
+   "id": "S52",
+   "frame_start": 1622,
+   "frame_end_exclusive": 1651,
+   "dur_f": 29,
+   "dur_s": 1.21,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [
+    "USB-C",
+    "SDXC",
+    "LED"
+   ],
+   "type_words": [],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1621->f1622: hard cut from spec stack to Mac Studio front macro (pairdiff spike; matched the first viewing pass candidate))",
+   "effect_clauses": [
+    "very slow zoom- out/pull-back",
+    "LED glows"
+   ],
+   "hierarchy_clauses": [],
+   "study_wording": "extreme front macro of the Mac Studio: 2x USB-C ports, SDXC slot, status LED dot; very slow zoom- out/pull-back; LED glows",
+   "source_page": 55
+  },
+  {
+   "id": "S53",
+   "frame_start": 1651,
+   "frame_end_exclusive": 1747,
+   "dur_f": 96,
+   "dur_s": 4.004,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "THE NEW MAC STUDIO.",
+    "WALL TO WALL POWER.",
+    "POWER"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "end card",
+    "left",
+    "right",
+    "small"
+   ],
+   "color_clauses": [],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1650->f1651: hard cut to end-card lockup (matched the first viewing pass candidate))",
+   "effect_clauses": [
+    "slow dual-unit counter-rotation f1656-1746"
+   ],
+   "hierarchy_clauses": [
+    "end card: 'THE NEW MAC STUDIO.' + 'WALL TO WALL POWER.' lockup with two Mac Studios",
+    "small rear- angle unit left, front unit right"
+   ],
+   "study_wording": "end card: 'THE NEW MAC STUDIO.' + 'WALL TO WALL POWER.' lockup with two Mac Studios (small rear- angle unit left, front unit right); 'POWER' enters ~f1655 (in-shot); slow dual-unit counter-rotation f1656-1746",
+   "source_page": 55
+  },
+  {
+   "id": "S54",
+   "frame_start": 1747,
+   "frame_end_exclusive": 1783,
+   "dur_f": 36,
+   "dur_s": 1.502,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "logo",
+    "top"
+   ],
+   "color_clauses": [
+    "solo Mac Studio front on black, turntable rotating from front view up to a top-down view of the Apple logo on the unit's top surface"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1746->f1747: hard cut from end card to solo turntable (pairdiff 58.4 - flagged; corrects the first viewing pass low-metric note))",
+   "effect_clauses": [
+    "solo Mac Studio front on black, turntable rotating from front view up to a top-down view of the Apple logo on the unit's top surface"
+   ],
+   "hierarchy_clauses": [
+    "solo Mac Studio front on black, turntable rotating from front view up to a top-down view of the Apple logo on the unit's top surface"
+   ],
+   "study_wording": "solo Mac Studio front on black, turntable rotating from front view up to a top-down view of the Apple logo on the unit's top surface (f1747-1782)",
+   "source_page": 55
+  },
+  {
+   "id": "S55",
+   "frame_start": 1783,
+   "frame_end_exclusive": 1861,
+   "dur_f": 78,
+   "dur_s": 3.253,
+   "tag": null,
+   "tag_note": "row carries no tag; see chapter evidence-class sentence (source-extract.md)",
+   "strings": [
+    "Up to 2x faster SSD as compared to previous generation Mac Studio"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "centered",
+    "dim",
+    "legal",
+    "logo",
+    "low contrast"
+   ],
+   "color_clauses": [
+    "white Apple logo centered on black with the legal line 'Up to 2x faster SSD as compared to previous generation Mac Studio'",
+    "dim grey, low contrast"
+   ],
+   "boundary_class": "cut",
+   "boundary_text": "cut (CUT f1782->f1783: hard cut from product top-down to Apple-logo end card (pairdiff 33.4 - flagged; corrects the first viewing pass low-metric note))",
+   "effect_clauses": [
+    "static hold to film end"
+   ],
+   "hierarchy_clauses": [
+    "white Apple logo centered on black with the legal line 'Up to 2x faster SSD as compared to previous generation Mac Studio'",
+    "dim grey, low contrast"
+   ],
+   "study_wording": "white Apple logo centered on black with the legal line 'Up to 2x faster SSD as compared to previous generation Mac Studio' (dim grey, low contrast); static hold to film end (f1860)",
+   "source_page": 55
+  }
+ ]
+}

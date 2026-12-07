@@ -1,0 +1,79 @@
+{
+  "timebase": "30000/1001",
+  "duration_s": 15,
+  "design": "posture chain; in-shot transforms dominate, cuts change scenes",
+  "scenes": [
+    {
+      "id": "closed_hook",
+      "span_s": [
+        0,
+        1.5
+      ],
+      "type": "held",
+      "screen": "lock"
+    },
+    {
+      "id": "unfold",
+      "span_s": [
+        1.5,
+        4
+      ],
+      "type": "physical-transform",
+      "frames": 14
+    },
+    {
+      "id": "splitview",
+      "span_s": [
+        4,
+        6
+      ],
+      "type": "in-shot-ui"
+    },
+    {
+      "id": "stand_daynight",
+      "span_s": [
+        6,
+        10
+      ],
+      "type": "held-lighting-cycle",
+      "states": [
+        "bright",
+        "dim",
+        "night-red",
+        "restore"
+      ],
+      "cut_in": "hard"
+    },
+    {
+      "id": "halffold_capture",
+      "span_s": [
+        10,
+        11.5
+      ],
+      "type": "physical-transform",
+      "events": [
+        "1-frame in-shot flash"
+      ]
+    },
+    {
+      "id": "refold",
+      "span_s": [
+        11.5,
+        13.5
+      ],
+      "type": "physical-transform"
+    },
+    {
+      "id": "endcard",
+      "span_s": [
+        13.5,
+        15
+      ],
+      "type": "wipe-in wordmark + legal"
+    }
+  ],
+  "detection_warning": "some real cuts fall below both pair and SSIM thresholds (white-card/scene-similar pairs) - QA by viewing, not detectors only",
+  "signature": {
+    "clock": "9:41 + 'Wed Apr 1' verified language of this film category"
+  }
+}

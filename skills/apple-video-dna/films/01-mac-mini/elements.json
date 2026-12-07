@@ -1,0 +1,99 @@
+{
+ "film": "Mac mini",
+ "folder": "01-mac-mini",
+ "timebase_fps": "24000/1001",
+ "note": "Mechanically parsed from the study chronological shot table. Strings and clauses are the study's words. Tags are the study's, unchanged; null means the row has no tag. Colour is words only, no hex. NOT_RECORDED where the study says UNKNOWN. Frame bases: see style/reconciliation.md row 7.",
+ "chapter_strings": [
+  "The Mighty",
+  "Mac mini / with M6",
+  "up to 40 percent faster CPU and two times faster graphics",
+  "dual Neural Engines",
+  "up to four times faster AI performance and two times faster storage",
+  "sending your productivity into the stratosphere",
+  "Um, but still... you know, mini.",
+  "M6",
+  "Say hello to the new Mac mini...",
+  "...and its all-new M6 chip.",
+  "with M6",
+  "up to 40 percent faster CPU",
+  "two times faster graphics",
+  "up to four times faster AI performance",
+  "two times faster storage",
+  "Performance testing against previous generation Mac mini",
+  "Mac mini"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "frame_start": 1,
+   "frame_end_exclusive": 857,
+   "dur_f": 856,
+   "dur_s": 35.702,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "The Mighty",
+    "Mac mini / with M6"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "end card",
+    "top"
+   ],
+   "color_clauses": [],
+   "boundary_class": "hard_cut",
+   "boundary_text": "hard_cut",
+   "effect_clauses": [
+    "OBSERVED: device assembly around M6 chip",
+    "figure-to-car transformation",
+    "hot-rod transformation",
+    "robot transformation",
+    "solo walk, somersault, rocket transformation",
+    "liftoff through smoke",
+    "smoke-parting reveal of device top face"
+   ],
+   "hierarchy_clauses": [
+    "smoke-parting reveal of device top face",
+    "end card 'The Mighty' / 'Mac mini / with M6'"
+   ],
+   "study_wording": "OBSERVED: device assembly around M6 chip; device showcase; clay-figure workout; figure-to-car transformation; car donuts; hot-rod transformation; robot transformation; multitasking tableau with props; solo walk, somersault, rocket transformation; liftoff through smoke; smoke-parting reveal of device top face; end card 'The Mighty' / 'Mac mini / with M6'",
+   "source_page": 9
+  },
+  {
+   "id": "S2",
+   "frame_start": 857,
+   "frame_end_exclusive": 910,
+   "dur_f": 53,
+   "dur_s": 2.211,
+   "tag": "OBSERVED",
+   "tag_note": null,
+   "strings": [
+    "Performance testing against previous generation Mac mini"
+   ],
+   "strings_unquoted_from_word_cue": [],
+   "caps_candidates_not_asserted_as_screen_text": [],
+   "type_words": [
+    "background",
+    "centered",
+    "end card",
+    "faint",
+    "legal",
+    "logo"
+   ],
+   "color_clauses": [
+    "OBSERVED: legal end card - black Apple logo centered slightly above midline on flat light-gray background",
+    "faint gray legal line 'Performance testing against previous generation Mac mini' below"
+   ],
+   "boundary_class": "film_end",
+   "boundary_text": "film_end",
+   "effect_clauses": [],
+   "hierarchy_clauses": [
+    "OBSERVED: legal end card - black Apple logo centered slightly above midline on flat light-gray background",
+    "faint gray legal line 'Performance testing against previous generation Mac mini' below"
+   ],
+   "study_wording": "OBSERVED: legal end card - black Apple logo centered slightly above midline on flat light-gray background; faint gray legal line 'Performance testing against previous generation Mac mini' below; unchanged f857-909 (pair diffs <=0.015)",
+   "source_page": 9
+  }
+ ]
+}

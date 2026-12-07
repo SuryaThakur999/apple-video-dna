@@ -1,0 +1,47 @@
+name: validate
+on: [push, pull_request]
+env:
+  SK: skills/apple-video-dna
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install jsonschema
+      - name: Film folders, required files, coverage matrix, required ids
+        run: python3 $SK/scripts/check_coverage.py --root . --min-rows-per-film 40
+      - name: All 12 scene-specs match the schema
+        run: python3 $SK/scripts/validate_schema.py --root .
+      - name: Every path the skill names exists, shipped files present
+        run: python3 $SK/scripts/check_links.py --root .
+  engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install pillow numpy
+      - run: bash $SK/scripts/doctor.sh
+      - name: Section C converter, all 12 films (frames must tile duration_s)
+        run: |
+          for d in $SK/films/*/; do
+            python3 $SK/scripts/convert_scene_spec.py "$d/scene-spec.json" "/tmp/c_$(basename $d).json" | tee /tmp/r.txt
+            ! grep -q MISMATCH /tmp/r.txt
+          done
+      - name: Template and replica builds from shotlist/elements, all 12 films
+        run: |
+          for d in $SK/films/*/; do
+            n=$(basename $d)
+            python3 $SK/scripts/shots_to_spec.py template "$d" "/tmp/t_$n.json" | tee /tmp/r.txt
+            python3 $SK/scripts/shots_to_spec.py replica  "$d" "/tmp/r_$n.json"
+            python3 $SK/scripts/render.py "/tmp/t_$n.json" /tmp/x.mp4 --frames 0:8
+            python3 $SK/scripts/render.py "/tmp/r_$n.json" /tmp/x.mp4 --frames 0:8 --manifest "/tmp/m_$n.json"
+            python3 $SK/scripts/audit.py "/tmp/r_$n.json" "/tmp/m_$n.json" --elements "$d/elements.json" --partial
+          done
+      - name: Layers demo renders and passes the audit
+        run: |
+          python3 $SK/scripts/render.py $SK/examples/layers-demo/spec.json /tmp/ld.json.mp4 --manifest /tmp/ld.json
+          python3 $SK/scripts/audit.py $SK/examples/layers-demo/spec.json /tmp/ld.json

@@ -1,0 +1,64 @@
+{
+  "timebase": "24000/1001",
+  "duration_s": 15,
+  "design": "teardown/assembly bookends + fast world montage",
+  "scenes": [
+    {
+      "id": "teardown",
+      "span_s": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "montage_A",
+      "span_s": [
+        2,
+        5.5
+      ],
+      "avg_shot_s": 0.7
+    },
+    {
+      "id": "match_beam",
+      "at_s": 5.5,
+      "type": "match cut",
+      "anchor": "shape+motion vector"
+    },
+    {
+      "id": "montage_B",
+      "span_s": [
+        5.5,
+        9
+      ]
+    },
+    {
+      "id": "morph",
+      "span_s": [
+        9,
+        11
+      ],
+      "frames": 17
+    },
+    {
+      "id": "assembly_swaps",
+      "span_s": [
+        11,
+        12.5
+      ],
+      "swaps": "blur-masked color-variant, boundary-banked"
+    },
+    {
+      "id": "endcard",
+      "span_s": [
+        12.5,
+        15
+      ],
+      "type": "static wordmark + disclaimer"
+    }
+  ],
+  "audio_lock": "~71% of cuts within 100ms inclusive (source 90/127)",
+  "qa_warning": "9/127 source boundaries sat at/below pair threshold; 3 missed by both metrics - QA by viewing, never detectors alone",
+  "signature": {
+    "clock": "9:41 sightings verified (2) - only where lock screens appear"
+  }
+}

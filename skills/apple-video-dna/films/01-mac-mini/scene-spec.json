@@ -1,0 +1,34 @@
+{
+  "timebase": "24000/1001",
+  "duration_s": 15,
+  "cuts": [
+    {
+      "at_s": 12.9,
+      "type": "anchor match cut",
+      "anchor": "logo position carried across"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "chain",
+      "span_s": [
+        0,
+        12.9
+      ],
+      "type": "held-take morph chain",
+      "morphs": "4-6, 10-20 frames each"
+    },
+    {
+      "id": "card",
+      "span_s": [
+        12.9,
+        15
+      ],
+      "type": "static lockup + legal"
+    }
+  ],
+  "color": {
+    "grade": "stable within take",
+    "hue_cycling": false
+  }
+}
