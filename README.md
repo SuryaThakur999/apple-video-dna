@@ -27,6 +27,14 @@ The hero above is a real output of this workflow for an invented product. The fo
 
 These are the author's Yoki films, included to show the target style. They are not outputs of this skill's render engine. The Kiln hero above remains the engine-output demo. Select a preview to open the supplied MP4.
 
+### Full production example: "There's a line in your numbers"
+
+[![Yoki production film: There's a line in your numbers](assets/yoki-production-line-in-your-numbers.gif)](examples/yoki-films/yoki-production-line-in-your-numbers.mp4)
+
+The author's Yoki production film: 37 seconds of dark navy and orange typography with large-number motion graphics. It shows the target style and is not output from this skill's engine. [Open the 720p MP4](examples/yoki-films/yoki-production-line-in-your-numbers.mp4).
+
+**Time saved, projection, not a measurement.** Assumptions: a 15–40 second typographic production film takes a motion designer roughly 40–80 hours by hand across design, type animation, easing, renders and revision rounds; with these skills, producing the same structure takes 1–2 hours of steering; at three films a week, that implies roughly 100–200+ hours saved weekly. These are planning estimates, not measured results, and the total depends on the film, source assets and review process.
+
 | First film to latest | Blue gradient typography | Bold color typography |
 | --- | --- | --- |
 | [![Yoki: first film to latest](assets/yoki-first-film-to-latest.gif)](examples/yoki-films/yoki-first-film-to-latest.mp4) | [![Yoki: blue gradient typography](assets/yoki-blue-gradient-typography.gif)](examples/yoki-films/yoki-blue-gradient-typography.mp4) | [![Yoki: bold color typography](assets/yoki-bold-color-typography.gif)](examples/yoki-films/yoki-bold-color-typography.mp4) |
